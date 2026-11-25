@@ -208,3 +208,43 @@ a:focus-visible, summary:focus-visible, button:focus-visible {
   outline-offset: 2px;
   border-radius: 4px;
 }
+
+/* Hero */
+.hero {
+  padding: 1.2rem 1.25rem;
+  margin: 0 0 1.25rem;
+  border: 1px solid var(--table-border-color);
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--quote-bg), transparent);
+}
+.hero p { margin: 0.4rem 0 0; }
+.hero-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 0.9rem; }
+.hero-actions a {
+  display: inline-block;
+  padding: 0.45rem 0.8rem;
+  border-radius: 8px;
+  border: 1px solid var(--table-border-color);
+  text-decoration: none;
+  background: var(--bg);
+}
+.hero-actions a.primary { background: var(--links); color: var(--bg); border-color: var(--links); font-weight: 600; }
+
+/* Hero mobile */
+@media (max-width: 700px) {
+  .hero { padding: 1rem; }
+  .hero-actions a { width: 100%; text-align: center; }
+}
+
+/* Code polish */
+code { border-radius: 4px; padding: 0.1em 0.35em; }
+pre code { padding: 0; }
+
+/* Sidebar polish */
+.sidebar .sidebar-scrollbox { padding: 10px 12px; }
+.chapter li.chapter-item { margin-top: 0.35em; }
+.chapter li.part-title { margin-top: 1.2rem; font-weight: 700; }
+
+/* Table dark contrast */
+.navy .lesson-table tbody tr:hover, .ayu .lesson-table tbody tr:hover, .coal .lesson-table tbody tr:hover {
+  background: rgba(255,255,255,0.04);
+}

@@ -1,14 +1,17 @@
-# Learn SDR : Tutorials with Videos
+# Learn SDR
 
-Link to the webpage: <https://gallicchio.github.io/learnSDR>
+<div class="hero">
+  <strong>Hands-on Software-Defined Radio tutorials with GNU Radio.</strong>
+  <p>Build receivers, transmitters, and digital communication systems using RTL-SDR, PlutoSDR, and simulation flowgraphs.</p>
+  <div class="hero-actions">
+    <a class="primary" href="installation.md">Get Started</a>
+    <a href="lesson01.md">Start Lesson 1</a>
+    <a href="https://www.youtube.com/watch?v=tj_9p_rXULM&list=PLywxmTaHNUNyKmgF70q8q3QHYIw_LFbrX&index=1">YouTube Playlist</a>
+    <a href="https://github.com/gallicchio/learnSDR">GitHub</a>
+  </div>
+</div>
 
-All GNURadio flowgraphs are at <https://github.com/gallicchio/learnSDR>
-
-Link to the YouTube playlist: <https://www.youtube.com/watch?v=tj_9p_rXULM&list=PLywxmTaHNUNyKmgF70q8q3QHYIw_LFbrX&index=1>
-
-We use the [GNURadio](https://www.gnuradio.org/) software along with [RTL-SDR](https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/) and [ADALM-PLUTO](https://wiki.analog.com/university/tools/pluto) hardware to explore the world of digital communication. We build up to a simple QPSK modem and rudimentary GPS reception.
-
-The flowgraphs in the repository have been updated and re-tested with GNU Radio 3.10 (October 2026, Ubuntu 26.04 LTS). The videos were recorded with GNU Radio 3.8 in 2021. The blocks look the same, only a few parameters moved around. See [Installation](installation.md).
+The flowgraphs in the repository have been updated and re-tested with GNU Radio 3.10 (October 2026, Ubuntu 26.04 LTS). The videos were recorded with GNU Radio 3.8 in 2021. The blocks look the same, only a few parameters moved around.
 
 <div class="quick-start-grid">
   <div class="quick-card"><h3>RTL-SDR only</h3><p>Start with <a href="lesson01.md">Lesson 1</a> and continue through receive/sampling basics.</p></div>
