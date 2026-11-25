@@ -1,5 +1,18 @@
 # Lesson 38 --- A real standard: DVB-S2, the satellite-TV waveform, from Pluto to RTL-SDR
 
+
+<!-- lesson-meta:begin -->
+<div class="lesson-meta">
+  <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-draft">draft</span></span></div>
+  <div class="meta-item"><span class="meta-label">Difficulty</span><span class="meta-value"><span class="badge badge-difficulty-advanced">advanced</span></span></div>
+  <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="badge badge-hw">rtl-sdr</span> <span class="badge badge-hw">pluto</span></span></div>
+  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson37.md">lesson37</a></span></div>
+  <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><span class="meta-muted">No video</span></span></div>
+</div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">dvb-s2</span> <span class="badge badge-topic">ldpc</span> <span class="badge badge-topic">qpsk</span> <span class="badge badge-topic">pluto</span> <span class="badge badge-topic">rtl-sdr</span></div>
+<!-- lesson-meta:end -->
+
 > **No video for this lesson.** Lessons 24--38 were drafted in October 2026 with the help of an AI assistant (Claude) in the spirit of the lessons above, and tested on the same RTL-SDR / PlutoSDR / B210 setup. They are less polished than the video lessons; corrections and pull requests are welcome.
 
 Everything in Lessons 12--36 is in a modern standard, usually all at once. DVB-S2 (digital satellite television, also used for data links) is a good example because GNU Radio ships its complete transmitter. The flowgraph sends fake MPEG transport-stream packets through it:
@@ -23,13 +36,21 @@ The receiver side is our own chain from Lessons 17--19 (AGC, FLL, Symbol Sync, C
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson38_DVBS2_Pluto_to_RTL.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson38_DVBS2_Pluto_to_RTL.grc)
+[`lesson38_DVBS2_Pluto_to_RTL.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson38_DVBS2_Pluto_to_RTL.grc)
 
-[![lesson38_DVBS2_Pluto_to_RTL flowgraph](figs/flow/lesson38_DVBS2_Pluto_to_RTL.png)](figs/flow/lesson38_DVBS2_Pluto_to_RTL.png){:target="_blank"}
+[![lesson38_DVBS2_Pluto_to_RTL flowgraph](figs/flow/lesson38_DVBS2_Pluto_to_RTL.png)](figs/flow/lesson38_DVBS2_Pluto_to_RTL.png)
 
 Running over the air: the DVB-S2 spectrum at the RTL-SDR and the QPSK constellation after our Lesson 17-19 receiver:
 
-[![lesson38_DVBS2_Pluto_to_RTL running](figs/run/lesson38_DVBS2_Pluto_to_RTL.png)](figs/run/lesson38_DVBS2_Pluto_to_RTL.png){:target="_blank"}
+[![lesson38_DVBS2_Pluto_to_RTL running](figs/run/lesson38_DVBS2_Pluto_to_RTL.png)](figs/run/lesson38_DVBS2_Pluto_to_RTL.png)
+
 <!-- flowgraphs:end -->
 
 All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
+
+<!-- lesson-nav:begin -->
+<nav class="lesson-nav" aria-label="Lesson navigation">
+  <a class="lesson-nav-prev" href="lesson37.md">← Lesson 37 --- What is that signal? Symbol rate and carrier from nonlinearities (simulation)</a>
+  <span></span>
+</nav>
+<!-- lesson-nav:end -->

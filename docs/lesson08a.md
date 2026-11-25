@@ -3,6 +3,19 @@
 <iframe width="560" height="315" src="https://www.youtube.com/embed/GIdATdJi8jA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 
+
+<!-- lesson-meta:begin -->
+<div class="lesson-meta">
+  <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-stable">stable</span></span></div>
+  <div class="meta-item"><span class="meta-label">Difficulty</span><span class="meta-value"><span class="badge badge-difficulty-intermediate">intermediate</span></span></div>
+  <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="badge badge-hw">pluto</span></span></div>
+  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson07.md">lesson07</a></span></div>
+  <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=GIdATdJi8jA">YouTube</a></span></div>
+</div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">am</span> <span class="badge badge-topic">filters</span></div>
+<!-- lesson-meta:end -->
+
 In this project you will use a software-defined radio to send and receive a sine wave signal with frequency in the kilohertz range using a carrier frequency of 2.4 GHz. You will be able to control the attenuation of the transmitted signal, as well as the gain on the received signal. If the received signal is too strong, you will notice distortion of the sinusoidal oscillation in a time sink.
 
 Besides **QT GUI Range sliders**, **QT GUI Time Sinks**, and **QT GUI Frequency Sinks**, the blocks you'll need are a **Signal Source**, **PlutoSDR Sink**, and **PlutoSDR Source**.
@@ -50,20 +63,27 @@ Besides **QT GUI Range sliders**, **QT GUI Time Sinks**, and **QT GUI Frequency 
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson08a_plutoTXRX.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson08a_plutoTXRX.grc)
+[`lesson08a_plutoTXRX.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson08a_plutoTXRX.grc)
 
-[![lesson08a_plutoTXRX flowgraph](figs/flow/lesson08a_plutoTXRX.png)](figs/flow/lesson08a_plutoTXRX.png){:target="_blank"}
+[![lesson08a_plutoTXRX flowgraph](figs/flow/lesson08a_plutoTXRX.png)](figs/flow/lesson08a_plutoTXRX.png)
 
 Running: the Pluto receiving its own 50 kHz tone at 2.4 GHz; the RX gain of 64 dB is enough to clip the received signal (middle plot):
 
-[![lesson08a_plutoTXRX running](figs/run/lesson08a_plutoTXRX.png)](figs/run/lesson08a_plutoTXRX.png){:target="_blank"}
+[![lesson08a_plutoTXRX running](figs/run/lesson08a_plutoTXRX.png)](figs/run/lesson08a_plutoTXRX.png)
 
 Other flowgraphs for this lesson:
 
-- [`lesson08_pluto915visualize.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson08_pluto915visualize.grc)
-- [`lesson08_Pluto_BandExplore.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson08_Pluto_BandExplore.grc)
+- [`lesson08_pluto915visualize.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson08_pluto915visualize.grc) *(pluto)*
+- [`lesson08_Pluto_BandExplore.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson08_Pluto_BandExplore.grc) *(pluto)*
+- [`lesson08_plutoTXRX.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson08_plutoTXRX.grc) --- Earlier Pluto TX/RX variant *(pluto)*
+
 <!-- flowgraphs:end -->
 
 All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
 
-
+<!-- lesson-nav:begin -->
+<nav class="lesson-nav" aria-label="Lesson navigation">
+  <a class="lesson-nav-prev" href="lesson07.md">← Lesson 7 --- Frequency Spectra, Fourier Transforms, and the Fast Fourier Transform (FFT)</a>
+  <a class="lesson-nav-next" href="lesson08b.md">Lesson 8b --- Pluto Doppler RADAR →</a>
+</nav>
+<!-- lesson-nav:end -->

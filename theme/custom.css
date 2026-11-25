@@ -1,0 +1,210 @@
+/* Learn SDR mdBook UI polish */
+
+:root {
+  --content-max-width: 920px;
+}
+
+.content main {
+  line-height: 1.7;
+}
+
+.content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.08);
+  margin: 0.5rem 0 1rem;
+}
+
+table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0 1.5rem;
+  font-size: 0.96em;
+}
+
+table th,
+table td {
+  padding: 0.55rem 0.7rem;
+  vertical-align: top;
+}
+
+table th {
+  font-weight: 600;
+}
+
+blockquote {
+  border-left: 4px solid var(--links);
+  padding: 0.6rem 1rem;
+  margin: 1rem 0;
+  border-radius: 0 8px 8px 0;
+}
+
+hr {
+  margin: 2rem 0;
+}
+
+details {
+  margin: 1rem 0;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--table-border-color);
+  border-radius: 8px;
+}
+
+details > summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.lesson-meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.6rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.lesson-meta .meta-item {
+  padding: 0.65rem 0.8rem;
+  border: 1px solid var(--table-border-color);
+  border-radius: 8px;
+  background: var(--quote-bg);
+}
+
+.lesson-meta .meta-label {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  opacity: 0.75;
+  margin-bottom: 0.15rem;
+}
+
+.lesson-meta .meta-value {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+h1, h2, h3 {
+  letter-spacing: -0.01em;
+}
+
+.content a {
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.15em;
+}
+/* Lesson meta badges */
+.badge {
+  display: inline-block;
+  padding: 0.12rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.4;
+  border: 1px solid var(--table-border-color);
+  background: var(--theme-popup-bg);
+  margin: 0 0.2rem 0.2rem 0;
+  white-space: nowrap;
+}
+.badge-status-stable { background: #e8f5e9; color: #1b5e20; border-color: #c8e6c9; }
+.badge-status-draft { background: #fff8e1; color: #8d6e00; border-color: #ffe082; }
+.badge-difficulty-beginner { background: #e3f2fd; color: #0d47a1; border-color: #bbdefb; }
+.badge-difficulty-intermediate { background: #f3e5f5; color: #4a148c; border-color: #e1bee7; }
+.badge-difficulty-advanced { background: #fbe9e7; color: #bf360c; border-color: #ffccbc; }
+.badge-hw { background: #eceff1; color: #37474f; border-color: #cfd8dc; }
+.badge-topic { background: transparent; color: var(--fg); border-color: var(--table-border-color); font-weight: 500; }
+.meta-muted { opacity: 0.7; font-style: italic; }
+.lesson-topics { margin: 0.25rem 0 1.25rem; font-size: 0.95rem; }
+.lesson-topics strong { margin-right: 0.25rem; }
+
+/* Prev/Next nav */
+.lesson-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--table-border-color);
+}
+.lesson-nav a {
+  max-width: 48%;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--table-border-color);
+  border-radius: 8px;
+  text-decoration: none;
+  background: var(--quote-bg);
+}
+.lesson-nav a:hover { border-color: var(--links); }
+.lesson-nav-next { margin-left: auto; text-align: right; }
+
+@media (max-width: 700px) {
+  .lesson-nav { flex-direction: column; }
+  .lesson-nav a { max-width: 100%; }
+}
+
+/* Dark theme badge adjustments */
+.navy .badge-status-stable, .ayu .badge-status-stable, .coal .badge-status-stable { background: #1b3a1f; color: #c8e6c9; border-color: #2e5a33; }
+.navy .badge-status-draft, .ayu .badge-status-draft, .coal .badge-status-draft { background: #3a3200; color: #ffe082; border-color: #5c4d00; }
+.navy .badge-difficulty-beginner, .ayu .badge-difficulty-beginner, .coal .badge-difficulty-beginner { background: #0d2a4a; color: #bbdefb; border-color: #164070; }
+.navy .badge-difficulty-intermediate, .ayu .badge-difficulty-intermediate, .coal .badge-difficulty-intermediate { background: #2d1a3a; color: #e1bee7; border-color: #4a2a5a; }
+.navy .badge-difficulty-advanced, .ayu .badge-difficulty-advanced, .coal .badge-difficulty-advanced { background: #3a1a10; color: #ffccbc; border-color: #5a2a1a; }
+.navy .badge-hw, .ayu .badge-hw, .coal .badge-hw { background: #263238; color: #cfd8dc; border-color: #37474f; }
+
+/* Index lesson table */
+.lesson-table-wrap { overflow-x: auto; margin: 1rem 0 1.5rem; }
+.lesson-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.lesson-table th, .lesson-table td { padding: 0.55rem 0.6rem; text-align: left; vertical-align: middle; }
+.lesson-table th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.8; }
+.lesson-table tbody tr:hover { background: var(--quote-bg); }
+.lesson-table td:first-child { font-weight: 500; }
+
+/* Quick start cards */
+.quick-start-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.8rem;
+  margin: 1rem 0 1.5rem;
+}
+.quick-card {
+  padding: 1rem;
+  border: 1px solid var(--table-border-color);
+  border-radius: 10px;
+  background: var(--quote-bg);
+}
+.quick-card h3 { margin: 0 0 0.35rem; font-size: 1rem; }
+.quick-card p { margin: 0; font-size: 0.92rem; opacity: 0.92; }
+
+/* Extra polish */
+html { scroll-behavior: smooth; }
+.quick-card:hover { border-color: var(--links); }
+.quick-card h3 { color: var(--fg); }
+.content main h2 { margin-top: 2.2rem; }
+.content main h3 { margin-top: 1.6rem; }
+.lesson-table td, .lesson-table th { white-space: nowrap; }
+.lesson-table td:first-child { white-space: normal; min-width: 260px; }
+@media (max-width: 700px) {
+  .lesson-table { font-size: 0.85rem; }
+  .lesson-meta { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+}
+
+/* Final polish */
+.chapter li.chapter-item a.active, .chapter li.chapter-item a:hover { font-weight: 600; }
+.content main p { margin: 0.8rem 0; }
+table thead { background: var(--quote-bg); }
+
+/* Mobile & contrast polish */
+@media (max-width: 900px) {
+  .lesson-table td:first-child { min-width: 180px; }
+}
+.navy .quick-card, .ayu .quick-card, .coal .quick-card,
+.navy .lesson-nav a, .ayu .lesson-nav a, .coal .lesson-nav a,
+.navy .lesson-meta .meta-item, .ayu .lesson-meta .meta-item, .coal .lesson-meta .meta-item {
+  border-color: var(--table-border-color);
+}
+
+/* Accessibility polish */
+a:focus-visible, summary:focus-visible, button:focus-visible {
+  outline: 2px solid var(--links);
+  outline-offset: 2px;
+  border-radius: 4px;
+}

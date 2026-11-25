@@ -10,53 +10,76 @@ We use the [GNURadio](https://www.gnuradio.org/) software along with [RTL-SDR](h
 
 The flowgraphs in the repository have been updated and re-tested with GNU Radio 3.10 (October 2026, Ubuntu 26.04 LTS). The videos were recorded with GNU Radio 3.8 in 2021. The blocks look the same, only a few parameters moved around. See [Installation](installation.md).
 
+<div class="quick-start-grid">
+  <div class="quick-card"><h3>RTL-SDR only</h3><p>Start with <a href="lesson01.md">Lesson 1</a> and continue through receive/sampling basics.</p></div>
+  <div class="quick-card"><h3>RTL-SDR + PlutoSDR</h3><p>Add transmit/receive and modulation labs from <a href="lesson08a.md">Lesson 8a</a> onward.</p></div>
+  <div class="quick-card"><h3>Simulation / no hardware</h3><p>Try <a href="lesson27.md">Lesson 27</a>, <a href="lesson28.md">Lesson 28</a>, <a href="lesson29.md">Lesson 29</a>, and other simulation lessons.</p></div>
+  <div class="quick-card"><h3>Build & run docs</h3><p>Use <code>mdbook serve</code> for local preview. See <a href="installation.md">Installation</a> for SDR setup.</p></div>
+</div>
+
+<!-- lessons:begin -->
 - [Installation --- Instructions for installing GNURadio](installation.md)
-- [Lesson 1 --- FM broadcast receiver with RTL-SDR](lesson01.md)
-- [Lesson 2 --- Signal Generator as sine-wave transmitter and RTL-SDR receiver](lesson02.md)
-- [Lesson 3a --- Complex Numbers in SDR](lesson03a.md)
-- [Lesson 3b --- Negative Frequencies](lesson03b.md)
-- [Lesson 4 --- What's Inside a Software-Defined Radio?](lesson04.md)
-- [Lesson 5 --- On-Off Keying with Adafruit Keyfob 4-Button RF Remote Control](lesson05.md)
-- [Lesson 6 --- Sampling](lesson06.md)
-- [Lesson 7 --- Frequency Spectrum, Fourier Transform, and FFT](lesson07.md)
-- [Lesson 8a --- Transmit and Receive from a PlutoSDR](lesson08a.md)
-- [Lesson 8b --- Pluto Doppler RADAR](lesson08b.md)
-- [Lesson 9 --- Tx from Pluto, Rx on RTL-SDR](lesson09.md)
-- [Lesson 10 --- On-Off Keying (OOK) from Pluto to RTL SDR](lesson10.md)
-- [Lesson 11 --- Amplitude-Shift Keying (ASK) from Pluto to SDR](lesson11.md)
-- [Lesson 12 --- PSK (BPSK) Phase-Shift Keying](lesson12.md)
-- [Lesson 13 --- QPSK Naive with no Pulse Shaping](lesson13.md)
-- [Lesson 14 --- Pulse Shaping and Nyquist Criteria](lesson14.md)
-- [Lesson 15 --- Pulse Shaping Matched Filter](lesson15.md)
-- [Lesson 16 --- Constellation Modulator](lesson16.md)
-- [Lesson 17 --- Frequency Locked Loop (FLL)](lesson17.md)
-- [Lesson 18 --- Symbol Timing Recovery and Synchronization](lesson18.md)
-- [Lesson 19 --- Carrier Phase Synchronization with a Costas Loop](lesson19.md)
-- [Lesson 20 --- Resolving the Phase Ambiguity and Differential Encoding](lesson20.md)
-- [Lesson 21 --- Linear Feedback Shift Registers (LFSR)](lesson21.md)
-- [Lesson 22 --- GPS Gold Codes; Spread Spectrum; Code-division multiple access (CDMA)](lesson22.md)
-- [Lesson 23 --- GPS Reception](lesson23.md)
+
+## Core lessons
+
+<div class="lesson-table-wrap">
+<table class="lesson-table">
+<thead><tr><th>Lesson</th><th>Status</th><th>Difficulty</th><th>Hardware</th><th>Video</th></tr></thead>
+<tbody>
+<tr><td><a href="lesson01.md">Lesson 1 --- FM broadcast receiver with RTL-SDR</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-beginner">beginner</span></td><td><span class="badge badge-hw">rtl-sdr</span></td><td><a href="https://www.youtube.com/watch?v=tj_9p_rXULM">YouTube</a></td></tr>
+<tr><td><a href="lesson02.md">Lesson 2 --- Signal Generator as sine-wave transmitter and RTL-SDR receiver</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-beginner">beginner</span></td><td><span class="badge badge-hw">rtl-sdr</span></td><td><a href="https://www.youtube.com/watch?v=bV4oJTPlAeQ">YouTube</a></td></tr>
+<tr><td><a href="lesson03a.md">Lesson 3a --- Complex Numbers in Software-Defined Radio</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-beginner">beginner</span></td><td><span class="meta-muted">simulation/none</span></td><td><a href="https://www.youtube.com/watch?v=2BhuW1stMYo">YouTube</a></td></tr>
+<tr><td><a href="lesson03b.md">Lesson 3b --- Negative Frequencies</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-beginner">beginner</span></td><td><span class="meta-muted">simulation/none</span></td><td><a href="https://www.youtube.com/watch?v=DDsteHP7sFg">YouTube</a></td></tr>
+<tr><td><a href="lesson04.md">Lesson 4 --- What's Inside the Software-Defined Radio?</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-beginner">beginner</span></td><td><span class="meta-muted">simulation/none</span></td><td><a href="https://www.youtube.com/watch?v=O09DTlp_UAw">YouTube</a></td></tr>
+<tr><td><a href="lesson05.md">Lesson 5 --- On-Off Keying with Adafruit Keyfob 4-Button RF Remote Control</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-beginner">beginner</span></td><td><span class="badge badge-hw">rtl-sdr</span></td><td><a href="https://www.youtube.com/watch?v=b6tmHRZhBKQ">YouTube</a></td></tr>
+<tr><td><a href="lesson06.md">Lesson 6 --- Sampling</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-beginner">beginner</span></td><td><span class="meta-muted">simulation/none</span></td><td><a href="https://www.youtube.com/watch?v=gVd9JG8JaCQ">YouTube</a></td></tr>
+<tr><td><a href="lesson07.md">Lesson 7 --- Frequency Spectra, Fourier Transforms, and the Fast Fourier Transform (FFT)</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-beginner">beginner</span></td><td><span class="meta-muted">simulation/none</span></td><td><a href="https://www.youtube.com/watch?v=lHkcjLzc208">YouTube</a></td></tr>
+<tr><td><a href="lesson08a.md">Lesson 8a --- Transmit and Receive from a PlutoSDR</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="badge badge-hw">pluto</span></td><td><a href="https://www.youtube.com/watch?v=GIdATdJi8jA">YouTube</a></td></tr>
+<tr><td><a href="lesson08b.md">Lesson 8b --- Pluto Doppler RADAR</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="badge badge-hw">pluto</span></td><td><a href="https://www.youtube.com/watch?v=ODU-PvH1_Hg">YouTube</a></td></tr>
+<tr><td><a href="lesson09.md">Lesson 9 --- TX from PlutoSDR, RX on RTL-SDR</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="badge badge-hw">rtl-sdr</span> <span class="badge badge-hw">pluto</span></td><td><a href="https://www.youtube.com/watch?v=eyZUqw49Plw">YouTube</a></td></tr>
+<tr><td><a href="lesson10.md">Lesson 10 --- On-Off Keying (OOK) from Pluto to RTL SDR</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="badge badge-hw">rtl-sdr</span> <span class="badge badge-hw">pluto</span></td><td><a href="https://www.youtube.com/watch?v=bzR7VfjtZyo">YouTube</a></td></tr>
+<tr><td><a href="lesson11.md">Lesson 11 --- Amplitude-Shift Keying (ASK) from Pluto to SDR</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="badge badge-hw">rtl-sdr</span> <span class="badge badge-hw">pluto</span></td><td><a href="https://www.youtube.com/watch?v=PJnSFtk_pl4">YouTube</a></td></tr>
+<tr><td><a href="lesson12.md">Lesson 12 --- Phase-Shift Keying (PSK)</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="badge badge-hw">rtl-sdr</span> <span class="badge badge-hw">pluto</span></td><td><a href="https://www.youtube.com/watch?v=EHQcuFuQA5w">YouTube</a></td></tr>
+<tr><td><a href="lesson13.md">Lesson 13 --- Quadrature Phase Shift Keying (QPSK)</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="meta-muted">simulation/none</span></td><td><a href="https://www.youtube.com/watch?v=4jWEMJdNZqE">YouTube</a></td></tr>
+<tr><td><a href="lesson14.md">Lesson 14 --- Pulse Shaping and Nyquist Criteria</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="meta-muted">simulation/none</span></td><td><a href="https://www.youtube.com/watch?v=JpDVCwJWnHs">YouTube</a></td></tr>
+<tr><td><a href="lesson15.md">Lesson 15 --- Pulse Shaping Matched Filter</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="meta-muted">simulation/none</span></td><td><a href="https://www.youtube.com/watch?v=JeW1HfTGnEE">YouTube</a></td></tr>
+<tr><td><a href="lesson16.md">Lesson 16 --- Constellation Modulator</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="badge badge-hw">rtl-sdr</span> <span class="badge badge-hw">pluto</span></td><td><a href="https://www.youtube.com/watch?v=91veeuSU_IQ">YouTube</a></td></tr>
+<tr><td><a href="lesson17.md">Lesson 17 --- Frequency Locked Loop (FLL)</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="meta-muted">simulation/none</span></td><td><a href="https://www.youtube.com/watch?v=jJHnJtcKW0M">YouTube</a></td></tr>
+<tr><td><a href="lesson18.md">Lesson 18 --- Symbol Timing Recovery and Synchronization</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="meta-muted">simulation/none</span></td><td><a href="https://www.youtube.com/watch?v=jag3btxSsig">YouTube</a></td></tr>
+<tr><td><a href="lesson19.md">Lesson 19 --- Carrier Phase Synchronization with a Costas Loop</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="badge badge-hw">rtl-sdr</span> <span class="badge badge-hw">pluto</span></td><td><a href="https://www.youtube.com/watch?v=iUA4dRZww90">YouTube</a></td></tr>
+<tr><td><a href="lesson20.md">Lesson 20 --- Resolving the Phase Ambiguity and Differential Encoding</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="meta-muted">simulation/none</span></td><td><a href="https://www.youtube.com/watch?v=8uWNQCWeU0I">YouTube</a></td></tr>
+<tr><td><a href="lesson21.md">Lesson 21 --- Linear Feedback Shift Registers (LFSR)</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="meta-muted">simulation/none</span></td><td><a href="https://www.youtube.com/watch?v=SVyTSfeO2do">YouTube</a></td></tr>
+<tr><td><a href="lesson22.md">Lesson 22 --- GPS Gold Codes; Spread Spectrum; Code-division multiple access (CDMA)</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="meta-muted">simulation/none</span></td><td><a href="https://www.youtube.com/watch?v=y09QMomxWYo">YouTube</a></td></tr>
+<tr><td><a href="lesson23.md">Lesson 23 --- GPS Reception</a></td><td><span class="badge badge-status-stable">stable</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="badge badge-hw">rtl-sdr</span></td><td><a href="https://www.youtube.com/watch?v=4YO1XSVMtqI">YouTube</a></td></tr>
+</tbody></table></div>
+
 - [Extra: Spectrum Analyzer Demo with USRP B210 or X310](SpectrumDemo.md)
 
-### Extra lessons without videos
+## Extra lessons (no videos)
 
 These were drafted in October 2026 with the help of an AI assistant, in the spirit of the lessons above, and tested on the same hardware. They are less polished than the video lessons; corrections are welcome.
 
-- [Lesson 24 --- Frequency-Shift Keying (FSK) and 4-FSK](lesson24.md)
-- [Lesson 25 --- MSK and GMSK: FSK done efficiently](lesson25.md)
-- [Lesson 26 --- More bits per symbol: 8PSK and 16-QAM](lesson26.md)
-- [Lesson 27 --- Noise, SNR and the constellation (simulation)](lesson27.md)
-- [Lesson 28 --- Multipath and a simple adaptive equalizer (simulation)](lesson28.md)
-- [Lesson 29 --- Packets and the phase ambiguity: the preamble (simulation)](lesson29.md)
-- [Lesson 30 --- OFDM (simulation and over the air)](lesson30.md)
-- [Lesson 31 --- Chirps and FMCW radar (simulation)](lesson31.md)
-- [Lesson 32 --- Noise: what a receiver sees when nothing is there](lesson32.md)
-- [Lesson 33 --- Two antennas on a B210: phase difference and direction](lesson33.md)
-- [Lesson 34 --- Filters: low-pass, high-pass, band-pass, decimation (simulation)](lesson34.md)
-- [Lesson 35 --- Correlation: slide, multiply, sum (simulation)](lesson35.md)
-- [Lesson 36 --- Error-correcting codes: convolutional code and Viterbi decoder (simulation)](lesson36.md)
-- [Lesson 37 --- What is that signal? Symbol rate and carrier from nonlinearities (simulation)](lesson37.md)
-- [Lesson 38 --- A real standard: DVB-S2 from Pluto to RTL-SDR](lesson38.md)
+<div class="lesson-table-wrap">
+<table class="lesson-table">
+<thead><tr><th>Lesson</th><th>Status</th><th>Difficulty</th><th>Hardware</th><th>Video</th></tr></thead>
+<tbody>
+<tr><td><a href="lesson24.md">Lesson 24 --- Frequency-Shift Keying (FSK)</a></td><td><span class="badge badge-status-draft">draft</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="badge badge-hw">rtl-sdr</span> <span class="badge badge-hw">pluto</span></td><td><span class="meta-muted">—</span></td></tr>
+<tr><td><a href="lesson25.md">Lesson 25 --- MSK and GMSK: FSK done efficiently</a></td><td><span class="badge badge-status-draft">draft</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="badge badge-hw">rtl-sdr</span> <span class="badge badge-hw">pluto</span></td><td><span class="meta-muted">—</span></td></tr>
+<tr><td><a href="lesson26.md">Lesson 26 --- More bits per symbol: 8PSK and 16-QAM</a></td><td><span class="badge badge-status-draft">draft</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="badge badge-hw">rtl-sdr</span> <span class="badge badge-hw">pluto</span></td><td><span class="meta-muted">—</span></td></tr>
+<tr><td><a href="lesson27.md">Lesson 27 --- Noise, SNR and what the constellation tells you (simulation)</a></td><td><span class="badge badge-status-draft">draft</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="meta-muted">simulation/none</span></td><td><span class="meta-muted">—</span></td></tr>
+<tr><td><a href="lesson28.md">Lesson 28 --- Multipath and a simple adaptive equalizer (simulation)</a></td><td><span class="badge badge-status-draft">draft</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="meta-muted">simulation/none</span></td><td><span class="meta-muted">—</span></td></tr>
+<tr><td><a href="lesson29.md">Lesson 29 --- Finding packets and the phase ambiguity with a known preamble (simulation)</a></td><td><span class="badge badge-status-draft">draft</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="meta-muted">simulation/none</span></td><td><span class="meta-muted">—</span></td></tr>
+<tr><td><a href="lesson30.md">Lesson 30 --- OFDM: many slow carriers instead of one fast one (simulation)</a></td><td><span class="badge badge-status-draft">draft</span></td><td><span class="badge badge-difficulty-advanced">advanced</span></td><td><span class="badge badge-hw">rtl-sdr</span> <span class="badge badge-hw">pluto</span></td><td><span class="meta-muted">—</span></td></tr>
+<tr><td><a href="lesson31.md">Lesson 31 --- Chirps and FMCW radar (simulation)</a></td><td><span class="badge badge-status-draft">draft</span></td><td><span class="badge badge-difficulty-advanced">advanced</span></td><td><span class="meta-muted">simulation/none</span></td><td><span class="meta-muted">—</span></td></tr>
+<tr><td><a href="lesson32.md">Lesson 32 --- What a receiver sees when nothing is there: noise</a></td><td><span class="badge badge-status-draft">draft</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="badge badge-hw">pluto</span></td><td><span class="meta-muted">—</span></td></tr>
+<tr><td><a href="lesson33.md">Lesson 33 --- Two antennas, one clock: phase difference and direction</a></td><td><span class="badge badge-status-draft">draft</span></td><td><span class="badge badge-difficulty-advanced">advanced</span></td><td><span class="badge badge-hw">b210</span></td><td><span class="meta-muted">—</span></td></tr>
+<tr><td><a href="lesson34.md">Lesson 34 --- Filters: low-pass, high-pass, band-pass, transition width and decimation (simulation)</a></td><td><span class="badge badge-status-draft">draft</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="meta-muted">simulation/none</span></td><td><span class="meta-muted">—</span></td></tr>
+<tr><td><a href="lesson35.md">Lesson 35 --- Correlation: slide, multiply, sum (simulation)</a></td><td><span class="badge badge-status-draft">draft</span></td><td><span class="badge badge-difficulty-intermediate">intermediate</span></td><td><span class="meta-muted">simulation/none</span></td><td><span class="meta-muted">—</span></td></tr>
+<tr><td><a href="lesson36.md">Lesson 36 --- Error-correcting codes: a convolutional code and the Viterbi decoder (simulation)</a></td><td><span class="badge badge-status-draft">draft</span></td><td><span class="badge badge-difficulty-advanced">advanced</span></td><td><span class="meta-muted">simulation/none</span></td><td><span class="meta-muted">—</span></td></tr>
+<tr><td><a href="lesson37.md">Lesson 37 --- What is that signal? Symbol rate and carrier from nonlinearities (simulation)</a></td><td><span class="badge badge-status-draft">draft</span></td><td><span class="badge badge-difficulty-advanced">advanced</span></td><td><span class="meta-muted">simulation/none</span></td><td><span class="meta-muted">—</span></td></tr>
+<tr><td><a href="lesson38.md">Lesson 38 --- A real standard: DVB-S2, the satellite-TV waveform, from Pluto to RTL-SDR</a></td><td><span class="badge badge-status-draft">draft</span></td><td><span class="badge badge-difficulty-advanced">advanced</span></td><td><span class="badge badge-hw">rtl-sdr</span> <span class="badge badge-hw">pluto</span></td><td><span class="meta-muted">—</span></td></tr>
+</tbody></table></div>
+<!-- lessons:end -->
 
 
 <!---

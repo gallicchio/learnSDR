@@ -1,5 +1,18 @@
 # Lesson 3a --- Complex Numbers in Software-Defined Radio
 
+
+<!-- lesson-meta:begin -->
+<div class="lesson-meta">
+  <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-stable">stable</span></span></div>
+  <div class="meta-item"><span class="meta-label">Difficulty</span><span class="meta-value"><span class="badge badge-difficulty-beginner">beginner</span></span></div>
+  <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="meta-muted">none / simulation</span></span></div>
+  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson02.md">lesson02</a></span></div>
+  <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=2BhuW1stMYo">YouTube</a></span></div>
+</div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">am</span> <span class="badge badge-topic">ook</span> <span class="badge badge-topic">constellation</span></div>
+<!-- lesson-meta:end -->
+
 Although a radio signal is inherently a real thing---the electric field has a real magnitude and direction at a given point in space and time---the frequency shifting inherent in radio inherently introduces complex numbers, as we will see. So, to prepare, let's review some basic properties of complex numbers.
 
 In general, a complex number has a real part and an imaginary part: 
@@ -8,7 +21,7 @@ where $$x$$ and $$y$$ are real numbers and $$i = \sqrt{-1}$$
 
 To add two complex numbers, just add the real parts and add the imaginary parts. For example, to add $$2+1i$$ and $$1 + 3i$$, add the real parts ($$2+1=3$$) and add the imaginary parts ($$1i + 3i = 4i$$). The result is $$3 + 4i$$.
 
-<!-- [ ![video](figs/lesson03video.jpg)](https://youtu.be/2BhuW1stMYo){:target="_blank"} -->
+<!-- [ ![video](figs/lesson03video.jpg)](https://youtu.be/2BhuW1stMYo) -->
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/2BhuW1stMYo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
@@ -70,8 +83,8 @@ where we have used that $$i^2=-1$$. This is just the approach the computer uses,
 
 Do you see why I changed the order in "FOIL"?
 
-<details markdown='block'>
-<summary markdown='span'> Click to expand </summary>
+<details>
+<summary> Click to expand </summary>
 
 The product of the *lasts* yields a real number, since $$i^2=-1$$, so it helps to put it next to the product of the *firsts*, which is also real. The *outsides* and the *insides* yield imaginary terms.
 </details>
@@ -118,8 +131,8 @@ Put another way, complex multiplication rotates and stretches complex numbers.
 
 **Exercise:** If $$z_1 = 3 e^{i 30°}$$ and $$z_2 = 4 e^{i 60°}$$, what is $$z_1 z_2$$? Work it out first in polar form, then try it in rectangular $$(x + iy)$$ form. You'll see why we love the polar version!
 
-<details markdown='block'>
-<summary markdown='span'> Click to expand </summary>
+<details>
+<summary> Click to expand </summary>
 
 $$z_1 z_2 = 12 e^{i 90°} = 12 i$$
 </details>
@@ -140,7 +153,7 @@ In other words, the real part is a cosine wave with amplitude $$A$$ and frequenc
 Note that the blue (real) part starts at 1 and is a cosine wave, whereas the red (imag) part starts at 0 and rises with increasing time. **What is the frequency of this source?**
 
 <details>
-<summary markdown='span'> Click to show the answer </summary>
+<summary> Click to show the answer </summary>
 
 The period of the wave is 1 ms, so the frequency is 1 kHz.
 </details>
@@ -154,16 +167,21 @@ The period of the wave is 1 ms, so the frequency is 1 kHz.
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson03a_complexPlots.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson03a_complexPlots.grc)
+[`lesson03a_complexPlots.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson03a_complexPlots.grc)
 
-[![lesson03a_complexPlots flowgraph](figs/flow/lesson03a_complexPlots.png)](figs/flow/lesson03a_complexPlots.png){:target="_blank"}
+[![lesson03a_complexPlots flowgraph](figs/flow/lesson03a_complexPlots.png)](figs/flow/lesson03a_complexPlots.png)
 
-Running:
+[![lesson03a_complexPlots running](figs/run/lesson03a_complexPlots.png)](figs/run/lesson03a_complexPlots.png)
 
-[![lesson03a_complexPlots running](figs/run/lesson03a_complexPlots.png)](figs/run/lesson03a_complexPlots.png){:target="_blank"}
 <!-- flowgraphs:end -->
 
 All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
 
 [Lesson 3b](lesson03b.md)
 
+<!-- lesson-nav:begin -->
+<nav class="lesson-nav" aria-label="Lesson navigation">
+  <a class="lesson-nav-prev" href="lesson02.md">← Lesson 2 --- Signal Generator as sine-wave transmitter and RTL-SDR receiver</a>
+  <a class="lesson-nav-next" href="lesson03b.md">Lesson 3b --- Negative Frequencies →</a>
+</nav>
+<!-- lesson-nav:end -->

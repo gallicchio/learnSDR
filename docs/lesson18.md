@@ -3,6 +3,19 @@
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/jag3btxSsig" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
+
+<!-- lesson-meta:begin -->
+<div class="lesson-meta">
+  <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-stable">stable</span></span></div>
+  <div class="meta-item"><span class="meta-label">Difficulty</span><span class="meta-value"><span class="badge badge-difficulty-intermediate">intermediate</span></span></div>
+  <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="meta-muted">none / simulation</span></span></div>
+  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson17.md">lesson17</a></span></div>
+  <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=jag3btxSsig">YouTube</a></span></div>
+</div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">am</span> <span class="badge badge-topic">ask</span> <span class="badge badge-topic">bpsk</span> <span class="badge badge-topic">qpsk</span> <span class="badge badge-topic">psk</span> <span class="badge badge-topic">filters</span></div>
+<!-- lesson-meta:end -->
+
 Even if the clocks in the transmitter and receiver happened to have exactly the same frequency, they will inevitably have an arbitrary phase offset, which means that sampling at the receiver won't line up with the symbol times on the transmitter. So, after using the **automatic gain controller** to get the signal level right and the frequency-locked loop to perform the gross frequency correction, we now have to correct for the slowly drifting phase offset, interpolate between samples to sample effectively at the moment when the no ISI property of the raised-cosine pulses allows us to measure the current pulse without contamination from the other pulses, and then correct for an absolute phase offset.
 
 ## Strategy
@@ -15,31 +28,31 @@ So, how do we use this theorem to our advantage here? We will use a strategy tha
 
 To develop an error signal we can use to home in on the correct timing, consider the eye diagram shown in Fig. 1. Precisely at the time marked 0, the intersymbol interference disappears and only the values +1 and --1 will be measured. Unfortunately, we may be sampling a bit before this time or a bit after.
 
-<p class="center" markdown="block">
+<p class="center">
 <img src="figs/timing-a.png" style="width:500px;">
 </p>
 
-<p class="mycap" markdown="1">
+<p class="mycap">
 **Figure 1** --- Schematic illustration of the paths in an eye diagram for binary phase-shift keying. To keep bandwidth modest, each symbol extends many periods before and after the symbol we wish to transmit, which leads to many different paths for transition from the previous symbol at either --1 or +1 to the next (also at either --1 or +1).
 </p>
 
 Consider what happens if we sample a bit too early, as illustrated in Fig. 2. The product of the signal value $$x$$ and its time derivative $$\dot{x}$$ (the slope) is positive for both transition from --1 to +1 and from +1 to --1. If we take the average of $$x \dot{x}$$ across all paths, we will get a positive value that indicates we should shift our timing a bit later.
 
-<p class='center' markdown='block'>
+<p class='center'>
 <img src='figs/timing-b.png' alt='If we sample too early' style='width=500px;'>
 </p>
 
-<p class="mycap" markdown="1">
+<p class="mycap">
 **Figure 2** --- When we sample too early (at the time indicated by the vertical dashed line), we can learn something from the two sloped paths that represent transitions from +1 to --1 and from --1 to +1. The product of the signal value $$x$$ and its time derivative $$\dot{x}$$ (the slope) is positive for **both types of transition**.
 </p>
 
 We can make a similar deduction for the case when we sample a bit too late, as illustrated in Fig. 3.
 
-<p class='center' markdown='block'>
+<p class='center'>
 <img src='figs/timing-c.png' alt='If we sample too late' style='width=500px;'>
 </p>
 
-<p class="mycap" markdown="1">
+<p class="mycap">
 **Figure 3** --- When we sample too late (at the time indicated by the vertical dashed line), the two sloped paths again agree: the product $$x \dot{x}$$ is negative for **both types of transition**.
 </p>
 
@@ -104,15 +117,21 @@ The **Skip Head** block before the Symbol Sync throws away the first second of s
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson18_SymbolSync.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson18_SymbolSync.grc)
+[`lesson18_SymbolSync.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson18_SymbolSync.grc)
 
-[![lesson18_SymbolSync flowgraph](figs/flow/lesson18_SymbolSync.png)](figs/flow/lesson18_SymbolSync.png){:target="_blank"}
+[![lesson18_SymbolSync flowgraph](figs/flow/lesson18_SymbolSync.png)](figs/flow/lesson18_SymbolSync.png)
 
 Running: after FLL, Symbol Sync and Costas loop the BPSK constellation (right) is two clean points:
 
-[![lesson18_SymbolSync running](figs/run/lesson18_SymbolSync.png)](figs/run/lesson18_SymbolSync.png){:target="_blank"}
+[![lesson18_SymbolSync running](figs/run/lesson18_SymbolSync.png)](figs/run/lesson18_SymbolSync.png)
+
 <!-- flowgraphs:end -->
 
 All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
 
-
+<!-- lesson-nav:begin -->
+<nav class="lesson-nav" aria-label="Lesson navigation">
+  <a class="lesson-nav-prev" href="lesson17.md">← Lesson 17 --- Frequency Locked Loop (FLL)</a>
+  <a class="lesson-nav-next" href="lesson19.md">Lesson 19 --- Carrier Phase Synchronization with a Costas Loop →</a>
+</nav>
+<!-- lesson-nav:end -->

@@ -54,7 +54,7 @@ Install [radioconda](https://github.com/ryanvolz/radioconda) using the `.pkg` fo
 ```bash
 git clone https://github.com/gallicchio/learnSDR.git
 cd learnSDR
-gnuradio-companion lesson01b_RTL_SDR_FM.grc
+gnuradio-companion flowgraphs/lesson01b_RTL_SDR_FM.grc
 ```
 
 Every lesson page links to its `.grc` file(s). In GRC, press the "play" button (or F6) to generate and run a flowgraph; GRC writes a `.py` file next to the `.grc`.

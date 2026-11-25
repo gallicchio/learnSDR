@@ -4,6 +4,19 @@
 <iframe width="560" height="315" src="https://www.youtube.com/embed/bV4oJTPlAeQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 
+
+<!-- lesson-meta:begin -->
+<div class="lesson-meta">
+  <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-stable">stable</span></span></div>
+  <div class="meta-item"><span class="meta-label">Difficulty</span><span class="meta-value"><span class="badge badge-difficulty-beginner">beginner</span></span></div>
+  <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="badge badge-hw">rtl-sdr</span></span></div>
+  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson01.md">lesson01</a></span></div>
+  <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=bV4oJTPlAeQ">YouTube</a></span></div>
+</div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">am</span> <span class="badge badge-topic">ook</span> <span class="badge badge-topic">constellation</span></div>
+<!-- lesson-meta:end -->
+
 ## Notes on the Video
 
 The simplest radio signal to work with is a pure sinusoidal wave with no modulation (changes) in frequency or amplitude. I generate such a signal around 100 MHz with a signal generator, show it on an oscilloscope, and look at the data coming from the SDR tuned to 100 MHz. I make a few observations whose significance will be fully explained in the next few lessons.
@@ -44,32 +57,32 @@ Dealing with the small and gradually changing difference between clock rates in 
 
 1. When frequency goes up, do the peaks of waves in the Time Sink get closer or farther apart?
 
-<details markdown='block'>
-<summary markdown='span'> Click to expand </summary>
+<details>
+<summary> Click to expand </summary>
 
 The peaks should get **closer** together.
 </details>
 
 2. Which signal is real in the Time Sink: the blue or the red? Which sample are real numbers associated with in the Time Sink key? What sinusoidal function does represents it? What about the complex signal?
 
-<details markdown='block'>
-<summary markdown='span'> Click to expand </summary>
+<details>
+<summary> Click to expand </summary>
 
 The blue wave is the real wave. It is indicated by sample 1 - additionally, it is considered as a cosine wave. Inversely, the red wave represents the complex part of the signal. This is sample 2, and it's sinusoidal function is a sine function.
 </details>
 
 3. If we are looking to receive 100 MHz on our RTL-SDR Source, but the generator's clock is slightly different than the source's (which is often the case), what happens to the functions in our Time Sink when the generator is at exactly 100 MHz?
 
-<details markdown='block'>
-<summary markdown='span'> Click to expand </summary>
+<details>
+<summary> Click to expand </summary>
 
 The plots will very slowly oscillate.
 </details>
 
 4. When the frequency of the signal generated is greater than the tunning of the receiver, what do the Time and Frequency Sinks look like?
 
-<details markdown='block'>
-<summary markdown='span'> Click to expand </summary>
+<details>
+<summary> Click to expand </summary>
 
 The real signal reaches its maximum before the imaginary signal in the Time Sink, and the peak on the Frequency sink lies above the value we're looking for.
 </details>
@@ -83,14 +96,15 @@ The real signal reaches its maximum before the imaginary signal in the Time Sink
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson02b_RTL_SDR_signal_generator.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson02b_RTL_SDR_signal_generator.grc)
+[`lesson02b_RTL_SDR_signal_generator.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson02b_RTL_SDR_signal_generator.grc)
 
-[![lesson02b_RTL_SDR_signal_generator flowgraph](figs/flow/lesson02b_RTL_SDR_signal_generator.png)](figs/flow/lesson02b_RTL_SDR_signal_generator.png){:target="_blank"}
+[![lesson02b_RTL_SDR_signal_generator flowgraph](figs/flow/lesson02b_RTL_SDR_signal_generator.png)](figs/flow/lesson02b_RTL_SDR_signal_generator.png)
 
 Other flowgraphs for this lesson:
 
-- [`lesson02a_signal_generator.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson02a_signal_generator.grc)
-- [`lesson02b_RTL_SDR_25MHz.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson02b_RTL_SDR_25MHz.grc)
+- [`lesson02a_signal_generator.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson02a_signal_generator.grc)
+- [`lesson02b_RTL_SDR_25MHz.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson02b_RTL_SDR_25MHz.grc) *(rtl-sdr)*
+
 <!-- flowgraphs:end -->
 
 All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
@@ -118,4 +132,11 @@ Zoe's additions:
 3. If you move the signal generator below 0 MHz, what does that negative frequency mean? What happens to the sinosoidal functions when you make the frequency negative? Explain why.
 4. Carry your antenna and computer around the room. Try to find the places in your room with the most frequency or radio activity, and what types of waves and what level of amplitude they give off. If you are around a larger structure that carries, receives, or produces signals, like a radio tower, try walking nearby and seeing what happens.
 
---> 
+-->
+
+<!-- lesson-nav:begin -->
+<nav class="lesson-nav" aria-label="Lesson navigation">
+  <a class="lesson-nav-prev" href="lesson01.md">← Lesson 1 --- FM broadcast receiver with RTL-SDR</a>
+  <a class="lesson-nav-next" href="lesson03a.md">Lesson 3a --- Complex Numbers in Software-Defined Radio →</a>
+</nav>
+<!-- lesson-nav:end -->

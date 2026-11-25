@@ -1,5 +1,18 @@
 # Lesson 34 --- Filters: low-pass, high-pass, band-pass, transition width and decimation (simulation)
 
+
+<!-- lesson-meta:begin -->
+<div class="lesson-meta">
+  <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-draft">draft</span></span></div>
+  <div class="meta-item"><span class="meta-label">Difficulty</span><span class="meta-value"><span class="badge badge-difficulty-intermediate">intermediate</span></span></div>
+  <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="meta-muted">none / simulation</span></span></div>
+  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson33.md">lesson33</a></span></div>
+  <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><span class="meta-muted">No video</span></span></div>
+</div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">filters</span> <span class="badge badge-topic">fir</span> <span class="badge badge-topic">decimation</span> <span class="badge badge-topic">simulation</span></div>
+<!-- lesson-meta:end -->
+
 > **No video for this lesson.** Lessons 24--38 were drafted in October 2026 with the help of an AI assistant (Claude) in the spirit of the lessons above, and tested on the same RTL-SDR / PlutoSDR / B210 setup. They are less polished than the video lessons; corrections and pull requests are welcome.
 
 Every lesson has used a **Low Pass Filter** block; this one looks at what the filter parameters mean. White noise (equal power at every frequency) goes in, so the output spectrum *is* the filter's frequency response.
@@ -18,13 +31,21 @@ Every lesson has used a **Low Pass Filter** block; this one looks at what the fi
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson34_Filters.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson34_Filters.grc)
+[`lesson34_Filters.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson34_Filters.grc)
 
-[![lesson34_Filters flowgraph](figs/flow/lesson34_Filters.png)](figs/flow/lesson34_Filters.png){:target="_blank"}
+[![lesson34_Filters flowgraph](figs/flow/lesson34_Filters.png)](figs/flow/lesson34_Filters.png)
 
 Running: low-, high- and band-pass responses measured with white noise, the decimated and the resampled spectra:
 
-[![lesson34_Filters running](figs/run/lesson34_Filters.png)](figs/run/lesson34_Filters.png){:target="_blank"}
+[![lesson34_Filters running](figs/run/lesson34_Filters.png)](figs/run/lesson34_Filters.png)
+
 <!-- flowgraphs:end -->
 
 All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
+
+<!-- lesson-nav:begin -->
+<nav class="lesson-nav" aria-label="Lesson navigation">
+  <a class="lesson-nav-prev" href="lesson33.md">← Lesson 33 --- Two antennas, one clock: phase difference and direction</a>
+  <a class="lesson-nav-next" href="lesson35.md">Lesson 35 --- Correlation: slide, multiply, sum (simulation) →</a>
+</nav>
+<!-- lesson-nav:end -->

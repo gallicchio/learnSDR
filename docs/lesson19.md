@@ -3,6 +3,19 @@
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/iUA4dRZww90" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
+
+<!-- lesson-meta:begin -->
+<div class="lesson-meta">
+  <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-stable">stable</span></span></div>
+  <div class="meta-item"><span class="meta-label">Difficulty</span><span class="meta-value"><span class="badge badge-difficulty-intermediate">intermediate</span></span></div>
+  <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="badge badge-hw">rtl-sdr</span> <span class="badge badge-hw">pluto</span></span></div>
+  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson18.md">lesson18</a></span></div>
+  <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=iUA4dRZww90">YouTube</a></span></div>
+</div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">am</span> <span class="badge badge-topic">bpsk</span> <span class="badge badge-topic">qpsk</span> <span class="badge badge-topic">psk</span> <span class="badge badge-topic">filters</span> <span class="badge badge-topic">costas-loop</span></div>
+<!-- lesson-meta:end -->
+
 Let's remind ourselves what a software-defined radio does to a real sinusoidal signal $$r(t)$$ at frequency $$f$$, with some arbitrary phase $$\phi$$,
 \begin{equation}\label{eq:real-source}
   r(t) = A \cos(2\pi f t + \phi) 
@@ -38,19 +51,23 @@ To manage this correction, the Costas loop needs to know the constellation of va
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson19b_CostasLoop.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson19b_CostasLoop.grc)
+[`lesson19b_CostasLoop.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson19b_CostasLoop.grc)
 
-[![lesson19b_CostasLoop flowgraph](figs/flow/lesson19b_CostasLoop.png)](figs/flow/lesson19b_CostasLoop.png){:target="_blank"}
+[![lesson19b_CostasLoop flowgraph](figs/flow/lesson19b_CostasLoop.png)](figs/flow/lesson19b_CostasLoop.png)
 
-Running:
-
-[![lesson19b_CostasLoop running](figs/run/lesson19b_CostasLoop.png)](figs/run/lesson19b_CostasLoop.png){:target="_blank"}
+[![lesson19b_CostasLoop running](figs/run/lesson19b_CostasLoop.png)](figs/run/lesson19b_CostasLoop.png)
 
 Other flowgraphs for this lesson:
 
-- [`lesson19a_SymbolSync_hand_tune.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson19a_SymbolSync_hand_tune.grc)
+- [`lesson19a_SymbolSync_hand_tune.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson19a_SymbolSync_hand_tune.grc)
+
 <!-- flowgraphs:end -->
 
 All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
 
-
+<!-- lesson-nav:begin -->
+<nav class="lesson-nav" aria-label="Lesson navigation">
+  <a class="lesson-nav-prev" href="lesson18.md">← Lesson 18 --- Symbol Timing Recovery and Synchronization</a>
+  <a class="lesson-nav-next" href="lesson20.md">Lesson 20 --- Resolving the Phase Ambiguity and Differential Encoding →</a>
+</nav>
+<!-- lesson-nav:end -->
