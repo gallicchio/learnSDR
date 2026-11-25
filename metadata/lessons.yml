@@ -1,0 +1,1099 @@
+- id: lesson01
+  title: Lesson 1 --- FM broadcast receiver with RTL-SDR
+  doc: docs/lesson01.md
+  status: stable
+  video: https://www.youtube.com/watch?v=tj_9p_rXULM
+  hardware:
+  - rtl-sdr
+  prereqs: []
+  topics:
+  - fm
+  - am
+  - noise
+  difficulty: beginner
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson01b_RTL_SDR_FM.grc
+    running_caption: 'Running: 88.7 MHz, no antenna connected, so you see mostly noise:'
+    running_image: figs/run/lesson01b_RTL_SDR_FM.png
+    others:
+    - file: lesson01a_RTL_SDR_Test.grc
+      variant: rtl-sdr
+      hardware:
+      - rtl-sdr
+      screenshots: none
+    - file: lesson01c_airplane_comms.grc
+      screenshots: none
+    - file: lesson01d_RTL_SDR_HAM_NBFM.grc
+      variant: rtl-sdr
+      hardware:
+      - rtl-sdr
+      screenshots: none
+    - file: lesson01e_RTL_SDR_ExploreBand.grc
+      variant: rtl-sdr
+      hardware:
+      - rtl-sdr
+      screenshots: none
+    - file: lesson01d_pluto433HAM.grc
+      description: Pluto 433 MHz HAM variant
+      variant: pluto
+      hardware:
+      - pluto
+      screenshots: none
+    screenshots: required
+- id: lesson02
+  title: Lesson 2 --- Signal Generator as sine-wave transmitter and RTL-SDR receiver
+  doc: docs/lesson02.md
+  status: stable
+  video: https://www.youtube.com/watch?v=bV4oJTPlAeQ
+  hardware:
+  - rtl-sdr
+  prereqs:
+  - lesson01
+  topics:
+  - am
+  - ook
+  - constellation
+  difficulty: beginner
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson02b_RTL_SDR_signal_generator.grc
+    running_caption: null
+    running_image: null
+    others:
+    - file: lesson02a_signal_generator.grc
+      screenshots: none
+    - file: lesson02b_RTL_SDR_25MHz.grc
+      variant: rtl-sdr
+      hardware:
+      - rtl-sdr
+      screenshots: none
+    screenshots: required
+- id: lesson03a
+  title: Lesson 3a --- Complex Numbers in Software-Defined Radio
+  doc: docs/lesson03a.md
+  status: stable
+  video: https://www.youtube.com/watch?v=2BhuW1stMYo
+  hardware: []
+  prereqs:
+  - lesson02
+  topics:
+  - am
+  - ook
+  - constellation
+  difficulty: beginner
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson03a_complexPlots.grc
+    running_caption: null
+    running_image: figs/run/lesson03a_complexPlots.png
+    others: []
+    screenshots: required
+- id: lesson03b
+  title: Lesson 3b --- Negative Frequencies
+  doc: docs/lesson03b.md
+  status: stable
+  video: https://www.youtube.com/watch?v=DDsteHP7sFg
+  hardware: []
+  prereqs:
+  - lesson03a
+  topics:
+  - am
+  - filters
+  - constellation
+  difficulty: beginner
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson03hw1_complexPlot_Plus_Complex_Conjugate.grc
+    running_caption: 'Running: a cosine plus its complex conjugate is real:'
+    running_image: figs/run/lesson03hw1_complexPlot_Plus_Complex_Conjugate.png
+    others:
+    - file: lesson03hw2_plots_square_triangle.grc
+      variant: hardware
+      screenshots: none
+    - file: lesson03hw3_complexPlotsMultiplyComplexExponentials.grc
+      variant: hardware
+      screenshots: none
+    - file: lesson03hw4_complexPlotsMultiplyCosines.grc
+      variant: hardware
+      screenshots: none
+    - file: lesson03hw5_complexPlotsHarmonics.grc
+      variant: hardware
+      screenshots: none
+    screenshots: required
+- id: lesson04
+  title: Lesson 4 --- What's Inside the Software-Defined Radio?
+  doc: docs/lesson04.md
+  status: stable
+  video: https://www.youtube.com/watch?v=O09DTlp_UAw
+  hardware: []
+  prereqs:
+  - lesson03b
+  topics:
+  - am
+  - filters
+  difficulty: beginner
+  estimated_time: null
+  last_tested_gr: '3.10'
+- id: lesson05
+  title: Lesson 5 --- On-Off Keying with Adafruit Keyfob 4-Button RF Remote Control
+  doc: docs/lesson05.md
+  status: stable
+  video: https://www.youtube.com/watch?v=b6tmHRZhBKQ
+  hardware:
+  - rtl-sdr
+  prereqs:
+  - lesson04
+  topics:
+  - am
+  - ook
+  - constellation
+  difficulty: beginner
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson05b_RTL_SDR_315MHz_Remote_1M.grc
+    running_caption: null
+    running_image: null
+    others:
+    - file: lesson05b_RTL_SDR_315MHz_Remote_1M_4plots_end_of_video.grc
+      variant: rtl-sdr
+      hardware:
+      - rtl-sdr
+      screenshots: none
+    - file: lesson05b_RTL_SDR_315MHz_Remote_Audio.grc
+      variant: rtl-sdr
+      hardware:
+      - rtl-sdr
+      screenshots: none
+    screenshots: required
+- id: lesson06
+  title: Lesson 6 --- Sampling
+  doc: docs/lesson06.md
+  status: stable
+  video: https://www.youtube.com/watch?v=gVd9JG8JaCQ
+  hardware: []
+  prereqs:
+  - lesson05
+  topics:
+  - am
+  - filters
+  - sampling
+  - timing-recovery
+  difficulty: beginner
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson06a_RealSampling.grc
+    running_caption: null
+    running_image: figs/run/lesson06a_RealSampling.png
+    others:
+    - file: lesson06b_ComplexSampling.grc
+      description: Running
+      screenshots: none
+    - file: lesson06hw1_ComplexSampling.grc
+      variant: hardware
+      screenshots: none
+    - file: lesson06hw2_ComplexReSampling.grc
+      variant: hardware
+      screenshots: none
+    screenshots: required
+- id: lesson07
+  title: Lesson 7 --- Frequency Spectra, Fourier Transforms, and the Fast Fourier Transform (FFT)
+  doc: docs/lesson07.md
+  status: stable
+  video: https://www.youtube.com/watch?v=lHkcjLzc208
+  hardware: []
+  prereqs:
+  - lesson06
+  topics:
+  - am
+  - ook
+  - fft
+  - sampling
+  difficulty: beginner
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson07a_FrequencySpectrum.grc
+    running_caption: null
+    running_image: figs/run/lesson07a_FrequencySpectrum.png
+    others:
+    - file: lesson07a_FrequencySpectrum_FFT_Window.grc
+      screenshots: none
+    screenshots: required
+- id: lesson08a
+  title: Lesson 8a --- Transmit and Receive from a PlutoSDR
+  doc: docs/lesson08a.md
+  status: stable
+  video: https://www.youtube.com/watch?v=GIdATdJi8jA
+  hardware:
+  - pluto
+  prereqs:
+  - lesson07
+  topics:
+  - am
+  - filters
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson08a_plutoTXRX.grc
+    running_caption: 'Running: the Pluto receiving its own 50 kHz tone at 2.4 GHz; the RX gain of 64 dB is enough to clip
+      the received signal (middle plot):'
+    running_image: figs/run/lesson08a_plutoTXRX.png
+    others:
+    - file: lesson08_pluto915visualize.grc
+      variant: pluto
+      hardware:
+      - pluto
+      screenshots: none
+    - file: lesson08_Pluto_BandExplore.grc
+      variant: pluto
+      hardware:
+      - pluto
+      screenshots: none
+    - file: lesson08_plutoTXRX.grc
+      description: Earlier Pluto TX/RX variant
+      variant: pluto
+      hardware:
+      - pluto
+      screenshots: none
+    screenshots: required
+- id: lesson08b
+  title: Lesson 8b --- Pluto Doppler RADAR
+  doc: docs/lesson08b.md
+  status: stable
+  video: https://www.youtube.com/watch?v=ODU-PvH1_Hg
+  hardware:
+  - pluto
+  prereqs:
+  - lesson08a
+  topics:
+  - am
+  - ook
+  - radar
+  - chirp
+  - filters
+  - doppler
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson08b_Pluto_Doppler_RADAR.grc
+    running_caption: 'Running (nothing moving in front of the antennas):'
+    running_image: figs/run/lesson08b_Pluto_Doppler_RADAR.png
+    others:
+    - file: lesson08alt_hackRFtransmit.grc
+      description: HackRF transmit alternative
+      variant: hackrf
+      hardware:
+      - hackrf
+      screenshots: none
+    screenshots: required
+- id: lesson09
+  title: Lesson 9 --- TX from PlutoSDR, RX on RTL-SDR
+  doc: docs/lesson09.md
+  status: stable
+  video: https://www.youtube.com/watch?v=eyZUqw49Plw
+  hardware:
+  - rtl-sdr
+  - pluto
+  prereqs:
+  - lesson08b
+  topics:
+  - am
+  - ask
+  - ook
+  - fft
+  - noise
+  - constellation
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson09a_CW_tone_Pluto_to_RTL_SDR.grc
+    running_caption: 'Running: 20 kHz tone from the Pluto as seen by the RTL-SDR; the received peak is not at 20 kHz because
+      the two clocks differ:'
+    running_image: figs/run/lesson09a_CW_tone_Pluto_to_RTL_SDR.png
+    others: []
+    screenshots: required
+- id: lesson10
+  title: Lesson 10 --- On-Off Keying (OOK) from Pluto to RTL SDR
+  doc: docs/lesson10.md
+  status: stable
+  video: https://www.youtube.com/watch?v=bzR7VfjtZyo
+  hardware:
+  - rtl-sdr
+  - pluto
+  prereqs:
+  - lesson09
+  topics:
+  - am
+  - ook
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson10_OOK_Pluto_to_RTL_SDR.grc
+    running_caption: null
+    running_image: figs/run/lesson10_OOK_Pluto_to_RTL_SDR.png
+    others: []
+    screenshots: required
+- id: lesson11
+  title: Lesson 11 --- Amplitude-Shift Keying (ASK) from Pluto to SDR
+  doc: docs/lesson11.md
+  status: stable
+  video: https://www.youtube.com/watch?v=PJnSFtk_pl4
+  hardware:
+  - rtl-sdr
+  - pluto
+  prereqs:
+  - lesson10
+  topics:
+  - am
+  - ask
+  - ook
+  - filters
+  - sampling
+  - noise
+  - timing-recovery
+  - constellation
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson11_ASK_Pluto_to_RTL_SDR.grc
+    running_caption: null
+    running_image: figs/run/lesson11_ASK_Pluto_to_RTL_SDR.png
+    others:
+    - file: lesson11_ASK_Pluto_to_RTL_SDR_decode_attempt.grc
+      variant: pluto-to-rtl
+      hardware:
+      - pluto
+      - rtl-sdr
+      screenshots: none
+    screenshots: required
+- id: lesson12
+  title: Lesson 12 --- Phase-Shift Keying (PSK)
+  doc: docs/lesson12.md
+  status: stable
+  video: https://www.youtube.com/watch?v=EHQcuFuQA5w
+  hardware:
+  - rtl-sdr
+  - pluto
+  prereqs:
+  - lesson11
+  topics:
+  - am
+  - bpsk
+  - psk
+  - costas-loop
+  - timing-recovery
+  - constellation
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson12_PSK_Pluto_to_RTL_SDR.grc
+    running_caption: null
+    running_image: figs/run/lesson12_PSK_Pluto_to_RTL_SDR.png
+    others: []
+    screenshots: required
+- id: lesson13
+  title: Lesson 13 --- Quadrature Phase Shift Keying (QPSK)
+  doc: docs/lesson13.md
+  status: stable
+  video: https://www.youtube.com/watch?v=4jWEMJdNZqE
+  hardware: []
+  prereqs:
+  - lesson12
+  topics:
+  - am
+  - bpsk
+  - qpsk
+  - psk
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson13_QPSK_square_pulse.grc
+    running_caption: null
+    running_image: figs/run/lesson13_QPSK_square_pulse.png
+    others:
+    - file: lesson13_old_modulation_sim.grc
+      variant: simulation-legacy
+      screenshots: none
+    screenshots: required
+- id: lesson14
+  title: Lesson 14 --- Pulse Shaping and Nyquist Criteria
+  doc: docs/lesson14.md
+  status: stable
+  video: https://www.youtube.com/watch?v=JpDVCwJWnHs
+  hardware: []
+  prereqs:
+  - lesson13
+  topics:
+  - am
+  - ook
+  - bpsk
+  - psk
+  - fft
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+- id: lesson15
+  title: Lesson 15 --- Pulse Shaping Matched Filter
+  doc: docs/lesson15.md
+  status: stable
+  video: https://www.youtube.com/watch?v=JeW1HfTGnEE
+  hardware: []
+  prereqs:
+  - lesson14
+  topics:
+  - am
+  - filters
+  - noise
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson15_pulse_shaping.grc
+    running_caption: 'Running, alpha = 0.5:'
+    running_image: figs/run/lesson15_pulse_shaping.png
+    others:
+    - file: lesson15hw_pulse_shaping.grc
+      variant: hardware
+      screenshots: none
+    screenshots: required
+- id: lesson16
+  title: Lesson 16 --- Constellation Modulator
+  doc: docs/lesson16.md
+  status: stable
+  video: https://www.youtube.com/watch?v=91veeuSU_IQ
+  hardware:
+  - rtl-sdr
+  - pluto
+  prereqs:
+  - lesson15
+  topics:
+  - am
+  - bpsk
+  - qpsk
+  - psk
+  - qam
+  - filters
+  - constellation
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson16_Constellation_Modulator_Pluto_to_RTL.grc
+    running_caption: null
+    running_image: figs/run/lesson16_Constellation_Modulator_Pluto_to_RTL.png
+    others:
+    - file: lesson16_Constellation_Plot.grc
+      screenshots: none
+    - file: lesson16hw_Constellation_Modulator_Pluto_to_RTL.grc
+      variant: hardware-pluto-to-rtl
+      hardware:
+      - pluto
+      - rtl-sdr
+      screenshots: none
+    screenshots: required
+- id: lesson17
+  title: Lesson 17 --- Frequency Locked Loop (FLL)
+  doc: docs/lesson17.md
+  status: stable
+  video: https://www.youtube.com/watch?v=jJHnJtcKW0M
+  hardware: []
+  prereqs:
+  - lesson16
+  topics:
+  - am
+  - ook
+  - filters
+  - fll
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson17_FLL.grc
+    running_caption: 'Running: the FLL has centered the received spectrum:'
+    running_image: figs/run/lesson17_FLL.png
+    others: []
+    screenshots: required
+- id: lesson18
+  title: Lesson 18 --- Symbol Timing Recovery and Synchronization
+  doc: docs/lesson18.md
+  status: stable
+  video: https://www.youtube.com/watch?v=jag3btxSsig
+  hardware: []
+  prereqs:
+  - lesson17
+  topics:
+  - am
+  - ask
+  - bpsk
+  - qpsk
+  - psk
+  - filters
+  - sampling
+  - costas-loop
+  - symbol-sync
+  - timing-recovery
+  - fll
+  - constellation
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson18_SymbolSync.grc
+    running_caption: 'Running: after FLL, Symbol Sync and Costas loop the BPSK constellation (right) is two clean points:'
+    running_image: figs/run/lesson18_SymbolSync.png
+    others: []
+    screenshots: required
+- id: lesson19
+  title: Lesson 19 --- Carrier Phase Synchronization with a Costas Loop
+  doc: docs/lesson19.md
+  status: stable
+  video: https://www.youtube.com/watch?v=iUA4dRZww90
+  hardware:
+  - rtl-sdr
+  - pluto
+  prereqs:
+  - lesson18
+  topics:
+  - am
+  - bpsk
+  - qpsk
+  - psk
+  - filters
+  - costas-loop
+  - symbol-sync
+  - fll
+  - constellation
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson19b_CostasLoop.grc
+    running_caption: null
+    running_image: figs/run/lesson19b_CostasLoop.png
+    others:
+    - file: lesson19a_SymbolSync_hand_tune.grc
+      screenshots: none
+    screenshots: required
+- id: lesson20
+  title: Lesson 20 --- Resolving the Phase Ambiguity and Differential Encoding
+  doc: docs/lesson20.md
+  status: stable
+  video: https://www.youtube.com/watch?v=8uWNQCWeU0I
+  hardware: []
+  prereqs:
+  - lesson19
+  topics:
+  - am
+  - qpsk
+  - psk
+  - noise
+  - costas-loop
+  - symbol-sync
+  - fll
+  - constellation
+  - preamble
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson20_PhaseAmbiguity_and_DifferentialEncoding.grc
+    running_caption: null
+    running_image: figs/run/lesson20_PhaseAmbiguity_and_DifferentialEncoding.png
+    others:
+    - file: lesson20_QPSK_modem.grc
+      description: Running
+      screenshots: none
+    - file: lesson20_Inmarsat_RTL_SDR.grc
+      description: Inmarsat receive example
+      variant: rtl-sdr
+      hardware:
+      - rtl-sdr
+      screenshots: none
+    screenshots: required
+- id: lesson21
+  title: Lesson 21 --- Linear Feedback Shift Registers (LFSR)
+  doc: docs/lesson21.md
+  status: stable
+  video: https://www.youtube.com/watch?v=SVyTSfeO2do
+  hardware: []
+  prereqs:
+  - lesson20
+  topics:
+  - am
+  - gps
+  - lfsr
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson21_GPS_LFSR.grc
+    running_caption: null
+    running_image: figs/run/lesson21_GPS_LFSR.png
+    others:
+    - file: lesson21_LFSR_investigation.grc
+      screenshots: none
+    screenshots: required
+- id: lesson22
+  title: Lesson 22 --- GPS Gold Codes; Spread Spectrum; Code-division multiple access (CDMA)
+  doc: docs/lesson22.md
+  status: stable
+  video: https://www.youtube.com/watch?v=y09QMomxWYo
+  hardware: []
+  prereqs:
+  - lesson21
+  topics:
+  - am
+  - gps
+  - cdma
+  - lfsr
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson22_GPS_cacode_Gold_Code_LFSR.grc
+    running_caption: null
+    running_image: figs/run/lesson22_GPS_cacode_Gold_Code_LFSR.png
+    others:
+    - file: lesson22_GPS_cacode_Gold_Code_LFSR_check_known_cacodes.grc
+      variant: legacy
+      screenshots: none
+    - file: lesson22_GPS_correlation_investigation_old.grc
+      description: Older GPS correlation investigation
+      variant: legacy
+      hardware: []
+      screenshots: none
+    screenshots: required
+- id: lesson23
+  title: Lesson 23 --- GPS Reception
+  doc: docs/lesson23.md
+  status: stable
+  video: https://www.youtube.com/watch?v=4YO1XSVMtqI
+  hardware:
+  - rtl-sdr
+  prereqs:
+  - lesson22
+  topics:
+  - am
+  - ook
+  - gps
+  - radar
+  - correlation
+  - doppler
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson23_GPS_RTL_SDR_calculateCA_simplified.grc
+    running_caption: null
+    running_image: null
+    others:
+    - file: lesson23_GPS_RTL_SDR_calculateCA_shift.grc
+      variant: rtl-sdr
+      hardware:
+      - rtl-sdr
+      screenshots: none
+    - file: lesson23_GPS_RTL_SDR_from_known_cacodes.grc
+      variant: rtl-sdr
+      hardware:
+      - rtl-sdr
+      screenshots: none
+    - file: lesson23_GPS_RTL_SDR_calculateCA_old_resampled.grc
+      variant: rtl-sdr-legacy
+      hardware:
+      - rtl-sdr
+      screenshots: none
+    screenshots: required
+- id: lesson24
+  title: Lesson 24 --- Frequency-Shift Keying (FSK)
+  doc: docs/lesson24.md
+  status: draft
+  video: null
+  hardware:
+  - rtl-sdr
+  - pluto
+  prereqs:
+  - lesson23
+  topics:
+  - fsk
+  - digital-modulation
+  - rtl-sdr
+  - pluto
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson24_FSKhardware.grc
+    running_caption: 'Running: 2-FSK from the Pluto, demodulated by the RTL-SDR; the top trace is the sliced bits:'
+    running_image: figs/run/lesson24_FSKhardware.png
+    others:
+    - file: lesson24b_4FSK_Pluto_to_RTL.grc
+      description: '4-FSK over the air: four demodulated levels, four histogram peaks, stacked eyes'
+      variant: pluto-to-rtl
+      hardware:
+      - pluto
+      - rtl-sdr
+      screenshots: none
+    screenshots: required
+- id: lesson25
+  title: 'Lesson 25 --- MSK and GMSK: FSK done efficiently'
+  doc: docs/lesson25.md
+  status: draft
+  video: null
+  hardware:
+  - rtl-sdr
+  - pluto
+  prereqs:
+  - lesson24
+  topics:
+  - fsk
+  - msk
+  - gmsk
+  - spectral-efficiency
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson25a_FSK_MSK_GMSK_spectra.grc
+    running_caption: 'Running: spectra of 2-FSK, MSK, GMSK and QPSK at the same bit rate, and the rectangular vs. Gaussian-filtered
+      bit streams:'
+    running_image: figs/run/lesson25a_FSK_MSK_GMSK_spectra.png
+    others:
+    - file: lesson25b_GMSK_Pluto_to_RTL.grc
+      description: 'Running over the air: demodulated bits, FM-demodulator output before/after the DC blocker, spectra, eye
+        diagram'
+      variant: pluto-to-rtl
+      hardware:
+      - pluto
+      - rtl-sdr
+      screenshots: none
+    screenshots: required
+- id: lesson26
+  title: 'Lesson 26 --- More bits per symbol: 8PSK and 16-QAM'
+  doc: docs/lesson26.md
+  status: draft
+  video: null
+  hardware:
+  - rtl-sdr
+  - pluto
+  prereqs:
+  - lesson25
+  topics:
+  - qam
+  - psk
+  - constellation
+  - snr
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson26_QAM_Pluto_to_RTL.grc
+    running_caption: 'Running over the air with 16-QAM: the 4x4 grid after phase recovery, and the error-vector SNR meter:'
+    running_image: figs/run/lesson26_QAM_Pluto_to_RTL.png
+    others: []
+    screenshots: required
+- id: lesson27
+  title: Lesson 27 --- Noise, SNR and what the constellation tells you (simulation)
+  doc: docs/lesson27.md
+  status: draft
+  video: null
+  hardware: []
+  prereqs:
+  - lesson26
+  topics:
+  - noise
+  - snr
+  - constellation
+  - simulation
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson27_Noise_SNR_Constellation.grc
+    running_caption: 'Running with noise_voltage = 0.3 (about 25 dB Es/N0): the clusters spread and the meter reads 24 dB:'
+    running_image: figs/run/lesson27_Noise_SNR_Constellation.png
+    others: []
+    screenshots: required
+- id: lesson28
+  title: Lesson 28 --- Multipath and a simple adaptive equalizer (simulation)
+  doc: docs/lesson28.md
+  status: draft
+  video: null
+  hardware: []
+  prereqs:
+  - lesson27
+  topics:
+  - multipath
+  - equalization
+  - simulation
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson28_Multipath_Equalizer.grc
+    running_caption: 'Running with a 0.6-amplitude echo 6 samples late: without the equalizer the constellation is rings;
+      with the CMA equalizer the four points are back:'
+    running_image: figs/run/lesson28_Multipath_Equalizer.png
+    others: []
+    screenshots: required
+- id: lesson29
+  title: Lesson 29 --- Finding packets and the phase ambiguity with a known preamble (simulation)
+  doc: docs/lesson29.md
+  status: draft
+  video: null
+  hardware: []
+  prereqs:
+  - lesson28
+  topics:
+  - preamble
+  - correlation
+  - packet-detection
+  - simulation
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson29_Preamble_Correlation.grc
+    running_caption: 'Running: the correlation magnitude is 1 at every packet start (every 126 symbols), noise-like elsewhere:'
+    running_image: figs/run/lesson29_Preamble_Correlation.png
+    others: []
+    screenshots: required
+- id: lesson30
+  title: 'Lesson 30 --- OFDM: many slow carriers instead of one fast one (simulation)'
+  doc: docs/lesson30.md
+  status: draft
+  video: null
+  hardware:
+  - rtl-sdr
+  - pluto
+  prereqs:
+  - lesson29
+  topics:
+  - ofdm
+  - fft
+  - simulation
+  - pluto
+  - rtl-sdr
+  difficulty: advanced
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson30_OFDM.grc
+    running_caption: 'Running: flat-topped OFDM spectrum, bursty time signal, and the decoded payload bytes:'
+    running_image: figs/run/lesson30_OFDM.png
+    others:
+    - file: lesson30b_OFDM_Pluto_to_RTL.grc
+      description: 'over the air, Pluto to RTL-SDR at 915 MHz: packets decode (packet_num tags on the byte plot)'
+      variant: pluto-to-rtl
+      hardware:
+      - pluto
+      - rtl-sdr
+      screenshots: none
+    screenshots: required
+- id: lesson31
+  title: Lesson 31 --- Chirps and FMCW radar (simulation)
+  doc: docs/lesson31.md
+  status: draft
+  video: null
+  hardware: []
+  prereqs:
+  - lesson30
+  topics:
+  - chirp
+  - fmcw
+  - radar
+  - simulation
+  difficulty: advanced
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson31_Chirp_FMCW_Radar.grc
+    running_caption: 'Running: a target at 30 km gives a 160 kHz beat tone; the sawtooth sweep is visible in the waterfall:'
+    running_image: figs/run/lesson31_Chirp_FMCW_Radar.png
+    others: []
+    screenshots: required
+- id: lesson32
+  title: 'Lesson 32 --- What a receiver sees when nothing is there: noise'
+  doc: docs/lesson32.md
+  status: draft
+  video: null
+  hardware:
+  - pluto
+  prereqs:
+  - lesson31
+  topics:
+  - noise
+  - noise-figure
+  - pluto
+  - simulation
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson32a_noiseRXpluto.grc
+    running_caption: 'Running: the Pluto with nothing connected:'
+    running_image: figs/run/lesson32a_noiseRXpluto.png
+    others:
+    - file: lesson32b_noiseRXsim.grc
+      variant: simulation
+      screenshots: none
+    - file: lesson32a_pluto915visualize.grc
+      description: Pluto 915 MHz visualization variant
+      variant: pluto
+      hardware:
+      - pluto
+      screenshots: none
+    screenshots: required
+- id: lesson33
+  title: 'Lesson 33 --- Two antennas, one clock: phase difference and direction'
+  doc: docs/lesson33.md
+  status: draft
+  video: null
+  hardware:
+  - b210
+  prereqs:
+  - lesson32
+  topics:
+  - b210
+  - two-antenna
+  - phase
+  - direction-finding
+  difficulty: advanced
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson33_B210_Two_Antenna_Phase.grc
+    running_caption: 'Running: both B210 channels see the Pluto tone; their phase difference is steady at about 76 degrees
+      on this bench:'
+    running_image: figs/run/lesson33_B210_Two_Antenna_Phase.png
+    others: []
+    screenshots: required
+- id: lesson34
+  title: 'Lesson 34 --- Filters: low-pass, high-pass, band-pass, transition width and decimation (simulation)'
+  doc: docs/lesson34.md
+  status: draft
+  video: null
+  hardware: []
+  prereqs:
+  - lesson33
+  topics:
+  - filters
+  - fir
+  - decimation
+  - simulation
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson34_Filters.grc
+    running_caption: 'Running: low-, high- and band-pass responses measured with white noise, the decimated and the resampled
+      spectra:'
+    running_image: figs/run/lesson34_Filters.png
+    others: []
+    screenshots: required
+- id: lesson35
+  title: 'Lesson 35 --- Correlation: slide, multiply, sum (simulation)'
+  doc: docs/lesson35.md
+  status: draft
+  video: null
+  hardware: []
+  prereqs:
+  - lesson34
+  topics:
+  - correlation
+  - barker-code
+  - simulation
+  difficulty: intermediate
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson35_Correlation.grc
+    running_caption: 'Running with the Barker code: a peak of 13 at every code, +/-1 sidelobes; pure noise gives no peaks:'
+    running_image: figs/run/lesson35_Correlation.png
+    others: []
+    screenshots: required
+- id: lesson36
+  title: 'Lesson 36 --- Error-correcting codes: a convolutional code and the Viterbi decoder (simulation)'
+  doc: docs/lesson36.md
+  status: draft
+  video: null
+  hardware: []
+  prereqs:
+  - lesson35
+  topics:
+  - fec
+  - convolutional-code
+  - viterbi
+  - simulation
+  difficulty: advanced
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson36_Error_Correction.grc
+    running_caption: 'Running at Eb/N0 = 3 dB: uncoded BPSK 2.3 % bit errors, the rate-1/2 code with Viterbi decoding 0.04
+      %:'
+    running_image: figs/run/lesson36_Error_Correction.png
+    others: []
+    screenshots: required
+- id: lesson37
+  title: Lesson 37 --- What is that signal? Symbol rate and carrier from nonlinearities (simulation)
+  doc: docs/lesson37.md
+  status: draft
+  video: null
+  hardware: []
+  prereqs:
+  - lesson36
+  topics:
+  - signal-identification
+  - symbol-rate
+  - cyclostationary
+  - simulation
+  difficulty: advanced
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson37_Signal_Identification.grc
+    running_caption: 'Running with QPSK, 100 kBd, 20 kHz carrier offset: the symbol-rate line in |x|^2 and the 4 x offset
+      line in x^4:'
+    running_image: figs/run/lesson37_Signal_Identification.png
+    others: []
+    screenshots: required
+- id: lesson38
+  title: 'Lesson 38 --- A real standard: DVB-S2, the satellite-TV waveform, from Pluto to RTL-SDR'
+  doc: docs/lesson38.md
+  status: draft
+  video: null
+  hardware:
+  - rtl-sdr
+  - pluto
+  prereqs:
+  - lesson37
+  topics:
+  - dvb-s2
+  - ldpc
+  - qpsk
+  - pluto
+  - rtl-sdr
+  difficulty: advanced
+  estimated_time: null
+  last_tested_gr: '3.10'
+  flowgraphs:
+    primary: lesson38_DVBS2_Pluto_to_RTL.grc
+    running_caption: 'Running over the air: the DVB-S2 spectrum at the RTL-SDR and the QPSK constellation after our Lesson
+      17-19 receiver:'
+    running_image: figs/run/lesson38_DVBS2_Pluto_to_RTL.png
+    others: []
+    screenshots: required
