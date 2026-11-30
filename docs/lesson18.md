@@ -11,9 +11,10 @@
   <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="meta-muted">none / simulation</span></span></div>
   <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson17.md">lesson17</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">60 min</span></div>
   <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=jag3btxSsig">YouTube</a></span></div>
 </div>
-<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">am</span> <span class="badge badge-topic">ask</span> <span class="badge badge-topic">bpsk</span> <span class="badge badge-topic">qpsk</span> <span class="badge badge-topic">psk</span> <span class="badge badge-topic">filters</span></div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">symbol-sync</span> <span class="badge badge-topic">timing-recovery</span> <span class="badge badge-topic">polyphase</span> <span class="badge badge-topic">simulation</span></div>
 <!-- lesson-meta:end -->
 
 Even if the clocks in the transmitter and receiver happened to have exactly the same frequency, they will inevitably have an arbitrary phase offset, which means that sampling at the receiver won't line up with the symbol times on the transmitter. So, after using the **automatic gain controller** to get the signal level right and the frequency-locked loop to perform the gross frequency correction, we now have to correct for the slowly drifting phase offset, interpolate between samples to sample effectively at the moment when the no ISI property of the raised-cosine pulses allows us to measure the current pulse without contamination from the other pulses, and then correct for an absolute phase offset.
@@ -117,7 +118,7 @@ The **Skip Head** block before the Symbol Sync throws away the first second of s
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson18_SymbolSync.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson18_SymbolSync.grc)
+[`lesson18_SymbolSync.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson18_SymbolSync.grc)
 
 [![lesson18_SymbolSync flowgraph](figs/flow/lesson18_SymbolSync.png)](figs/flow/lesson18_SymbolSync.png)
 
@@ -127,7 +128,7 @@ Running: after FLL, Symbol Sync and Costas loop the BPSK constellation (right) i
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
+All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

@@ -2,13 +2,15 @@
 """Seed and render lesson metadata / flowgraph sections.
 
 Usage:
-  python3 tools/lesson_metadata.py extract      # write metadata/lessons.yml from docs
-  python3 tools/lesson_metadata.py render       # update flowgraph blocks in docs from metadata
-  python3 tools/lesson_metadata.py check        # validate metadata/files/images/links/assets
-  python3 tools/lesson_metadata.py enrich       # add inferred flowgraph metadata fields
-  python3 tools/lesson_metadata.py generate-index   # generate lesson list in docs/index.md
-  python3 tools/lesson_metadata.py generate-summary # generate docs/SUMMARY.md
-  python3 tools/lesson_metadata.py generate         # generate index + summary
+  python3 tools/lesson_metadata.py extract            # write metadata/lessons.yml from docs
+  python3 tools/lesson_metadata.py render             # update flowgraph blocks in docs from metadata
+  python3 tools/lesson_metadata.py check              # validate metadata/files/images/links/assets/GRC
+  python3 tools/lesson_metadata.py check-grc          # static GRC smoke validation only
+  python3 tools/lesson_metadata.py enrich             # add inferred flowgraph metadata fields
+  python3 tools/lesson_metadata.py generate-index     # generate lesson list in docs/index.md
+  python3 tools/lesson_metadata.py generate-summary   # generate docs/SUMMARY.md
+  python3 tools/lesson_metadata.py generate-dashboard # generate docs/dashboard.md
+  python3 tools/lesson_metadata.py generate           # generate index + summary + dashboard
 """
 
 from __future__ import annotations
@@ -33,8 +35,8 @@ BOOK_TOML = ROOT / "book.toml"
 
 
 def load_repo_config() -> dict[str, str]:
-    repo_url = "https://github.com/gallicchio/learnSDR"
-    edit_url_template = "https://github.com/gallicchio/learnSDR/edit/main/docs/{path}"
+    repo_url = "https://github.com/esmaeelE/learnSDR"
+    edit_url_template = "https://github.com/esmaeelE/learnSDR/edit/main/docs/{path}"
     if BOOK_TOML.exists() and tomllib:
         data = tomllib.loads(BOOK_TOML.read_text())
         html = data.get("output", {}).get("html", {})
@@ -330,6 +332,7 @@ def render_lesson_meta(lesson: dict, data: list[dict] | None = None) -> str:
     hardware = lesson.get("hardware") or []
     prereqs = lesson.get("prereqs") or []
     tested = lesson.get("last_tested_gr") or "unknown"
+    est = lesson.get("estimated_time")
     video = lesson.get("video")
     by_id = _lesson_doc_by_id(data or [])
 
@@ -354,6 +357,7 @@ def render_lesson_meta(lesson: dict, data: list[dict] | None = None) -> str:
         ("Hardware", hw_html),
         ("Prereqs", prereq_html),
         ("Tested GR", tested),
+        ("Time", est if est else '<span class="meta-muted">—</span>'),
         ("Video", video_html),
     ]
     lines = ["<!-- lesson-meta:begin -->", '<div class="lesson-meta">']
@@ -556,27 +560,100 @@ def check_local_target(doc: Path, target: str, errors: list[str], warnings: list
         errors.append(f"missing local asset/link: {doc.relative_to(ROOT)} -> {raw}")
 
 
-def cmd_check(screenshot_warnings: str = "all") -> int:
+SEVERITY_ORDER = ["error", "warning", "info"]
+
+
+def _issue(severity: str, code: str, message: str, path: str | None = None, lesson: str | None = None) -> dict:
+    return {"severity": severity, "code": code, "message": message, "path": path, "lesson": lesson}
+
+
+def _emit_issues(issues: list[dict]) -> tuple[int, int, int]:
+    counts = {"error": 0, "warning": 0, "info": 0}
+    for it in issues:
+        sev = it["severity"]
+        counts[sev] = counts.get(sev, 0) + 1
+        label = sev.upper()
+        loc = f" [{it['path']}]" if it.get("path") else ""
+        les = f" ({it['lesson']})" if it.get("lesson") else ""
+        print(f"{label}: {it['message']}{loc}{les}")
+    return counts["error"], counts["warning"], counts["info"]
+
+
+def check_grc_file(p: Path) -> list[dict]:
+    issues = []
+    try:
+        data = yaml.safe_load(p.read_text())
+    except Exception as e:
+        return [_issue("error", "grc-parse", f"invalid GRC YAML: {e}", str(p.relative_to(ROOT)))]
+    if not isinstance(data, dict):
+        return [_issue("error", "grc-structure", "GRC top-level is not a mapping", str(p.relative_to(ROOT)))]
+    for k in ["options", "blocks", "connections"]:
+        if k not in data:
+            issues.append(_issue("error", "grc-missing-key", f"missing top-level key '{k}'", str(p.relative_to(ROOT))))
+    blocks = data.get("blocks") or []
+    if not isinstance(blocks, list):
+        issues.append(_issue("error", "grc-blocks", "'blocks' must be a list", str(p.relative_to(ROOT))))
+        blocks = []
+    block_names = []
+    for b in blocks:
+        if isinstance(b, dict) and b.get("name"):
+            block_names.append(str(b["name"]))
+    seen = set()
+    dupes = set()
+    for bn in block_names:
+        if bn in seen:
+            dupes.add(bn)
+        seen.add(bn)
+    for bn in sorted(dupes):
+        issues.append(_issue("warning", "grc-duplicate-block-name", f"duplicate block instance name '{bn}'", str(p.relative_to(ROOT))))
+    conns = data.get("connections") or []
+    if not isinstance(conns, list):
+        issues.append(_issue("error", "grc-connections", "'connections' must be a list", str(p.relative_to(ROOT))))
+        conns = []
+    block_name_set = set(block_names)
+    for c in conns:
+        if not isinstance(c, list) or len(c) < 4:
+            issues.append(_issue("warning", "grc-connection-shape", "connection entry has unexpected shape", str(p.relative_to(ROOT))))
+            continue
+        src, src_port, dst, dst_port = c[0], c[1], c[2], c[3]
+        for end, label in [(src, "source"), (dst, "sink")]:
+            if block_name_set and str(end) not in block_name_set:
+                issues.append(_issue("warning", "grc-connection-ref", f"connection references unknown {label} block '{end}'", str(p.relative_to(ROOT))))
+    meta = data.get("metadata")
+    if meta is None:
+        issues.append(_issue("info", "grc-metadata", "missing 'metadata' key (normal for some GRC versions)", str(p.relative_to(ROOT))))
+    return issues
+
+
+def cmd_check_grc() -> int:
+    issues = []
+    for p in sorted(FLOWGRAPHS.glob("*.grc")):
+        issues.extend(check_grc_file(p))
+    errs, warns, infos = _emit_issues(issues)
+    print(f"grc: {len(list(FLOWGRAPHS.glob('*.grc')))} files checked, {errs} errors, {warns} warnings, {infos} info")
+    return 1 if errs else 0
+
+
+def collect_check_issues(screenshot_warnings: str = "all") -> list[dict]:
     data = yaml.safe_load(META.read_text())
-    errors: list[str] = []
-    warnings: list[str] = []
+    issues: list[dict] = []
 
     allowed_difficulty = {"beginner", "intermediate", "advanced"}
     required = ["id", "title", "doc", "status", "hardware", "prereqs", "topics", "difficulty", "last_tested_gr"]
-    # metadata checks
     for lesson in data:
+        lid = lesson.get("id")
         for k in required:
             if k not in lesson:
-                errors.append(f"missing field {k}: {lesson.get('id')}")
+                issues.append(_issue("error", "meta-missing-field", f"missing field {k}", lesson=lid))
         diff = lesson.get("difficulty")
         if diff and diff not in allowed_difficulty:
-            errors.append(f"invalid difficulty {diff}: {lesson.get('id')}")
+            issues.append(_issue("error", "meta-difficulty", f"invalid difficulty {diff}", lesson=lid))
         for pre in lesson.get("prereqs", []) or []:
             if not any(x.get("id") == pre for x in data):
-                errors.append(f"missing prereq {pre}: {lesson.get('id')}")
+                issues.append(_issue("error", "meta-prereq", f"missing prereq {pre}", lesson=lid))
         doc = ROOT / lesson["doc"]
         if not doc.exists():
-            errors.append(f"missing doc: {doc}")
+            issues.append(_issue("error", "meta-doc", f"missing doc: {doc.relative_to(ROOT)}", lesson=lid))
         fg = lesson.get("flowgraphs")
         if not fg:
             continue
@@ -587,7 +664,7 @@ def cmd_check(screenshot_warnings: str = "all") -> int:
         for name in names:
             f = FLOWGRAPHS / name
             if not f.exists():
-                errors.append(f"missing flowgraph: {f} ({lesson['id']})")
+                issues.append(_issue("error", "missing-flowgraph", f"missing flowgraph: {f.relative_to(ROOT)}", lesson=lid))
         primary = fg.get("primary")
         primary_policy = fg.get("screenshots", "required")
         if primary:
@@ -599,11 +676,8 @@ def cmd_check(screenshot_warnings: str = "all") -> int:
                 if not needed or primary_policy == "none":
                     continue
                 if not img.exists():
-                    msg = f"missing {kind} image: {img.relative_to(ROOT)} ({lesson['id']})"
-                    if primary_policy == "required":
-                        errors.append(msg)
-                    elif screenshot_warnings == "all":
-                        warnings.append(msg)
+                    sev = "error" if primary_policy == "required" else ("warning" if screenshot_warnings == "all" else "info")
+                    issues.append(_issue(sev, f"missing-{kind}-image", f"missing {kind} image: {img.relative_to(ROOT)}", lesson=lid))
         for o in fg.get("others", []):
             name = o.get("file")
             if not name:
@@ -616,13 +690,9 @@ def cmd_check(screenshot_warnings: str = "all") -> int:
             run_img = DOCS / f"figs/run/{stem}.png"
             for kind, img in [("flow", flow_img), ("run", run_img)]:
                 if not img.exists():
-                    msg = f"missing other {kind} image: {img.relative_to(ROOT)} ({lesson['id']}:{name})"
-                    if policy == "required":
-                        errors.append(msg)
-                    elif screenshot_warnings == "all":
-                        warnings.append(msg)
+                    sev = "error" if policy == "required" else ("warning" if screenshot_warnings == "all" else "info")
+                    issues.append(_issue(sev, f"missing-other-{kind}-image", f"missing other {kind} image: {img.relative_to(ROOT)} ({name})", lesson=lid))
 
-    # generated block checks
     for lesson in data:
         doc = ROOT / lesson["doc"]
         if not doc.exists():
@@ -631,52 +701,74 @@ def cmd_check(screenshot_warnings: str = "all") -> int:
         expected_meta = render_lesson_meta(lesson, data)
         m = re.search(r"<!-- lesson-meta:begin -->.*?<!-- lesson-meta:end -->", text, re.S)
         if not m:
-            errors.append(f"missing lesson-meta block: {doc.relative_to(ROOT)}")
+            issues.append(_issue("error", "missing-meta-block", "missing lesson-meta block", str(doc.relative_to(ROOT)), lesson["id"]))
         elif m.group(0) != expected_meta:
-            errors.append(f"stale lesson-meta block: {doc.relative_to(ROOT)}")
+            issues.append(_issue("error", "stale-meta-block", "stale lesson-meta block", str(doc.relative_to(ROOT)), lesson["id"]))
         expected_nav = render_lesson_nav(lesson, data)
         n = re.search(r"<!-- lesson-nav:begin -->.*?<!-- lesson-nav:end -->", text, re.S)
         if not n:
-            errors.append(f"missing lesson-nav block: {doc.relative_to(ROOT)}")
+            issues.append(_issue("error", "missing-nav-block", "missing lesson-nav block", str(doc.relative_to(ROOT)), lesson["id"]))
         elif n.group(0) != expected_nav:
-            errors.append(f"stale lesson-nav block: {doc.relative_to(ROOT)}")
+            issues.append(_issue("error", "stale-nav-block", "stale lesson-nav block", str(doc.relative_to(ROOT)), lesson["id"]))
 
     idx = DOCS / "index.md"
     if idx.exists():
         t = idx.read_text()
         m = re.search(r"<!-- lessons:begin -->.*?<!-- lessons:end -->", t, re.S)
         if m and m.group(0) != generate_index_block(data):
-            errors.append("stale generated lessons block: docs/index.md")
+            issues.append(_issue("error", "stale-index", "stale generated lessons block", "docs/index.md"))
     summ = DOCS / "SUMMARY.md"
     if summ.exists() and summ.read_text() != generate_summary_text(data):
-        errors.append("stale generated SUMMARY.md")
+        issues.append(_issue("error", "stale-summary", "stale generated SUMMARY.md", "docs/SUMMARY.md"))
+    # dashboard staleness checked in cmd_check to avoid recursion
 
-    # markdown asset/link checks
     link_re = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
     for doc in iter_markdown_files():
         text = doc.read_text()
-        # ignore HTML comments for link checking
         scan_text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
         for m in link_re.finditer(scan_text):
             target = m.group(1).strip()
-            # handle optional title
             if target.startswith("<") and target.endswith(">"):
                 target = target[1:-1]
             if " " in target and not target.startswith("http"):
-                # possible title; keep first token if file-like
                 target = target.split()[0]
-            check_local_target(doc, target, errors, warnings)
+            raw = target.strip()
+            if not raw or raw.startswith("#") or raw.startswith("mailto:") or raw.startswith("javascript:"):
+                continue
+            parsed = urlparse(raw)
+            if parsed.scheme in {"http", "https", "data"}:
+                if parsed.scheme in {"http", "https"}:
+                    prefix = f"{REPO_BLOB}/"
+                    url = raw
+                    if url.startswith(prefix):
+                        rel = unquote(url[len(prefix):])
+                        pth = ROOT / rel
+                        if not pth.exists():
+                            issues.append(_issue("error", "broken-repo-link", f"broken repo link -> {raw}", str(doc.relative_to(ROOT))))
+                continue
+            path_part = unquote(parsed.path)
+            if not path_part:
+                continue
+            if path_part.startswith("/"):
+                pth = ROOT / path_part.lstrip("/")
+            else:
+                pth = (doc.parent / path_part).resolve()
+            try:
+                pth.relative_to(ROOT)
+            except Exception:
+                issues.append(_issue("warning", "external-local-path", f"external-local path -> {raw}", str(doc.relative_to(ROOT))))
+                continue
+            if not pth.exists():
+                issues.append(_issue("error", "missing-local-target", f"missing local asset/link -> {raw}", str(doc.relative_to(ROOT))))
 
-    # SUMMARY checks
     summary = DOCS / "SUMMARY.md"
     if summary.exists():
         for m in re.finditer(r"\(([^)]+\.md)\)", summary.read_text()):
             target = m.group(1)
-            p = (DOCS / target).resolve()
-            if not p.exists():
-                errors.append(f"missing SUMMARY target: {target}")
+            pth = (DOCS / target).resolve()
+            if not pth.exists():
+                issues.append(_issue("error", "missing-summary-target", f"missing SUMMARY target: {target}", "docs/SUMMARY.md"))
 
-    # orphan/coverage checks
     referenced_grc = set()
     for lesson in data:
         fg = lesson.get("flowgraphs") or {}
@@ -687,9 +779,8 @@ def cmd_check(screenshot_warnings: str = "all") -> int:
                 referenced_grc.add(o["file"])
     for p in FLOWGRAPHS.glob("*.grc"):
         if p.name not in referenced_grc:
-            warnings.append(f"orphan flowgraph not referenced by metadata: {p.relative_to(ROOT)}")
+            issues.append(_issue("warning", "orphan-flowgraph", f"orphan flowgraph not referenced by metadata: {p.name}", str(p.relative_to(ROOT))))
 
-    # screenshot coverage: find image files under docs/figs referenced nowhere
     referenced_figs = set()
     for doc in iter_markdown_files():
         text = doc.read_text()
@@ -702,7 +793,6 @@ def cmd_check(screenshot_warnings: str = "all") -> int:
             target = unquote(m.group(1).strip())
             if target.startswith("figs/"):
                 referenced_figs.add((DOCS / target).resolve())
-    # also include metadata-implied figs
     for lesson in data:
         fg = lesson.get("flowgraphs") or {}
         primary = fg.get("primary")
@@ -716,23 +806,34 @@ def cmd_check(screenshot_warnings: str = "all") -> int:
                 stem = Path(name).stem
                 referenced_figs.add((DOCS / f"figs/flow/{stem}.png").resolve())
                 referenced_figs.add((DOCS / f"figs/run/{stem}.png").resolve())
-
     for p in DOCS.glob("figs/**/*"):
         if not p.is_file():
             continue
         if p.suffix.lower() not in {".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".pdf"}:
             continue
         if p.resolve() not in referenced_figs:
-            warnings.append(f"unreferenced figure/asset: {p.relative_to(ROOT)}")
+            issues.append(_issue("info", "unreferenced-asset", f"unreferenced figure/asset: {p.relative_to(ROOT)}", str(p.relative_to(ROOT))))
 
-    for w in warnings:
-        print(f"WARNING: {w}")
-    if errors:
-        for e in errors:
-            print(f"ERROR: {e}")
-        print(f"{len(errors)} errors, {len(warnings)} warnings")
+    # GRC smoke validation
+    for p in sorted(FLOWGRAPHS.glob("*.grc")):
+        issues.extend(check_grc_file(p))
+
+    return issues
+
+
+def cmd_check(screenshot_warnings: str = "all") -> int:
+    issues = collect_check_issues(screenshot_warnings=screenshot_warnings)
+    data = yaml.safe_load(META.read_text())
+    dash = DOCS / "dashboard.md"
+    if dash.exists():
+        expected = generate_dashboard_text(data, issues)
+        if dash.read_text() != expected:
+            issues.append(_issue("error", "stale-dashboard", "stale generated dashboard.md", "docs/dashboard.md"))
+    errs, warns, infos = _emit_issues(issues)
+    if errs:
+        print(f"{errs} errors, {warns} warnings, {infos} info")
         return 1
-    print(f"ok: {len(data)} lessons checked, {len(warnings)} warnings")
+    print(f"ok: {len(data)} lessons checked, {errs} errors, {warns} warnings, {infos} info")
     return 0
 
 
@@ -813,6 +914,10 @@ def generate_summary_text(data: list[dict]) -> str:
             title = l["title"].replace(" --- ", " — ", 1)
             lines.append(f"- [{title}]({Path(l['doc']).name})")
     lines.append("")
+    lines.append("# Project")
+    lines.append("")
+    lines.append("- [Dashboard](dashboard.md)")
+    lines.append("")
     return "\n".join(lines)
 
 
@@ -834,6 +939,115 @@ def cmd_generate_index() -> int:
     return 0
 
 
+def generate_dashboard_text(data: list[dict], issues: list[dict]) -> str:
+    total = len(data)
+    core = [l for l in data if int(re.match(r"lesson(\d+)", l["id"]).group(1)) <= 23]
+    extra = [l for l in data if int(re.match(r"lesson(\d+)", l["id"]).group(1)) >= 24]
+    by_status = {}
+    by_diff = {}
+    by_hw = {}
+    for l in data:
+        by_status[l.get("status","unknown")] = by_status.get(l.get("status","unknown"),0)+1
+        by_diff[l.get("difficulty","unknown")] = by_diff.get(l.get("difficulty","unknown"),0)+1
+        for h in (l.get("hardware") or ["simulation/none"]):
+            by_hw[h]=by_hw.get(h,0)+1
+    err_n = sum(1 for i in issues if i["severity"]=="error")
+    warn_n = sum(1 for i in issues if i["severity"]=="warning")
+    info_n = sum(1 for i in issues if i["severity"]=="info")
+
+    lines = ["# Project Dashboard", "", "Generated from `metadata/lessons.yml` by `python3 tools/lesson_metadata.py generate-dashboard`.", "", "## Coverage", "", 
+             f"- **Lessons:** {total} ({len(core)} core, {len(extra)} extra)", 
+             f"- **Status:** " + ", ".join(f"{k} {v}" for k,v in sorted(by_status.items())),
+             f"- **Difficulty:** " + ", ".join(f"{k} {v}" for k,v in sorted(by_diff.items())),
+             f"- **Hardware tags:** " + ", ".join(f"{k} {v}" for k,v in sorted(by_hw.items())),
+             f"- **Check summary:** {err_n} errors, {warn_n} warnings, {info_n} info",
+             ""]
+
+    lines += ["## Tracks", "", "| Track | Lessons | Stable | Draft | Video |", "|---|---:|---:|---:|---:|"]
+    for name, items in [("Core (1-23)", core), ("Extra (24-38)", extra)]:
+        stable=sum(1 for l in items if l.get("status")=="stable")
+        draft=sum(1 for l in items if l.get("status")=="draft")
+        vid=sum(1 for l in items if l.get("video"))
+        lines.append(f"| {name} | {len(items)} | {stable} | {draft} | {vid} |")
+    lines.append("")
+
+    draft_lessons = [l for l in data if l.get("status")=="draft"]
+    lines += ["## Draft Lessons", ""]
+    if draft_lessons:
+        lines += ["| Lesson | Difficulty | Hardware | Video |", "|---|---|---|---|"]
+        for l in draft_lessons:
+            hw = ", ".join(l.get("hardware") or []) or "simulation/none"
+            vid = f"[YouTube]({l['video']})" if l.get("video") else "—"
+            lines.append(f"| [{l['title']}]({Path(l['doc']).name}) | {l.get('difficulty','')} | {hw} | {vid} |")
+    else:
+        lines.append("No draft lessons.")
+    lines.append("")
+
+    # Coverage/issues by severity
+    by_sev = {"error": [], "warning": [], "info": []}
+    for it in issues:
+        by_sev.setdefault(it["severity"], []).append(it)
+    lines += ["## Quality Report", "", "Issues reported by `check` (severity-based).", ""]
+    for sev in ["error","warning","info"]:
+        items = by_sev.get(sev, [])
+        lines.append(f"### {sev.title()}s ({len(items)})")
+        lines.append("")
+        if not items:
+            lines.append(f"No {sev}s.")
+            lines.append("")
+            continue
+        # group by code
+        codes = {}
+        for it in items:
+            codes.setdefault(it["code"], []).append(it)
+        lines.append("| Code | Count | Example |")
+        lines.append("|---|---:|---|")
+        for code, grp in sorted(codes.items(), key=lambda kv: (-len(kv[1]), kv[0])):
+            ex = grp[0]["message"]
+            if grp[0].get("path"):
+                ex += f" [{grp[0]['path']}]"
+            ex = ex.replace("|","\\|")
+            if len(ex)>120: ex=ex[:117]+"..."
+            lines.append(f"| `{code}` | {len(grp)} | {ex} |")
+        lines.append("")
+
+    missing = [i for i in issues if "missing" in i["code"] and "image" in i["code"]]
+    lines += ["## Missing Screenshot Coverage", ""]
+    if missing:
+        lines.append(f"{len(missing)} missing screenshot issue(s) detected by policy.")
+        lines.append("")
+        lines += ["| Severity | Lesson | Message |", "|---|---|---|"]
+        for it in missing[:50]:
+            msg=it['message'].replace('|','\\|')
+            lines.append(f"| {it['severity']} | {it.get('lesson','')} | {msg} |")
+        if len(missing)>50:
+            lines.append("")
+            lines.append(f"_...and {len(missing)-50} more._")
+    else:
+        lines.append("No missing screenshots reported by current policy.")
+    lines.append("")
+    lines.append("## Notes")
+    lines.append("")
+    lines.append("- This page is generated; edit `metadata/lessons.yml` or tooling, not this file manually.")
+    lines.append("- GRC smoke validation is static (YAML structure, keys, block names, connections). Runtime `grcc` validation is not run in CI.")
+    lines.append("")
+    return "\n".join(lines)
+
+
+def cmd_generate_dashboard() -> int:
+    data = yaml.safe_load(META.read_text())
+    issues = collect_check_issues()
+    p = DOCS / "dashboard.md"
+    text = generate_dashboard_text(data, issues)
+    old = p.read_text() if p.exists() else ""
+    if text != old:
+        p.write_text(text)
+        print(f"updated {p}")
+    else:
+        print("dashboard unchanged")
+    return 0
+
+
 def cmd_generate_summary() -> int:
     data = yaml.safe_load(META.read_text())
     p = DOCS / "SUMMARY.md"
@@ -848,7 +1062,7 @@ def cmd_generate_summary() -> int:
 
 
 def main() -> int:
-    cmds = {"extract", "render", "check", "enrich", "generate-index", "generate-summary", "generate"}
+    cmds = {"extract", "render", "check", "check-grc", "enrich", "generate-index", "generate-summary", "generate-dashboard", "generate"}
     args = sys.argv[1:]
     if not args or args[0] not in cmds:
         print(__doc__)
@@ -864,14 +1078,20 @@ def main() -> int:
         return cmd_render()
     if cmd == "enrich":
         return cmd_enrich()
+    if cmd == "check-grc":
+        return cmd_check_grc()
     if cmd == "generate-index":
         return cmd_generate_index()
     if cmd == "generate-summary":
         return cmd_generate_summary()
+    if cmd == "generate-dashboard":
+        return cmd_generate_dashboard()
     if cmd == "generate":
-        rc1 = cmd_generate_index()
-        rc2 = cmd_generate_summary()
-        return rc1 or rc2
+        rc = 0
+        rc |= cmd_generate_index()
+        rc |= cmd_generate_summary()
+        rc |= cmd_generate_dashboard()
+        return rc
     return cmd_check(screenshot_warnings=screenshot_warnings)
 
 

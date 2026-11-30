@@ -8,9 +8,10 @@
   <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="badge badge-hw">rtl-sdr</span> <span class="badge badge-hw">pluto</span></span></div>
   <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson11.md">lesson11</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">60 min</span></div>
   <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=EHQcuFuQA5w">YouTube</a></span></div>
 </div>
-<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">am</span> <span class="badge badge-topic">bpsk</span> <span class="badge badge-topic">psk</span> <span class="badge badge-topic">costas-loop</span> <span class="badge badge-topic">timing-recovery</span> <span class="badge badge-topic">constellation</span></div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">psk</span> <span class="badge badge-topic">bpsk</span> <span class="badge badge-topic">pluto</span> <span class="badge badge-topic">rtl-sdr</span> <span class="badge badge-topic">costas-loop</span> <span class="badge badge-topic">timing-recovery</span></div>
 <!-- lesson-meta:end -->
 
 Last time, we used a vector of values to modulate the amplitude of the carrier wave, which allowed us to send symbols which could contain more information than a single bit. In **binary phase-shift keying** (BPSK) we multiply the carrier wave either by 1 or -1. It is common to associate the amplitude of 1 with the binary value 0 and the amplitude of -1 to the binary value 1, which has a simple mapping to the binary XOR operator.
@@ -43,7 +44,7 @@ Because the Pluto and RTL-SDR clocks differ, the received constellation spins. I
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson12_PSK_Pluto_to_RTL_SDR.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson12_PSK_Pluto_to_RTL_SDR.grc)
+[`lesson12_PSK_Pluto_to_RTL_SDR.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson12_PSK_Pluto_to_RTL_SDR.grc)
 
 [![lesson12_PSK_Pluto_to_RTL_SDR flowgraph](figs/flow/lesson12_PSK_Pluto_to_RTL_SDR.png)](figs/flow/lesson12_PSK_Pluto_to_RTL_SDR.png)
 
@@ -51,7 +52,7 @@ Because the Pluto and RTL-SDR clocks differ, the received constellation spins. I
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
+All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

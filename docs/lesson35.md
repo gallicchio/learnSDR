@@ -6,11 +6,12 @@
   <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-draft">draft</span></span></div>
   <div class="meta-item"><span class="meta-label">Difficulty</span><span class="meta-value"><span class="badge badge-difficulty-intermediate">intermediate</span></span></div>
   <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="meta-muted">none / simulation</span></span></div>
-  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson34.md">lesson34</a></span></div>
+  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson07.md">lesson07</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">45 min</span></div>
   <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><span class="meta-muted">No video</span></span></div>
 </div>
-<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">correlation</span> <span class="badge badge-topic">barker-code</span> <span class="badge badge-topic">simulation</span></div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">correlation</span> <span class="badge badge-topic">matched-filter</span> <span class="badge badge-topic">barker-code</span> <span class="badge badge-topic">detection</span> <span class="badge badge-topic">simulation</span></div>
 <!-- lesson-meta:end -->
 
 > **No video for this lesson.** Lessons 24--38 were drafted in October 2026 with the help of an AI assistant (Claude) in the spirit of the lessons above, and tested on the same RTL-SDR / PlutoSDR / B210 setup. They are less polished than the video lessons; corrections and pull requests are welcome.
@@ -33,7 +34,7 @@ The second plot sends pure noise through the correlator: no peaks, just noise wi
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson35_Correlation.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson35_Correlation.grc)
+[`lesson35_Correlation.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson35_Correlation.grc)
 
 [![lesson35_Correlation flowgraph](figs/flow/lesson35_Correlation.png)](figs/flow/lesson35_Correlation.png)
 
@@ -43,7 +44,7 @@ Running with the Barker code: a peak of 13 at every code, +/-1 sidelobes; pure n
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
+All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

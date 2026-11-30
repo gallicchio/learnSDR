@@ -6,11 +6,12 @@
   <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-draft">draft</span></span></div>
   <div class="meta-item"><span class="meta-label">Difficulty</span><span class="meta-value"><span class="badge badge-difficulty-intermediate">intermediate</span></span></div>
   <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="meta-muted">none / simulation</span></span></div>
-  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson26.md">lesson26</a></span></div>
+  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson16.md">lesson16</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">45 min</span></div>
   <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><span class="meta-muted">No video</span></span></div>
 </div>
-<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">noise</span> <span class="badge badge-topic">snr</span> <span class="badge badge-topic">constellation</span> <span class="badge badge-topic">simulation</span></div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">noise</span> <span class="badge badge-topic">snr</span> <span class="badge badge-topic">awgn</span> <span class="badge badge-topic">constellation</span> <span class="badge badge-topic">simulation</span></div>
 <!-- lesson-meta:end -->
 
 > **No video for this lesson.** Lessons 24--38 were drafted in October 2026 with the help of an AI assistant (Claude) in the spirit of the lessons above, and tested on the same RTL-SDR / PlutoSDR / B210 setup. They are less polished than the video lessons; corrections and pull requests are welcome.
@@ -36,7 +37,7 @@ The receiver is the usual AGC → Symbol Sync → Costas loop. The bottom chain 
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson27_Noise_SNR_Constellation.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson27_Noise_SNR_Constellation.grc)
+[`lesson27_Noise_SNR_Constellation.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson27_Noise_SNR_Constellation.grc)
 
 [![lesson27_Noise_SNR_Constellation flowgraph](figs/flow/lesson27_Noise_SNR_Constellation.png)](figs/flow/lesson27_Noise_SNR_Constellation.png)
 
@@ -46,7 +47,7 @@ Running with noise_voltage = 0.3 (about 25 dB Es/N0): the clusters spread and th
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
+All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

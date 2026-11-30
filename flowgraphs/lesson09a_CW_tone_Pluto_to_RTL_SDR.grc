@@ -24,23 +24,12 @@ options:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [7, 7]
+    coordinate:
+    - 7
+    - 7
     rotation: 0
     state: enabled
-
 blocks:
-- name: center_freq
-  id: variable
-  parameters:
-    comment: ''
-    value: 915*1000*1000
-  states:
-    bus_sink: false
-    bus_source: false
-    bus_structure: null
-    coordinate: [294, 15]
-    rotation: 0
-    state: disabled
 - name: center_freq
   id: variable
   parameters:
@@ -50,7 +39,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [265, 88]
+    coordinate:
+    - 265
+    - 88
     rotation: 0
     state: enabled
 - name: rx_gain
@@ -71,7 +62,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [63, 378]
+    coordinate:
+    - 63
+    - 378
     rotation: 0
     state: true
 - name: samp_rate
@@ -83,7 +76,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [184, 12]
+    coordinate:
+    - 184
+    - 12
     rotation: 0
     state: enabled
 - name: signal_freq
@@ -104,7 +99,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [378, 124]
+    coordinate:
+    - 378
+    - 124
     rotation: 0
     state: enabled
 - name: tx_attenuation
@@ -125,7 +122,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [630, 43]
+    coordinate:
+    - 630
+    - 43
     rotation: 0
     state: true
 - name: analog_sig_source_x_0
@@ -148,7 +147,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [333, 236]
+    coordinate:
+    - 333
+    - 236
     rotation: 0
     state: true
 - name: iio_pluto_sink_0
@@ -174,7 +175,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [612, 177]
+    coordinate:
+    - 612
+    - 177
     rotation: 0
     state: true
 - name: iio_pluto_source_0
@@ -205,7 +208,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [70, 705]
+    coordinate:
+    - 70
+    - 705
     rotation: 0
     state: disabled
 - name: qtgui_freq_sink_x_0
@@ -286,7 +291,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [619, 442]
+    coordinate:
+    - 619
+    - 442
     rotation: 0
     state: enabled
 - name: qtgui_freq_sink_x_0_0
@@ -367,7 +374,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [440, 696]
+    coordinate:
+    - 440
+    - 696
     rotation: 0
     state: enabled
 - name: qtgui_time_sink_x_0
@@ -464,7 +473,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [607, 355]
+    coordinate:
+    - 607
+    - 355
     rotation: 0
     state: true
 - name: qtgui_time_sink_x_0_0
@@ -561,7 +572,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [430, 618]
+    coordinate:
+    - 430
+    - 618
     rotation: 0
     state: enabled
 - name: rtlsdr_source_0
@@ -918,18 +931,36 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [66, 494]
+    coordinate:
+    - 66
+    - 494
     rotation: 0
     state: enabled
-
 connections:
-- [analog_sig_source_x_0, '0', iio_pluto_sink_0, '0']
-- [analog_sig_source_x_0, '0', qtgui_freq_sink_x_0, '0']
-- [analog_sig_source_x_0, '0', qtgui_time_sink_x_0, '0']
-- [iio_pluto_source_0, '0', qtgui_time_sink_x_0_0, '0']
-- [rtlsdr_source_0, '0', qtgui_freq_sink_x_0_0, '0']
-- [rtlsdr_source_0, '0', qtgui_time_sink_x_0_0, '0']
-
+- - analog_sig_source_x_0
+  - '0'
+  - iio_pluto_sink_0
+  - '0'
+- - analog_sig_source_x_0
+  - '0'
+  - qtgui_freq_sink_x_0
+  - '0'
+- - analog_sig_source_x_0
+  - '0'
+  - qtgui_time_sink_x_0
+  - '0'
+- - iio_pluto_source_0
+  - '0'
+  - qtgui_time_sink_x_0_0
+  - '0'
+- - rtlsdr_source_0
+  - '0'
+  - qtgui_freq_sink_x_0_0
+  - '0'
+- - rtlsdr_source_0
+  - '0'
+  - qtgui_time_sink_x_0_0
+  - '0'
 metadata:
   file_format: 1
   grc_version: 3.10.12.0

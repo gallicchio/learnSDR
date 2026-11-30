@@ -6,11 +6,12 @@
   <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-draft">draft</span></span></div>
   <div class="meta-item"><span class="meta-label">Difficulty</span><span class="meta-value"><span class="badge badge-difficulty-advanced">advanced</span></span></div>
   <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="badge badge-hw">b210</span></span></div>
-  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson32.md">lesson32</a></span></div>
+  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson08a.md">lesson08a</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">75 min</span></div>
   <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><span class="meta-muted">No video</span></span></div>
 </div>
-<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">b210</span> <span class="badge badge-topic">two-antenna</span> <span class="badge badge-topic">phase</span> <span class="badge badge-topic">direction-finding</span></div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">b210</span> <span class="badge badge-topic">two-channel</span> <span class="badge badge-topic">phase-difference</span> <span class="badge badge-topic">direction-finding</span> <span class="badge badge-topic">usrp</span></div>
 <!-- lesson-meta:end -->
 
 > **No video for this lesson.** Lessons 24--38 were drafted in October 2026 with the help of an AI assistant (Claude) in the spirit of the lessons above, and tested on the same RTL-SDR / PlutoSDR / B210 setup. They are less polished than the video lessons; corrections and pull requests are welcome.
@@ -32,7 +33,7 @@ The phase difference also contains a fixed offset from cable lengths and the B21
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson33_B210_Two_Antenna_Phase.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson33_B210_Two_Antenna_Phase.grc)
+[`lesson33_B210_Two_Antenna_Phase.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson33_B210_Two_Antenna_Phase.grc)
 
 [![lesson33_B210_Two_Antenna_Phase flowgraph](figs/flow/lesson33_B210_Two_Antenna_Phase.png)](figs/flow/lesson33_B210_Two_Antenna_Phase.png)
 
@@ -42,7 +43,7 @@ Running: both B210 channels see the Pluto tone; their phase difference is steady
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
+All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

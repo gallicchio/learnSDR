@@ -24,10 +24,11 @@ options:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [8, 8]
+    coordinate:
+    - 8
+    - 8
     rotation: 0
     state: enabled
-
 blocks:
 - name: LPF_decimation
   id: variable
@@ -38,7 +39,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [480, 67]
+    coordinate:
+    - 480
+    - 67
     rotation: 0
     state: true
 - name: audio_rate
@@ -50,7 +53,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [724, 12]
+    coordinate:
+    - 724
+    - 12
     rotation: 0
     state: enabled
 - name: rf_gain
@@ -71,7 +76,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [272, 115]
+    coordinate:
+    - 272
+    - 115
     rotation: 0
     state: true
 - name: samp_rate
@@ -83,7 +90,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [184, 12]
+    coordinate:
+    - 184
+    - 12
     rotation: 0
     state: enabled
 - name: tune
@@ -104,30 +113,11 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [24, 114]
+    coordinate:
+    - 24
+    - 114
     rotation: 0
     state: true
-- name: tune
-  id: variable_qtgui_range
-  parameters:
-    comment: ''
-    gui_hint: ''
-    label: ''
-    min_len: '200'
-    orient: QtCore.Qt.Horizontal
-    rangeType: float
-    start: '420'
-    step: '0.001'
-    stop: '450'
-    value: '444'
-    widget: counter_slider
-  states:
-    bus_sink: false
-    bus_source: false
-    bus_structure: null
-    coordinate: [148, 114]
-    rotation: 0
-    state: disabled
 - name: analog_nbfm_rx_0
   id: analog_nbfm_rx
   parameters:
@@ -144,7 +134,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [707, 128]
+    coordinate:
+    - 707
+    - 128
     rotation: 0
     state: true
 - name: audio_sink_0
@@ -161,7 +153,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [978, 152]
+    coordinate:
+    - 978
+    - 152
     rotation: 0
     state: true
 - name: low_pass_filter_1
@@ -185,7 +179,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [476, 135]
+    coordinate:
+    - 476
+    - 135
     rotation: 0
     state: true
 - name: osmosdr_source_0
@@ -542,7 +538,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [78, 460]
+    coordinate:
+    - 78
+    - 460
     rotation: 0
     state: disabled
 - name: qtgui_freq_sink_x_0
@@ -623,7 +621,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [459, 359]
+    coordinate:
+    - 459
+    - 359
     rotation: 0
     state: enabled
 - name: qtgui_freq_sink_x_0_0
@@ -704,7 +704,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [718, 242]
+    coordinate:
+    - 718
+    - 242
     rotation: 0
     state: enabled
 - name: qtgui_freq_sink_x_1
@@ -785,7 +787,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [978, 218]
+    coordinate:
+    - 978
+    - 218
     rotation: 0
     state: enabled
 - name: rtlsdr_source_0
@@ -1142,20 +1146,44 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [68, 234]
+    coordinate:
+    - 68
+    - 234
     rotation: 0
     state: enabled
-
 connections:
-- [analog_nbfm_rx_0, '0', audio_sink_0, '0']
-- [analog_nbfm_rx_0, '0', qtgui_freq_sink_x_1, '0']
-- [low_pass_filter_1, '0', analog_nbfm_rx_0, '0']
-- [low_pass_filter_1, '0', qtgui_freq_sink_x_0_0, '0']
-- [osmosdr_source_0, '0', low_pass_filter_1, '0']
-- [osmosdr_source_0, '0', qtgui_freq_sink_x_0, '0']
-- [rtlsdr_source_0, '0', low_pass_filter_1, '0']
-- [rtlsdr_source_0, '0', qtgui_freq_sink_x_0, '0']
-
+- - analog_nbfm_rx_0
+  - '0'
+  - audio_sink_0
+  - '0'
+- - analog_nbfm_rx_0
+  - '0'
+  - qtgui_freq_sink_x_1
+  - '0'
+- - low_pass_filter_1
+  - '0'
+  - analog_nbfm_rx_0
+  - '0'
+- - low_pass_filter_1
+  - '0'
+  - qtgui_freq_sink_x_0_0
+  - '0'
+- - osmosdr_source_0
+  - '0'
+  - low_pass_filter_1
+  - '0'
+- - osmosdr_source_0
+  - '0'
+  - qtgui_freq_sink_x_0
+  - '0'
+- - rtlsdr_source_0
+  - '0'
+  - low_pass_filter_1
+  - '0'
+- - rtlsdr_source_0
+  - '0'
+  - qtgui_freq_sink_x_0
+  - '0'
 metadata:
   file_format: 1
   grc_version: 3.10.12.0

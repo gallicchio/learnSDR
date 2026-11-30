@@ -7,8 +7,15 @@
     <a class="primary" href="installation.md">Get Started</a>
     <a href="lesson01.md">Start Lesson 1</a>
     <a href="https://www.youtube.com/watch?v=tj_9p_rXULM&list=PLywxmTaHNUNyKmgF70q8q3QHYIw_LFbrX&index=1">YouTube Playlist</a>
-    <a href="https://github.com/gallicchio/learnSDR">GitHub</a>
+    <a href="https://github.com/esmaeelE/learnSDR">GitHub</a>
   </div>
+</div>
+
+<div class="stats-grid">
+  <div class="stat-card"><span class="stat-value">40</span><span class="stat-label">Lessons</span></div>
+  <div class="stat-card"><span class="stat-value">25</span><span class="stat-label">Stable</span></div>
+  <div class="stat-card"><span class="stat-value">15</span><span class="stat-label">Draft / Extra</span></div>
+  <div class="stat-card"><span class="stat-value">80+</span><span class="stat-label">Flowgraphs</span></div>
 </div>
 
 The flowgraphs in the repository have been updated and re-tested with GNU Radio 3.10 (October 2026, Ubuntu 26.04 LTS). The videos were recorded with GNU Radio 3.8 in 2021. The blocks look the same, only a few parameters moved around.
@@ -18,6 +25,7 @@ The flowgraphs in the repository have been updated and re-tested with GNU Radio 
   <div class="quick-card"><h3>RTL-SDR + PlutoSDR</h3><p>Add transmit/receive and modulation labs from <a href="lesson08a.md">Lesson 8a</a> onward.</p></div>
   <div class="quick-card"><h3>Simulation / no hardware</h3><p>Try <a href="lesson27.md">Lesson 27</a>, <a href="lesson28.md">Lesson 28</a>, <a href="lesson29.md">Lesson 29</a>, and other simulation lessons.</p></div>
   <div class="quick-card"><h3>Build & run docs</h3><p>Use <code>mdbook serve</code> for local preview. See <a href="installation.md">Installation</a> for SDR setup.</p></div>
+  <div class="quick-card"><h3>Project status</h3><p>Track lesson coverage, draft status, and quality checks on the <a href="dashboard.md">Dashboard</a>.</p></div>
 </div>
 
 <!-- lessons:begin -->

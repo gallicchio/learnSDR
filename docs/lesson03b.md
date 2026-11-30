@@ -8,9 +8,10 @@
   <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="meta-muted">none / simulation</span></span></div>
   <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson03a.md">lesson03a</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">30 min</span></div>
   <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=DDsteHP7sFg">YouTube</a></span></div>
 </div>
-<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">am</span> <span class="badge badge-topic">filters</span> <span class="badge badge-topic">constellation</span></div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">negative-frequencies</span> <span class="badge badge-topic">complex-signals</span> <span class="badge badge-topic">fft</span> <span class="badge badge-topic">simulation</span></div>
 <!-- lesson-meta:end -->
 
 <!-- [ ![video](figs/video/03-negative-frequencies.jpg)](https://youtu.be/DDsteHP7sFg) -->
@@ -82,7 +83,7 @@ where $$3! = 3\times 2\times 1 = 6$$ and $$n! = n (n-1) (n-2) \cdots (2) (1)$$ i
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson03hw1_complexPlot_Plus_Complex_Conjugate.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson03hw1_complexPlot_Plus_Complex_Conjugate.grc)
+[`lesson03hw1_complexPlot_Plus_Complex_Conjugate.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson03hw1_complexPlot_Plus_Complex_Conjugate.grc)
 
 [![lesson03hw1_complexPlot_Plus_Complex_Conjugate flowgraph](figs/flow/lesson03hw1_complexPlot_Plus_Complex_Conjugate.png)](figs/flow/lesson03hw1_complexPlot_Plus_Complex_Conjugate.png)
 
@@ -92,14 +93,14 @@ Running: a cosine plus its complex conjugate is real:
 
 Other flowgraphs for this lesson:
 
-- [`lesson03hw2_plots_square_triangle.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson03hw2_plots_square_triangle.grc) *(hardware)*
-- [`lesson03hw3_complexPlotsMultiplyComplexExponentials.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson03hw3_complexPlotsMultiplyComplexExponentials.grc) *(hardware)*
-- [`lesson03hw4_complexPlotsMultiplyCosines.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson03hw4_complexPlotsMultiplyCosines.grc) *(hardware)*
-- [`lesson03hw5_complexPlotsHarmonics.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson03hw5_complexPlotsHarmonics.grc) *(hardware)*
+- [`lesson03hw2_plots_square_triangle.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson03hw2_plots_square_triangle.grc) *(hardware)*
+- [`lesson03hw3_complexPlotsMultiplyComplexExponentials.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson03hw3_complexPlotsMultiplyComplexExponentials.grc) *(hardware)*
+- [`lesson03hw4_complexPlotsMultiplyCosines.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson03hw4_complexPlotsMultiplyCosines.grc) *(hardware)*
+- [`lesson03hw5_complexPlotsHarmonics.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson03hw5_complexPlotsHarmonics.grc) *(hardware)*
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
+All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

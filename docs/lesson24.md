@@ -6,11 +6,12 @@
   <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-draft">draft</span></span></div>
   <div class="meta-item"><span class="meta-label">Difficulty</span><span class="meta-value"><span class="badge badge-difficulty-intermediate">intermediate</span></span></div>
   <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="badge badge-hw">rtl-sdr</span> <span class="badge badge-hw">pluto</span></span></div>
-  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson23.md">lesson23</a></span></div>
+  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson12.md">lesson12</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">60 min</span></div>
   <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><span class="meta-muted">No video</span></span></div>
 </div>
-<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">fsk</span> <span class="badge badge-topic">digital-modulation</span> <span class="badge badge-topic">rtl-sdr</span> <span class="badge badge-topic">pluto</span></div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">fsk</span> <span class="badge badge-topic">bfsk</span> <span class="badge badge-topic">4fsk</span> <span class="badge badge-topic">pluto</span> <span class="badge badge-topic">rtl-sdr</span></div>
 <!-- lesson-meta:end -->
 
 > **No video for this lesson.** Lessons 24--38 were drafted in October 2026 with the help of an AI assistant (Claude) in the spirit of the lessons above, and tested on the same RTL-SDR / PlutoSDR / B210 setup. They are less polished than the video lessons; corrections and pull requests are welcome.
@@ -36,7 +37,7 @@ The price is bandwidth: two tones 20 kHz apart switching every 100 µs use far m
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson24_FSKhardware.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson24_FSKhardware.grc)
+[`lesson24_FSKhardware.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson24_FSKhardware.grc)
 
 [![lesson24_FSKhardware flowgraph](figs/flow/lesson24_FSKhardware.png)](figs/flow/lesson24_FSKhardware.png)
 
@@ -46,11 +47,11 @@ Running: 2-FSK from the Pluto, demodulated by the RTL-SDR; the top trace is the 
 
 Other flowgraphs for this lesson:
 
-- [`lesson24b_4FSK_Pluto_to_RTL.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson24b_4FSK_Pluto_to_RTL.grc) --- 4-FSK over the air: four demodulated levels, four histogram peaks, stacked eyes *(pluto-to-rtl, pluto, rtl-sdr)*
+- [`lesson24b_4FSK_Pluto_to_RTL.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson24b_4FSK_Pluto_to_RTL.grc) --- 4-FSK over the air: four demodulated levels, four histogram peaks, stacked eyes *(pluto-to-rtl, pluto, rtl-sdr)*
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
+All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

@@ -8,9 +8,10 @@
   <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="badge badge-hw">rtl-sdr</span></span></div>
   <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson22.md">lesson22</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">75 min</span></div>
   <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=4YO1XSVMtqI">YouTube</a></span></div>
 </div>
-<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">am</span> <span class="badge badge-topic">ook</span> <span class="badge badge-topic">gps</span> <span class="badge badge-topic">radar</span> <span class="badge badge-topic">correlation</span> <span class="badge badge-topic">doppler</span></div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">gps</span> <span class="badge badge-topic">rtl-sdr</span> <span class="badge badge-topic">correlation</span> <span class="badge badge-topic">acquisition</span> <span class="badge badge-topic">signal-processing</span></div>
 <!-- lesson-meta:end -->
 
 I use an RTL-SDR and a cheap GPS antenna to see some some of the Global Positioning System (GPS) satellite transmissions.
@@ -42,19 +43,19 @@ A more sophisticated result with better fine-tuning of the carrier offset:
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson23_GPS_RTL_SDR_calculateCA_simplified.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson23_GPS_RTL_SDR_calculateCA_simplified.grc)
+[`lesson23_GPS_RTL_SDR_calculateCA_simplified.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson23_GPS_RTL_SDR_calculateCA_simplified.grc)
 
 [![lesson23_GPS_RTL_SDR_calculateCA_simplified flowgraph](figs/flow/lesson23_GPS_RTL_SDR_calculateCA_simplified.png)](figs/flow/lesson23_GPS_RTL_SDR_calculateCA_simplified.png)
 
 Other flowgraphs for this lesson:
 
-- [`lesson23_GPS_RTL_SDR_calculateCA_shift.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson23_GPS_RTL_SDR_calculateCA_shift.grc) *(rtl-sdr)*
-- [`lesson23_GPS_RTL_SDR_from_known_cacodes.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson23_GPS_RTL_SDR_from_known_cacodes.grc) *(rtl-sdr)*
-- [`lesson23_GPS_RTL_SDR_calculateCA_old_resampled.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson23_GPS_RTL_SDR_calculateCA_old_resampled.grc) *(rtl-sdr-legacy, rtl-sdr)*
+- [`lesson23_GPS_RTL_SDR_calculateCA_shift.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson23_GPS_RTL_SDR_calculateCA_shift.grc) *(rtl-sdr)*
+- [`lesson23_GPS_RTL_SDR_from_known_cacodes.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson23_GPS_RTL_SDR_from_known_cacodes.grc) *(rtl-sdr)*
+- [`lesson23_GPS_RTL_SDR_calculateCA_old_resampled.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson23_GPS_RTL_SDR_calculateCA_old_resampled.grc) *(rtl-sdr-legacy, rtl-sdr)*
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
+All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

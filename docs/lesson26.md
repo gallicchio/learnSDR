@@ -6,11 +6,12 @@
   <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-draft">draft</span></span></div>
   <div class="meta-item"><span class="meta-label">Difficulty</span><span class="meta-value"><span class="badge badge-difficulty-intermediate">intermediate</span></span></div>
   <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="badge badge-hw">rtl-sdr</span> <span class="badge badge-hw">pluto</span></span></div>
-  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson25.md">lesson25</a></span></div>
+  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson16.md">lesson16</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">75 min</span></div>
   <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><span class="meta-muted">No video</span></span></div>
 </div>
-<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">qam</span> <span class="badge badge-topic">psk</span> <span class="badge badge-topic">constellation</span> <span class="badge badge-topic">snr</span></div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">qam</span> <span class="badge badge-topic">16qam</span> <span class="badge badge-topic">8psk</span> <span class="badge badge-topic">constellation</span> <span class="badge badge-topic">pluto</span> <span class="badge badge-topic">rtl-sdr</span></div>
 <!-- lesson-meta:end -->
 
 > **No video for this lesson.** Lessons 24--38 were drafted in October 2026 with the help of an AI assistant (Claude) in the spirit of the lessons above, and tested on the same RTL-SDR / PlutoSDR / B210 setup. They are less polished than the video lessons; corrections and pull requests are welcome.
@@ -36,7 +37,7 @@ An **error vector** chain at the bottom (received symbol minus ideal symbol, ave
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson26_QAM_Pluto_to_RTL.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson26_QAM_Pluto_to_RTL.grc)
+[`lesson26_QAM_Pluto_to_RTL.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson26_QAM_Pluto_to_RTL.grc)
 
 [![lesson26_QAM_Pluto_to_RTL flowgraph](figs/flow/lesson26_QAM_Pluto_to_RTL.png)](figs/flow/lesson26_QAM_Pluto_to_RTL.png)
 
@@ -46,7 +47,7 @@ Running over the air with 16-QAM: the 4x4 grid after phase recovery, and the err
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
+All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

@@ -51,3 +51,7 @@
 - [Lesson 36 — Error-correcting codes: a convolutional code and the Viterbi decoder (simulation)](lesson36.md)
 - [Lesson 37 — What is that signal? Symbol rate and carrier from nonlinearities (simulation)](lesson37.md)
 - [Lesson 38 — A real standard: DVB-S2, the satellite-TV waveform, from Pluto to RTL-SDR](lesson38.md)
+
+# Project
+
+- [Dashboard](dashboard.md)

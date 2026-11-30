@@ -8,9 +8,10 @@
   <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="meta-muted">none / simulation</span></span></div>
   <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson02.md">lesson02</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">45 min</span></div>
   <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=2BhuW1stMYo">YouTube</a></span></div>
 </div>
-<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">am</span> <span class="badge badge-topic">ook</span> <span class="badge badge-topic">constellation</span></div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">complex-numbers</span> <span class="badge badge-topic">iq</span> <span class="badge badge-topic">phasors</span> <span class="badge badge-topic">simulation</span></div>
 <!-- lesson-meta:end -->
 
 Although a radio signal is inherently a real thing---the electric field has a real magnitude and direction at a given point in space and time---the frequency shifting inherent in radio inherently introduces complex numbers, as we will see. So, to prepare, let's review some basic properties of complex numbers.
@@ -167,7 +168,7 @@ The period of the wave is 1 ms, so the frequency is 1 kHz.
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson03a_complexPlots.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson03a_complexPlots.grc)
+[`lesson03a_complexPlots.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson03a_complexPlots.grc)
 
 [![lesson03a_complexPlots flowgraph](figs/flow/lesson03a_complexPlots.png)](figs/flow/lesson03a_complexPlots.png)
 
@@ -175,7 +176,7 @@ The period of the wave is 1 ms, so the frequency is 1 kHz.
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
+All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 [Lesson 3b](lesson03b.md)
 

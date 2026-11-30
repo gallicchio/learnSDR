@@ -24,10 +24,11 @@ options:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [8, 8]
+    coordinate:
+    - 8
+    - 8
     rotation: 0
     state: enabled
-
 blocks:
 - name: center_freq
   id: variable
@@ -38,7 +39,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [294, 15]
+    coordinate:
+    - 294
+    - 15
     rotation: 0
     state: enabled
 - name: rx_gain
@@ -59,7 +62,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [63, 378]
+    coordinate:
+    - 63
+    - 378
     rotation: 0
     state: true
 - name: samp_rate
@@ -71,7 +76,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [184, 12]
+    coordinate:
+    - 184
+    - 12
     rotation: 0
     state: enabled
 - name: signal_freq
@@ -92,21 +99,11 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [422, 251]
+    coordinate:
+    - 422
+    - 251
     rotation: 0
     state: enabled
-- name: signal_freq
-  id: variable
-  parameters:
-    comment: ''
-    value: 20e3
-  states:
-    bus_sink: false
-    bus_source: false
-    bus_structure: null
-    coordinate: [321, 289]
-    rotation: 0
-    state: disabled
 - name: sps
   id: variable
   parameters:
@@ -116,7 +113,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [482, 118]
+    coordinate:
+    - 482
+    - 118
     rotation: 0
     state: enabled
 - name: tx_attenuation
@@ -137,7 +136,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [846, 30]
+    coordinate:
+    - 846
+    - 30
     rotation: 0
     state: true
 - name: analog_const_source_x_0
@@ -154,7 +155,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [91, 303]
+    coordinate:
+    - 91
+    - 303
     rotation: 0
     state: disabled
 - name: analog_random_uniform_source_x_0
@@ -173,7 +176,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [17, 220]
+    coordinate:
+    - 17
+    - 220
     rotation: 0
     state: disabled
 - name: analog_sig_source_x_0
@@ -196,7 +201,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [377, 363]
+    coordinate:
+    - 377
+    - 363
     rotation: 0
     state: true
 - name: blocks_complex_to_mag_0
@@ -212,7 +219,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [454, 747]
+    coordinate:
+    - 454
+    - 747
     rotation: 0
     state: true
 - name: blocks_float_to_complex_0
@@ -228,7 +237,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [279, 199]
+    coordinate:
+    - 279
+    - 199
     rotation: 0
     state: disabled
 - name: blocks_int_to_float_1
@@ -245,7 +256,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [105, 149]
+    coordinate:
+    - 105
+    - 149
     rotation: 0
     state: disabled
 - name: blocks_keep_one_in_n_0
@@ -263,7 +276,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [793, 802]
+    coordinate:
+    - 793
+    - 802
     rotation: 0
     state: true
 - name: blocks_multiply_xx_0
@@ -281,7 +296,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [600, 286]
+    coordinate:
+    - 600
+    - 286
     rotation: 0
     state: true
 - name: blocks_repeat_0
@@ -299,7 +316,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [481, 184]
+    coordinate:
+    - 481
+    - 184
     rotation: 0
     state: true
 - name: blocks_threshold_ff_0
@@ -317,7 +336,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [656, 705]
+    coordinate:
+    - 656
+    - 705
     rotation: 0
     state: true
 - name: blocks_vector_source_x_0
@@ -339,7 +360,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [249, 83]
+    coordinate:
+    - 249
+    - 83
     rotation: 0
     state: enabled
 - name: iio_pluto_sink_0
@@ -365,7 +388,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [849, 148]
+    coordinate:
+    - 849
+    - 148
     rotation: 0
     state: true
 - name: iio_pluto_source_0
@@ -396,7 +421,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [70, 705]
+    coordinate:
+    - 70
+    - 705
     rotation: 0
     state: disabled
 - name: qtgui_freq_sink_x_0
@@ -477,7 +504,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [797, 437]
+    coordinate:
+    - 797
+    - 437
     rotation: 0
     state: enabled
 - name: qtgui_time_sink_x_0
@@ -574,7 +603,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [785, 350]
+    coordinate:
+    - 785
+    - 350
     rotation: 0
     state: true
 - name: qtgui_time_sink_x_0_0
@@ -671,7 +702,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [430, 618]
+    coordinate:
+    - 430
+    - 618
     rotation: 0
     state: enabled
 - name: qtgui_time_sink_x_0_0_0
@@ -768,7 +801,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [908, 706]
+    coordinate:
+    - 908
+    - 706
     rotation: 0
     state: enabled
 - name: qtgui_time_sink_x_0_1
@@ -865,7 +900,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [655, 130]
+    coordinate:
+    - 655
+    - 130
     rotation: 0
     state: disabled
 - name: rtlsdr_source_0
@@ -1222,30 +1259,84 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [66, 494]
+    coordinate:
+    - 66
+    - 494
     rotation: 0
     state: enabled
-
 connections:
-- [analog_const_source_x_0, '0', blocks_float_to_complex_0, '1']
-- [analog_random_uniform_source_x_0, '0', blocks_int_to_float_1, '0']
-- [analog_sig_source_x_0, '0', blocks_multiply_xx_0, '1']
-- [blocks_complex_to_mag_0, '0', blocks_threshold_ff_0, '0']
-- [blocks_float_to_complex_0, '0', blocks_repeat_0, '0']
-- [blocks_int_to_float_1, '0', blocks_float_to_complex_0, '0']
-- [blocks_keep_one_in_n_0, '0', qtgui_time_sink_x_0_0_0, '0']
-- [blocks_multiply_xx_0, '0', iio_pluto_sink_0, '0']
-- [blocks_multiply_xx_0, '0', qtgui_freq_sink_x_0, '0']
-- [blocks_multiply_xx_0, '0', qtgui_time_sink_x_0, '0']
-- [blocks_repeat_0, '0', blocks_multiply_xx_0, '0']
-- [blocks_repeat_0, '0', qtgui_time_sink_x_0_1, '0']
-- [blocks_threshold_ff_0, '0', blocks_keep_one_in_n_0, '0']
-- [blocks_vector_source_x_0, '0', blocks_repeat_0, '0']
-- [iio_pluto_source_0, '0', blocks_complex_to_mag_0, '0']
-- [iio_pluto_source_0, '0', qtgui_time_sink_x_0_0, '0']
-- [rtlsdr_source_0, '0', blocks_complex_to_mag_0, '0']
-- [rtlsdr_source_0, '0', qtgui_time_sink_x_0_0, '0']
-
+- - analog_const_source_x_0
+  - '0'
+  - blocks_float_to_complex_0
+  - '1'
+- - analog_random_uniform_source_x_0
+  - '0'
+  - blocks_int_to_float_1
+  - '0'
+- - analog_sig_source_x_0
+  - '0'
+  - blocks_multiply_xx_0
+  - '1'
+- - blocks_complex_to_mag_0
+  - '0'
+  - blocks_threshold_ff_0
+  - '0'
+- - blocks_float_to_complex_0
+  - '0'
+  - blocks_repeat_0
+  - '0'
+- - blocks_int_to_float_1
+  - '0'
+  - blocks_float_to_complex_0
+  - '0'
+- - blocks_keep_one_in_n_0
+  - '0'
+  - qtgui_time_sink_x_0_0_0
+  - '0'
+- - blocks_multiply_xx_0
+  - '0'
+  - iio_pluto_sink_0
+  - '0'
+- - blocks_multiply_xx_0
+  - '0'
+  - qtgui_freq_sink_x_0
+  - '0'
+- - blocks_multiply_xx_0
+  - '0'
+  - qtgui_time_sink_x_0
+  - '0'
+- - blocks_repeat_0
+  - '0'
+  - blocks_multiply_xx_0
+  - '0'
+- - blocks_repeat_0
+  - '0'
+  - qtgui_time_sink_x_0_1
+  - '0'
+- - blocks_threshold_ff_0
+  - '0'
+  - blocks_keep_one_in_n_0
+  - '0'
+- - blocks_vector_source_x_0
+  - '0'
+  - blocks_repeat_0
+  - '0'
+- - iio_pluto_source_0
+  - '0'
+  - blocks_complex_to_mag_0
+  - '0'
+- - iio_pluto_source_0
+  - '0'
+  - qtgui_time_sink_x_0_0
+  - '0'
+- - rtlsdr_source_0
+  - '0'
+  - blocks_complex_to_mag_0
+  - '0'
+- - rtlsdr_source_0
+  - '0'
+  - qtgui_time_sink_x_0_0
+  - '0'
 metadata:
   file_format: 1
   grc_version: 3.10.12.0

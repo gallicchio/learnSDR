@@ -11,9 +11,10 @@
   <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="badge badge-hw">rtl-sdr</span> <span class="badge badge-hw">pluto</span></span></div>
   <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson15.md">lesson15</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">75 min</span></div>
   <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=91veeuSU_IQ">YouTube</a></span></div>
 </div>
-<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">am</span> <span class="badge badge-topic">bpsk</span> <span class="badge badge-topic">qpsk</span> <span class="badge badge-topic">psk</span> <span class="badge badge-topic">qam</span> <span class="badge badge-topic">filters</span></div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">constellation-modulator</span> <span class="badge badge-topic">qpsk</span> <span class="badge badge-topic">pluto</span> <span class="badge badge-topic">rtl-sdr</span> <span class="badge badge-topic">digital-modulation</span></div>
 <!-- lesson-meta:end -->
 
 We have seen that to transmit data with narrow bandwidth and with no intersymbol interference (ISI), we should transmit **root raised cosine** pulses and pass the received signals through a matched root raised cosine filter---one that uses the same parameters as those used to generate the transmitted pulses. In the previous lesson, these pulses were generated entirely in software. This time we will use the PlutoSDR to transmit and the RTL-SDR to receive the signals, which we further process. The primary steps are
@@ -71,7 +72,7 @@ We will address these issues in the next few lessons.
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson16_Constellation_Modulator_Pluto_to_RTL.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson16_Constellation_Modulator_Pluto_to_RTL.grc)
+[`lesson16_Constellation_Modulator_Pluto_to_RTL.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson16_Constellation_Modulator_Pluto_to_RTL.grc)
 
 [![lesson16_Constellation_Modulator_Pluto_to_RTL flowgraph](figs/flow/lesson16_Constellation_Modulator_Pluto_to_RTL.png)](figs/flow/lesson16_Constellation_Modulator_Pluto_to_RTL.png)
 
@@ -79,12 +80,12 @@ We will address these issues in the next few lessons.
 
 Other flowgraphs for this lesson:
 
-- [`lesson16_Constellation_Plot.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson16_Constellation_Plot.grc)
-- [`lesson16hw_Constellation_Modulator_Pluto_to_RTL.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson16hw_Constellation_Modulator_Pluto_to_RTL.grc) *(hardware-pluto-to-rtl, pluto, rtl-sdr)*
+- [`lesson16_Constellation_Plot.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson16_Constellation_Plot.grc)
+- [`lesson16hw_Constellation_Modulator_Pluto_to_RTL.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson16hw_Constellation_Modulator_Pluto_to_RTL.grc) *(hardware-pluto-to-rtl, pluto, rtl-sdr)*
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
+All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

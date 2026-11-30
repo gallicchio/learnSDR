@@ -11,9 +11,10 @@
   <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="meta-muted">none / simulation</span></span></div>
   <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson14.md">lesson14</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">60 min</span></div>
   <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=JeW1HfTGnEE">YouTube</a></span></div>
 </div>
-<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">am</span> <span class="badge badge-topic">filters</span> <span class="badge badge-topic">noise</span></div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">matched-filter</span> <span class="badge badge-topic">pulse-shaping</span> <span class="badge badge-topic">rrc</span> <span class="badge badge-topic">simulation</span></div>
 <!-- lesson-meta:end -->
 
 <br />
@@ -62,7 +63,7 @@ The [flow diagram](figs/flow/lesson15_pulse_shaping.png) Prof. Jason describes i
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson15_pulse_shaping.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson15_pulse_shaping.grc)
+[`lesson15_pulse_shaping.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson15_pulse_shaping.grc)
 
 [![lesson15_pulse_shaping flowgraph](figs/flow/lesson15_pulse_shaping.png)](figs/flow/lesson15_pulse_shaping.png)
 
@@ -72,11 +73,11 @@ Running, alpha = 0.5:
 
 Other flowgraphs for this lesson:
 
-- [`lesson15hw_pulse_shaping.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson15hw_pulse_shaping.grc) *(hardware)*
+- [`lesson15hw_pulse_shaping.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson15hw_pulse_shaping.grc) *(hardware)*
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
+All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

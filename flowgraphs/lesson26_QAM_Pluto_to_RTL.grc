@@ -75,48 +75,6 @@ blocks:
     - 10
     - 160
     state: enabled
-- name: constellation
-  id: variable_constellation
-  parameters:
-    comment: '8PSK: 3 bits per symbol, one ring'
-    const_points: '[-1-1j, -1+1j, 1+1j, 1-1j]'
-    dims: '1'
-    normalization: digital.constellation.AMPLITUDE_NORMALIZATION
-    npwr: '1.0'
-    precision: '8'
-    rot_sym: '8'
-    soft_dec_lut: None
-    sym_map: '[0, 1, 3, 2]'
-    type: 8psk
-  states:
-    bus_sink: false
-    bus_source: false
-    bus_structure: null
-    coordinate:
-    - 260
-    - 160
-    state: disabled
-- name: constellation
-  id: variable_constellation
-  parameters:
-    comment: QPSK, for comparison (Lesson 20)
-    const_points: '[-1-1j, -1+1j, 1+1j, 1-1j]'
-    dims: '1'
-    normalization: digital.constellation.AMPLITUDE_NORMALIZATION
-    npwr: '1.0'
-    precision: '8'
-    rot_sym: '4'
-    soft_dec_lut: None
-    sym_map: '[0, 1, 3, 2]'
-    type: qpsk
-  states:
-    bus_sink: false
-    bus_source: false
-    bus_structure: null
-    coordinate:
-    - 510
-    - 160
-    state: disabled
 - name: nfilts
   id: variable
   parameters:
@@ -134,8 +92,7 @@ blocks:
   id: variable
   parameters:
     comment: ''
-    value: firdes.root_raised_cosine(nfilts, nfilts*samp_rate, samp_rate/sps, alpha,
-      11*sps*nfilts)
+    value: firdes.root_raised_cosine(nfilts, nfilts*samp_rate, samp_rate/sps, alpha, 11*sps*nfilts)
   states:
     bus_sink: false
     bus_source: false

@@ -10,7 +10,7 @@
 2. **Regenerate derived content**
    ```bash
    python3 tools/lesson_metadata.py render    # lesson-meta, nav, flowgraph blocks
-   python3 tools/lesson_metadata.py generate  # docs/index.md lesson list + docs/SUMMARY.md
+   python3 tools/lesson_metadata.py generate  # docs/index.md, docs/SUMMARY.md, docs/dashboard.md
    ```
 
 3. **Validate**
@@ -51,5 +51,6 @@ Do not hand-edit generated blocks; update metadata and re-render:
 - `<!-- flowgraphs:begin/end -->`
 - `<!-- lessons:begin/end -->` in `docs/index.md`
 - `docs/SUMMARY.md`
+- `docs/dashboard.md`
 
-`python3 tools/lesson_metadata.py check` fails on stale generated blocks.
+`python3 tools/lesson_metadata.py check` fails on stale generated blocks. It also reports issues by severity (error/warning/info), including static GRC smoke validation.

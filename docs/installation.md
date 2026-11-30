@@ -52,7 +52,7 @@ Install [radioconda](https://github.com/ryanvolz/radioconda) using the `.pkg` fo
 ## Getting the flowgraphs
 
 ```bash
-git clone https://github.com/gallicchio/learnSDR.git
+git clone https://github.com/esmaeelE/learnSDR.git
 cd learnSDR
 gnuradio-companion flowgraphs/lesson01b_RTL_SDR_FM.grc
 ```

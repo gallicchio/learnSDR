@@ -10,7 +10,7 @@
 **learnSDR** is an educational Software-Defined Radio curriculum built around **GNU Radio Companion (GRC)** flowgraphs and an **mdBook** documentation site. It teaches SDR/DSP/digital communications through hands-on lessons, progressing from FM reception to modulation, synchronization, GPS, OFDM, FEC, and DVB-S2.
 
 - **Purpose**: “Lessons to learn about Software Defined Radios (SDR) through GNUradio.” (`README.md`)
-- **Published site**: `https://gallicchio.github.io/learnSDR/` (`README.md`, `docs/index.md`)
+- **Published site**: `https://esmaeelE.github.io/learnSDR/` (`README.md`, `docs/index.md`)
 - **License**: MIT, Copyright 2021-2022 Jason Gallicchio and Peter Saeta (`LICENSE`)
 - **Git state in workspace**: `main`, origin `git@github.com:esmaeelE/learnSDR.git`; content/links still reference upstream `gallicchio/learnSDR`.
 

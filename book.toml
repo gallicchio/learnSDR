@@ -9,9 +9,9 @@ description = "Hands-on software-defined radio tutorials using GNU Radio, RTL-SD
 mathjax-support = true
 default-theme = "light"
 preferred-dark-theme = "navy"
-git-repository-url = "https://github.com/gallicchio/learnSDR"
+git-repository-url = "https://github.com/esmaeelE/learnSDR"
 git-repository-icon = "fab-github"
-edit-url-template = "https://github.com/gallicchio/learnSDR/edit/main/docs/{path}"
+edit-url-template = "https://github.com/esmaeelE/learnSDR/edit/main/docs/{path}"
 site-url = "/learnSDR/"
 additional-css = ["theme/custom.css"]
 

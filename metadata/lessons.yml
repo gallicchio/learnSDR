@@ -8,10 +8,12 @@
   prereqs: []
   topics:
   - fm
-  - am
-  - noise
+  - rtl-sdr
+  - receiver
+  - filters
+  - audio
   difficulty: beginner
-  estimated_time: null
+  estimated_time: 45 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson01b_RTL_SDR_FM.grc
@@ -52,11 +54,12 @@
   prereqs:
   - lesson01
   topics:
-  - am
-  - ook
-  - constellation
+  - signal-generator
+  - sine-wave
+  - rtl-sdr
+  - frequency-tuning
   difficulty: beginner
-  estimated_time: null
+  estimated_time: 45 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson02b_RTL_SDR_signal_generator.grc
@@ -80,11 +83,12 @@
   prereqs:
   - lesson02
   topics:
-  - am
-  - ook
-  - constellation
+  - complex-numbers
+  - iq
+  - phasors
+  - simulation
   difficulty: beginner
-  estimated_time: null
+  estimated_time: 45 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson03a_complexPlots.grc
@@ -101,11 +105,12 @@
   prereqs:
   - lesson03a
   topics:
-  - am
-  - filters
-  - constellation
+  - negative-frequencies
+  - complex-signals
+  - fft
+  - simulation
   difficulty: beginner
-  estimated_time: null
+  estimated_time: 30 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson03hw1_complexPlot_Plus_Complex_Conjugate.grc
@@ -134,10 +139,11 @@
   prereqs:
   - lesson03b
   topics:
-  - am
-  - filters
+  - sdr-architecture
+  - iq-sampling
+  - rf-front-end
   difficulty: beginner
-  estimated_time: null
+  estimated_time: 30 min
   last_tested_gr: '3.10'
 - id: lesson05
   title: Lesson 5 --- On-Off Keying with Adafruit Keyfob 4-Button RF Remote Control
@@ -149,11 +155,13 @@
   prereqs:
   - lesson04
   topics:
-  - am
   - ook
-  - constellation
+  - am
+  - envelope-detection
+  - rtl-sdr
+  - remote-control
   difficulty: beginner
-  estimated_time: null
+  estimated_time: 45 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson05b_RTL_SDR_315MHz_Remote_1M.grc
@@ -178,14 +186,15 @@
   video: https://www.youtube.com/watch?v=gVd9JG8JaCQ
   hardware: []
   prereqs:
-  - lesson05
+  - lesson03b
   topics:
-  - am
-  - filters
   - sampling
-  - timing-recovery
+  - aliasing
+  - nyquist
+  - complex-sampling
+  - simulation
   difficulty: beginner
-  estimated_time: null
+  estimated_time: 45 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson06a_RealSampling.grc
@@ -211,12 +220,13 @@
   prereqs:
   - lesson06
   topics:
-  - am
-  - ook
   - fft
-  - sampling
+  - spectrum
+  - windowing
+  - frequency-resolution
+  - simulation
   difficulty: beginner
-  estimated_time: null
+  estimated_time: 45 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson07a_FrequencySpectrum.grc
@@ -236,10 +246,13 @@
   prereqs:
   - lesson07
   topics:
-  - am
+  - pluto
+  - transmit
+  - receive
+  - iq
   - filters
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 60 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson08a_plutoTXRX.grc
@@ -274,14 +287,13 @@
   prereqs:
   - lesson08a
   topics:
-  - am
-  - ook
-  - radar
-  - chirp
-  - filters
+  - pluto
   - doppler
+  - radar
+  - cw
+  - simulation
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 60 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson08b_Pluto_Doppler_RADAR.grc
@@ -304,16 +316,15 @@
   - rtl-sdr
   - pluto
   prereqs:
-  - lesson08b
+  - lesson08a
   topics:
-  - am
-  - ask
-  - ook
-  - fft
-  - noise
-  - constellation
+  - pluto
+  - rtl-sdr
+  - tone
+  - transmit-receive
+  - frequency-offset
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 60 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson09a_CW_tone_Pluto_to_RTL_SDR.grc
@@ -333,10 +344,12 @@
   prereqs:
   - lesson09
   topics:
-  - am
   - ook
+  - pluto
+  - rtl-sdr
+  - digital-modulation
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 60 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson10_OOK_Pluto_to_RTL_SDR.grc
@@ -355,16 +368,13 @@
   prereqs:
   - lesson10
   topics:
-  - am
   - ask
-  - ook
-  - filters
-  - sampling
-  - noise
-  - timing-recovery
-  - constellation
+  - pluto
+  - rtl-sdr
+  - digital-modulation
+  - envelope
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 60 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson11_ASK_Pluto_to_RTL_SDR.grc
@@ -389,14 +399,14 @@
   prereqs:
   - lesson11
   topics:
-  - am
-  - bpsk
   - psk
+  - bpsk
+  - pluto
+  - rtl-sdr
   - costas-loop
   - timing-recovery
-  - constellation
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 60 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson12_PSK_Pluto_to_RTL_SDR.grc
@@ -413,12 +423,12 @@
   prereqs:
   - lesson12
   topics:
-  - am
-  - bpsk
   - qpsk
   - psk
+  - constellation
+  - simulation
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 60 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson13_QPSK_square_pulse.grc
@@ -438,13 +448,13 @@
   prereqs:
   - lesson13
   topics:
-  - am
-  - ook
-  - bpsk
-  - psk
-  - fft
+  - pulse-shaping
+  - nyquist
+  - isi
+  - rrc
+  - simulation
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 60 min
   last_tested_gr: '3.10'
 - id: lesson15
   title: Lesson 15 --- Pulse Shaping Matched Filter
@@ -455,11 +465,12 @@
   prereqs:
   - lesson14
   topics:
-  - am
-  - filters
-  - noise
+  - matched-filter
+  - pulse-shaping
+  - rrc
+  - simulation
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 60 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson15_pulse_shaping.grc
@@ -481,15 +492,13 @@
   prereqs:
   - lesson15
   topics:
-  - am
-  - bpsk
+  - constellation-modulator
   - qpsk
-  - psk
-  - qam
-  - filters
-  - constellation
+  - pluto
+  - rtl-sdr
+  - digital-modulation
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 75 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson16_Constellation_Modulator_Pluto_to_RTL.grc
@@ -514,12 +523,12 @@
   prereqs:
   - lesson16
   topics:
-  - am
-  - ook
-  - filters
   - fll
+  - frequency-recovery
+  - pll
+  - simulation
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 60 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson17_FLL.grc
@@ -536,20 +545,12 @@
   prereqs:
   - lesson17
   topics:
-  - am
-  - ask
-  - bpsk
-  - qpsk
-  - psk
-  - filters
-  - sampling
-  - costas-loop
   - symbol-sync
   - timing-recovery
-  - fll
-  - constellation
+  - polyphase
+  - simulation
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 60 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson18_SymbolSync.grc
@@ -568,17 +569,12 @@
   prereqs:
   - lesson18
   topics:
-  - am
-  - bpsk
-  - qpsk
-  - psk
-  - filters
   - costas-loop
-  - symbol-sync
-  - fll
-  - constellation
+  - carrier-recovery
+  - qpsk
+  - synchronization
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 75 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson19b_CostasLoop.grc
@@ -597,17 +593,12 @@
   prereqs:
   - lesson19
   topics:
-  - am
+  - phase-ambiguity
+  - differential-encoding
   - qpsk
-  - psk
-  - noise
   - costas-loop
-  - symbol-sync
-  - fll
-  - constellation
-  - preamble
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 60 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson20_PhaseAmbiguity_and_DifferentialEncoding.grc
@@ -631,13 +622,14 @@
   video: https://www.youtube.com/watch?v=SVyTSfeO2do
   hardware: []
   prereqs:
-  - lesson20
+  - lesson07
   topics:
-  - am
   - gps
   - lfsr
+  - gold-codes
+  - cdma
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 60 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson21_GPS_LFSR.grc
@@ -656,12 +648,12 @@
   prereqs:
   - lesson21
   topics:
-  - am
   - gps
+  - ca-codes
+  - correlation
   - cdma
-  - lfsr
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 60 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson22_GPS_cacode_Gold_Code_LFSR.grc
@@ -687,14 +679,13 @@
   prereqs:
   - lesson22
   topics:
-  - am
-  - ook
   - gps
-  - radar
+  - rtl-sdr
   - correlation
-  - doppler
+  - acquisition
+  - signal-processing
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 75 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson23_GPS_RTL_SDR_calculateCA_simplified.grc
@@ -726,14 +717,15 @@
   - rtl-sdr
   - pluto
   prereqs:
-  - lesson23
+  - lesson12
   topics:
   - fsk
-  - digital-modulation
-  - rtl-sdr
+  - bfsk
+  - 4fsk
   - pluto
+  - rtl-sdr
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 60 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson24_FSKhardware.grc
@@ -759,12 +751,14 @@
   prereqs:
   - lesson24
   topics:
-  - fsk
   - msk
   - gmsk
+  - fsk
   - spectral-efficiency
+  - pluto
+  - rtl-sdr
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 60 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson25a_FSK_MSK_GMSK_spectra.grc
@@ -790,14 +784,16 @@
   - rtl-sdr
   - pluto
   prereqs:
-  - lesson25
+  - lesson16
   topics:
   - qam
-  - psk
+  - 16qam
+  - 8psk
   - constellation
-  - snr
+  - pluto
+  - rtl-sdr
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 75 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson26_QAM_Pluto_to_RTL.grc
@@ -812,14 +808,15 @@
   video: null
   hardware: []
   prereqs:
-  - lesson26
+  - lesson16
   topics:
   - noise
   - snr
+  - awgn
   - constellation
   - simulation
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 45 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson27_Noise_SNR_Constellation.grc
@@ -834,13 +831,15 @@
   video: null
   hardware: []
   prereqs:
-  - lesson27
+  - lesson15
   topics:
   - multipath
   - equalization
+  - cma
+  - isi
   - simulation
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 60 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson28_Multipath_Equalizer.grc
@@ -856,14 +855,15 @@
   video: null
   hardware: []
   prereqs:
-  - lesson28
+  - lesson20
   topics:
   - preamble
   - correlation
-  - packet-detection
+  - frame-sync
+  - phase-ambiguity
   - simulation
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 60 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson29_Preamble_Correlation.grc
@@ -880,15 +880,16 @@
   - rtl-sdr
   - pluto
   prereqs:
-  - lesson29
+  - lesson07
   topics:
   - ofdm
   - fft
-  - simulation
+  - cyclic-prefix
+  - multicarrier
   - pluto
   - rtl-sdr
   difficulty: advanced
-  estimated_time: null
+  estimated_time: 90 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson30_OFDM.grc
@@ -910,14 +911,15 @@
   video: null
   hardware: []
   prereqs:
-  - lesson30
+  - lesson08b
   topics:
   - chirp
   - fmcw
   - radar
+  - range-doppler
   - simulation
   difficulty: advanced
-  estimated_time: null
+  estimated_time: 75 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson31_Chirp_FMCW_Radar.grc
@@ -933,14 +935,15 @@
   hardware:
   - pluto
   prereqs:
-  - lesson31
+  - lesson07
   topics:
-  - noise
+  - noise-floor
   - noise-figure
+  - spectrum
   - pluto
   - simulation
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 45 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson32a_noiseRXpluto.grc
@@ -965,14 +968,15 @@
   hardware:
   - b210
   prereqs:
-  - lesson32
+  - lesson08a
   topics:
   - b210
-  - two-antenna
-  - phase
+  - two-channel
+  - phase-difference
   - direction-finding
+  - usrp
   difficulty: advanced
-  estimated_time: null
+  estimated_time: 75 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson33_B210_Two_Antenna_Phase.grc
@@ -988,14 +992,16 @@
   video: null
   hardware: []
   prereqs:
-  - lesson33
+  - lesson07
   topics:
   - filters
   - fir
+  - iir
   - decimation
+  - transition-width
   - simulation
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 60 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson34_Filters.grc
@@ -1011,13 +1017,15 @@
   video: null
   hardware: []
   prereqs:
-  - lesson34
+  - lesson07
   topics:
   - correlation
+  - matched-filter
   - barker-code
+  - detection
   - simulation
   difficulty: intermediate
-  estimated_time: null
+  estimated_time: 45 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson35_Correlation.grc
@@ -1032,14 +1040,15 @@
   video: null
   hardware: []
   prereqs:
-  - lesson35
+  - lesson13
   topics:
   - fec
   - convolutional-code
   - viterbi
+  - ber
   - simulation
   difficulty: advanced
-  estimated_time: null
+  estimated_time: 75 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson36_Error_Correction.grc
@@ -1055,14 +1064,15 @@
   video: null
   hardware: []
   prereqs:
-  - lesson36
+  - lesson07
   topics:
   - signal-identification
   - symbol-rate
   - cyclostationary
+  - spectrum
   - simulation
   difficulty: advanced
-  estimated_time: null
+  estimated_time: 60 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson37_Signal_Identification.grc
@@ -1080,15 +1090,16 @@
   - rtl-sdr
   - pluto
   prereqs:
-  - lesson37
+  - lesson30
   topics:
   - dvb-s2
   - ldpc
   - qpsk
+  - satellite
   - pluto
   - rtl-sdr
   difficulty: advanced
-  estimated_time: null
+  estimated_time: 90 min
   last_tested_gr: '3.10'
   flowgraphs:
     primary: lesson38_DVBS2_Pluto_to_RTL.grc

@@ -24,10 +24,11 @@ options:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [8, 8]
+    coordinate:
+    - 8
+    - 8
     rotation: 0
     state: enabled
-
 blocks:
 - name: alpha
   id: variable
@@ -40,7 +41,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [576, 556.0]
+    coordinate:
+    - 576
+    - 556.0
     rotation: 0
     state: enabled
 - name: center_freq
@@ -52,29 +55,11 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [279, 13]
+    coordinate:
+    - 279
+    - 13
     rotation: 0
     state: enabled
-- name: constellation
-  id: variable_constellation
-  parameters:
-    comment: ''
-    const_points: '[-1-1j, -1+1j, 1+1j, 1-1j]'
-    dims: '1'
-    normalization: digital.constellation.AMPLITUDE_NORMALIZATION
-    npwr: '1.0'
-    precision: '8'
-    rot_sym: '4'
-    soft_dec_lut: None
-    sym_map: '[0, 1, 3, 2]'
-    type: qpsk
-  states:
-    bus_sink: false
-    bus_source: false
-    bus_structure: null
-    coordinate: [488, 12.0]
-    rotation: 0
-    state: disabled
 - name: constellation
   id: variable_constellation
   parameters:
@@ -92,7 +77,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [672, 12.0]
+    coordinate:
+    - 672
+    - 12.0
     rotation: 0
     state: enabled
 - name: costas_loop_bandwidth_in_cycles_per_sample
@@ -113,7 +100,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1056, 1268.0]
+    coordinate:
+    - 1056
+    - 1268.0
     rotation: 0
     state: true
 - name: nfilts
@@ -125,7 +114,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [48, 1212.0]
+    coordinate:
+    - 48
+    - 1212.0
     rotation: 0
     state: enabled
 - name: offset
@@ -146,7 +137,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [24, 900.0]
+    coordinate:
+    - 24
+    - 900.0
     rotation: 0
     state: enabled
 - name: output_sps
@@ -158,7 +151,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [256, 1484.0]
+    coordinate:
+    - 256
+    - 1484.0
     rotation: 0
     state: true
 - name: rcc_taps
@@ -183,7 +178,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [48, 1292.0]
+    coordinate:
+    - 48
+    - 1292.0
     rotation: 0
     state: enabled
 - name: rx_gain
@@ -204,7 +201,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [16, 564.0]
+    coordinate:
+    - 16
+    - 564.0
     rotation: 0
     state: enabled
 - name: samp_rate
@@ -216,7 +215,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [184, 12]
+    coordinate:
+    - 184
+    - 12
     rotation: 0
     state: enabled
 - name: sps
@@ -228,24 +229,23 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [385, 12]
+    coordinate:
+    - 385
+    - 12
     rotation: 0
     state: true
 - name: ted_gain
   id: variable
   parameters:
-    comment: "Expected TED gain = slope of the timing-error S-curve, in error units\
-      \ per SAMPLE of timing offset.\nFor the Signal-times-Slope TED with root-raised-cosine\
-      \ pulses it is about\n    1.1 * alpha * (AGC reference)^2 / sps        (sps\
-      \ >= 8; about 0.8*alpha/sps at sps = 4)\nmeasured by simulation (Oct 2026).\
-      \ The AGC reference here is 1.\nGNU Radio's default of 1.0 is ~30x too big for\
-      \ this flowgraph, which makes the loop slow and badly under-damped."
+    comment: "Expected TED gain = slope of the timing-error S-curve, in error units per SAMPLE of timing offset.\nFor the Signal-times-Slope TED with root-raised-cosine pulses it is about\n    1.1 * alpha * (AGC reference)^2 / sps        (sps >= 8; about 0.8*alpha/sps at sps = 4)\nmeasured by simulation (Oct 2026). The AGC reference here is 1.\nGNU Radio's default of 1.0 is ~30x too big for this flowgraph, which makes the loop slow and badly under-damped."
     value: 1.1*alpha/sps
   states:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [48, 2104.0]
+    coordinate:
+    - 48
+    - 2104.0
     rotation: 0
     state: enabled
 - name: tx_attenuation
@@ -266,7 +266,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1032, 156.0]
+    coordinate:
+    - 1032
+    - 156.0
     rotation: 0
     state: enabled
 - name: analog_agc_xx_1
@@ -286,7 +288,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [536, 860.0]
+    coordinate:
+    - 536
+    - 860.0
     rotation: 0
     state: enabled
 - name: analog_random_source_x_0
@@ -306,7 +310,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [88, 180.0]
+    coordinate:
+    - 88
+    - 180.0
     rotation: 0
     state: enabled
 - name: analog_random_uniform_source_x_0_0
@@ -325,7 +331,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [40, 468.0]
+    coordinate:
+    - 40
+    - 468.0
     rotation: 0
     state: disabled
 - name: analog_random_uniform_source_x_0_0_0
@@ -346,7 +354,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [304, 516.0]
+    coordinate:
+    - 304
+    - 516.0
     rotation: 0
     state: disabled
 - name: analog_sig_source_x_0
@@ -369,7 +379,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [176, 892.0]
+    coordinate:
+    - 176
+    - 892.0
     rotation: 0
     state: enabled
 - name: blocks_char_to_float_0
@@ -386,7 +398,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [536, 1772.0]
+    coordinate:
+    - 536
+    - 1772.0
     rotation: 0
     state: true
 - name: blocks_char_to_float_0_0
@@ -403,7 +417,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [536, 1852.0]
+    coordinate:
+    - 536
+    - 1852.0
     rotation: 0
     state: true
 - name: blocks_char_to_float_0_0_0
@@ -420,7 +436,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [536, 1932.0]
+    coordinate:
+    - 536
+    - 1932.0
     rotation: 0
     state: true
 - name: blocks_char_to_float_0_0_0_0
@@ -437,7 +455,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [536, 2012.0]
+    coordinate:
+    - 536
+    - 2012.0
     rotation: 0
     state: true
 - name: blocks_char_to_float_0_0_0_0_0
@@ -454,7 +474,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1128, 2044.0]
+    coordinate:
+    - 1128
+    - 2044.0
     rotation: 0
     state: enabled
 - name: blocks_char_to_float_0_0_0_1
@@ -471,7 +493,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1128, 1964.0]
+    coordinate:
+    - 1128
+    - 1964.0
     rotation: 0
     state: enabled
 - name: blocks_char_to_float_0_0_1
@@ -488,7 +512,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1128, 1884.0]
+    coordinate:
+    - 1128
+    - 1884.0
     rotation: 0
     state: enabled
 - name: blocks_char_to_float_0_0_1_0
@@ -505,7 +531,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [648, 244.0]
+    coordinate:
+    - 648
+    - 244.0
     rotation: 0
     state: enabled
 - name: blocks_char_to_float_0_0_1_0_0
@@ -522,7 +550,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [648, 292.0]
+    coordinate:
+    - 648
+    - 292.0
     rotation: 0
     state: enabled
 - name: blocks_char_to_float_0_1
@@ -539,7 +569,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1128, 1804.0]
+    coordinate:
+    - 1128
+    - 1804.0
     rotation: 0
     state: enabled
 - name: blocks_char_to_float_0_1_0
@@ -556,7 +588,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [648, 196.0]
+    coordinate:
+    - 648
+    - 196.0
     rotation: 0
     state: enabled
 - name: blocks_multiply_const_vxx_0
@@ -576,7 +610,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [816, 484.0]
+    coordinate:
+    - 816
+    - 484.0
     rotation: 0
     state: true
 - name: blocks_multiply_const_vxx_1
@@ -594,7 +630,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [88, 1852.0]
+    coordinate:
+    - 88
+    - 1852.0
     rotation: 0
     state: true
 - name: blocks_multiply_const_vxx_1_0
@@ -612,7 +650,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [88, 2012.0]
+    coordinate:
+    - 88
+    - 2012.0
     rotation: 0
     state: true
 - name: blocks_multiply_const_vxx_1_0_0
@@ -630,7 +670,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [96, 1932.0]
+    coordinate:
+    - 96
+    - 1932.0
     rotation: 0
     state: true
 - name: blocks_multiply_const_vxx_1_1
@@ -648,7 +690,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [88, 1772.0]
+    coordinate:
+    - 88
+    - 1772.0
     rotation: 0
     state: enabled
 - name: blocks_multiply_xx_0
@@ -666,7 +710,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [400, 824.0]
+    coordinate:
+    - 400
+    - 824.0
     rotation: 0
     state: enabled
 - name: blocks_skiphead_0
@@ -686,7 +732,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [616, 1172.0]
+    coordinate:
+    - 616
+    - 1172.0
     rotation: 180
     state: enabled
 - name: blocks_unpack_k_bits_bb_0
@@ -702,7 +750,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [280, 140.0]
+    coordinate:
+    - 280
+    - 140.0
     rotation: 0
     state: enabled
 - name: blocks_unpack_k_bits_bb_0_0
@@ -718,7 +768,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1128, 1732.0]
+    coordinate:
+    - 1128
+    - 1732.0
     rotation: 0
     state: enabled
 - name: blocks_unpacked_to_packed_xx_0_0
@@ -737,7 +789,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [312, 444.0]
+    coordinate:
+    - 312
+    - 444.0
     rotation: 0
     state: enabled
 - name: blocks_vector_source_x_0
@@ -757,7 +811,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [56, 300.0]
+    coordinate:
+    - 56
+    - 300.0
     rotation: 0
     state: enabled
 - name: blocks_vector_source_x_0_0
@@ -777,7 +833,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [48, 388.0]
+    coordinate:
+    - 48
+    - 388.0
     rotation: 0
     state: disabled
 - name: digital_constellation_decoder_cb_0
@@ -793,7 +851,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [288, 1772.0]
+    coordinate:
+    - 288
+    - 1772.0
     rotation: 0
     state: true
 - name: digital_constellation_decoder_cb_0_0
@@ -809,7 +869,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [280, 1852.0]
+    coordinate:
+    - 280
+    - 1852.0
     rotation: 0
     state: true
 - name: digital_constellation_decoder_cb_0_0_0
@@ -825,7 +887,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [288, 1932.0]
+    coordinate:
+    - 288
+    - 1932.0
     rotation: 0
     state: true
 - name: digital_constellation_decoder_cb_0_0_0_0
@@ -841,7 +905,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [280, 2012.0]
+    coordinate:
+    - 280
+    - 2012.0
     rotation: 0
     state: true
 - name: digital_constellation_modulator_0
@@ -867,7 +933,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [576, 428.0]
+    coordinate:
+    - 576
+    - 428.0
     rotation: 0
     state: enabled
 - name: digital_costas_loop_cc_0
@@ -885,7 +953,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1032, 1096.0]
+    coordinate:
+    - 1032
+    - 1096.0
     rotation: 0
     state: enabled
 - name: digital_diff_decoder_bb_0
@@ -902,7 +972,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [920, 1804.0]
+    coordinate:
+    - 920
+    - 1804.0
     rotation: 0
     state: enabled
 - name: digital_diff_decoder_bb_0_0
@@ -919,7 +991,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [920, 1884.0]
+    coordinate:
+    - 920
+    - 1884.0
     rotation: 0
     state: enabled
 - name: digital_diff_decoder_bb_0_0_0
@@ -936,7 +1010,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [920, 1964.0]
+    coordinate:
+    - 920
+    - 1964.0
     rotation: 0
     state: enabled
 - name: digital_diff_decoder_bb_0_0_0_0
@@ -953,7 +1029,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [920, 2044.0]
+    coordinate:
+    - 920
+    - 2044.0
     rotation: 0
     state: enabled
 - name: digital_diff_decoder_bb_1
@@ -970,7 +1048,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [496, 364.0]
+    coordinate:
+    - 496
+    - 364.0
     rotation: 0
     state: enabled
 - name: digital_diff_encoder_bb_0_0_0_0_0
@@ -987,7 +1067,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [304, 324.0]
+    coordinate:
+    - 304
+    - 324.0
     rotation: 0
     state: enabled
 - name: digital_fll_band_edge_cc_0
@@ -1014,7 +1096,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [600, 968.0]
+    coordinate:
+    - 600
+    - 968.0
     rotation: 0
     state: true
 - name: digital_symbol_sync_xx_0
@@ -1022,8 +1106,7 @@ blocks:
   parameters:
     affinity: ''
     alias: ''
-    comment: "Filterbank Arms: nfilts\nPFB MF Taps: rcc_taps\nChanged Maximum Deviation\
-      \ to 0.1 because \nthe clocks aren't more off than 0.1 samples per symbol"
+    comment: "Filterbank Arms: nfilts\nPFB MF Taps: rcc_taps\nChanged Maximum Deviation to 0.1 because \nthe clocks aren't more off than 0.1 samples per symbol"
     constellation: constellation
     damping: '1.0'
     loop_bw: '0.02'
@@ -1042,7 +1125,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [264, 1228.0]
+    coordinate:
+    - 264
+    - 1228.0
     rotation: 0
     state: enabled
 - name: iio_pluto_sink_0_0
@@ -1068,7 +1153,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1032, 276.0]
+    coordinate:
+    - 1032
+    - 276.0
     rotation: 0
     state: enabled
 - name: import_0
@@ -1083,7 +1170,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [243, 82]
+    coordinate:
+    - 243
+    - 82
     rotation: 0
     state: enabled
 - name: qtgui_const_sink_x_0
@@ -1175,7 +1264,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [824, 1420.0]
+    coordinate:
+    - 824
+    - 1420.0
     rotation: 0
     state: enabled
 - name: qtgui_const_sink_x_0_0
@@ -1267,7 +1358,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1328, 1224.0]
+    coordinate:
+    - 1328
+    - 1224.0
     rotation: 0
     state: enabled
 - name: qtgui_eye_sink_x_0
@@ -1363,7 +1456,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1096, 908.0]
+    coordinate:
+    - 1096
+    - 908.0
     rotation: 0
     state: enabled
 - name: qtgui_eye_sink_x_0_0
@@ -1459,7 +1554,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [824, 1308.0]
+    coordinate:
+    - 824
+    - 1308.0
     rotation: 0
     state: enabled
 - name: qtgui_eye_sink_x_0_0_0
@@ -1555,7 +1652,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1328, 1084.0]
+    coordinate:
+    - 1328
+    - 1084.0
     rotation: 0
     state: enabled
 - name: qtgui_freq_sink_x_0
@@ -1636,7 +1735,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1088, 664.0]
+    coordinate:
+    - 1088
+    - 664.0
     rotation: 0
     state: enabled
 - name: qtgui_freq_sink_x_1
@@ -1717,7 +1818,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1032, 536.0]
+    coordinate:
+    - 1032
+    - 536.0
     rotation: 0
     state: enabled
 - name: qtgui_time_raster_sink_x_1
@@ -1780,7 +1883,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [448, 124.0]
+    coordinate:
+    - 448
+    - 124.0
     rotation: 0
     state: enabled
 - name: qtgui_time_raster_sink_x_1_0
@@ -1843,7 +1948,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1312, 1716.0]
+    coordinate:
+    - 1312
+    - 1716.0
     rotation: 0
     state: enabled
 - name: qtgui_time_sink_x_0
@@ -1940,7 +2047,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1032, 452.0]
+    coordinate:
+    - 1032
+    - 452.0
     rotation: 0
     state: true
 - name: qtgui_time_sink_x_0_0
@@ -2037,7 +2146,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [352, 676.0]
+    coordinate:
+    - 352
+    - 676.0
     rotation: 0
     state: enabled
 - name: qtgui_time_sink_x_0_0_0
@@ -2134,7 +2245,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [760, 788.0]
+    coordinate:
+    - 760
+    - 788.0
     rotation: 0
     state: enabled
 - name: qtgui_time_sink_x_0_0_0_0
@@ -2231,7 +2344,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1096, 836.0]
+    coordinate:
+    - 1096
+    - 836.0
     rotation: 0
     state: enabled
 - name: qtgui_time_sink_x_0_0_0_0_0
@@ -2328,7 +2443,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [824, 1220.0]
+    coordinate:
+    - 824
+    - 1220.0
     rotation: 0
     state: enabled
 - name: qtgui_time_sink_x_0_0_0_0_0_0
@@ -2425,7 +2542,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1320, 1332.0]
+    coordinate:
+    - 1320
+    - 1332.0
     rotation: 0
     state: enabled
 - name: qtgui_time_sink_x_1
@@ -2522,7 +2641,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [832, 1540.0]
+    coordinate:
+    - 832
+    - 1540.0
     rotation: 0
     state: enabled
 - name: qtgui_time_sink_x_1_0
@@ -2619,7 +2740,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [832, 1620.0]
+    coordinate:
+    - 832
+    - 1620.0
     rotation: 0
     state: enabled
 - name: qtgui_time_sink_x_1_1
@@ -2716,7 +2839,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1336, 1444.0]
+    coordinate:
+    - 1336
+    - 1444.0
     rotation: 0
     state: enabled
 - name: qtgui_time_sink_x_1_1_0
@@ -2813,7 +2938,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1320, 1524.0]
+    coordinate:
+    - 1320
+    - 1524.0
     rotation: 0
     state: enabled
 - name: qtgui_time_sink_x_2
@@ -2910,7 +3037,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [720, 1756.0]
+    coordinate:
+    - 720
+    - 1756.0
     rotation: 0
     state: true
 - name: qtgui_time_sink_x_2_0
@@ -3007,7 +3136,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [720, 1836.0]
+    coordinate:
+    - 720
+    - 1836.0
     rotation: 0
     state: true
 - name: qtgui_time_sink_x_2_0_0
@@ -3104,7 +3235,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [720, 1916.0]
+    coordinate:
+    - 720
+    - 1916.0
     rotation: 0
     state: true
 - name: qtgui_time_sink_x_2_0_0_0
@@ -3201,7 +3334,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [720, 1996.0]
+    coordinate:
+    - 720
+    - 1996.0
     rotation: 0
     state: true
 - name: qtgui_time_sink_x_2_1
@@ -3298,7 +3433,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1360, 1888.0]
+    coordinate:
+    - 1360
+    - 1888.0
     rotation: 0
     state: enabled
 - name: qtgui_time_sink_x_2_1_0
@@ -3395,7 +3532,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [840, 216.0]
+    coordinate:
+    - 840
+    - 216.0
     rotation: 0
     state: enabled
 - name: root_raised_cosine_filter_0
@@ -3418,7 +3557,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [832, 892.0]
+    coordinate:
+    - 832
+    - 892.0
     rotation: 0
     state: enabled
 - name: root_raised_cosine_filter_0_0
@@ -3443,7 +3584,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [256, 1068.0]
+    coordinate:
+    - 256
+    - 1068.0
     rotation: 180
     state: disabled
 - name: rtlsdr_source_0
@@ -3800,92 +3943,328 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [64, 676.0]
+    coordinate:
+    - 64
+    - 676.0
     rotation: 0
     state: enabled
-
 connections:
-- [analog_agc_xx_1, '0', digital_fll_band_edge_cc_0, '0']
-- [analog_agc_xx_1, '0', qtgui_freq_sink_x_0, '1']
-- [analog_agc_xx_1, '0', qtgui_time_sink_x_0_0_0, '0']
-- [analog_random_source_x_0, '0', blocks_unpack_k_bits_bb_0, '0']
-- [analog_random_source_x_0, '0', blocks_unpacked_to_packed_xx_0_0, '0']
-- [analog_random_uniform_source_x_0_0, '0', blocks_unpacked_to_packed_xx_0_0, '0']
-- [analog_random_uniform_source_x_0_0_0, '0', digital_constellation_modulator_0, '0']
-- [analog_sig_source_x_0, '0', blocks_multiply_xx_0, '1']
-- [blocks_char_to_float_0, '0', qtgui_time_sink_x_2, '0']
-- [blocks_char_to_float_0_0, '0', qtgui_time_sink_x_2_0, '0']
-- [blocks_char_to_float_0_0_0, '0', qtgui_time_sink_x_2_0_0, '0']
-- [blocks_char_to_float_0_0_0_0, '0', qtgui_time_sink_x_2_0_0_0, '0']
-- [blocks_char_to_float_0_0_0_0_0, '0', qtgui_time_sink_x_2_1, '3']
-- [blocks_char_to_float_0_0_0_1, '0', qtgui_time_sink_x_2_1, '2']
-- [blocks_char_to_float_0_0_1, '0', qtgui_time_sink_x_2_1, '1']
-- [blocks_char_to_float_0_0_1_0, '0', qtgui_time_sink_x_2_1_0, '1']
-- [blocks_char_to_float_0_0_1_0_0, '0', qtgui_time_sink_x_2_1_0, '2']
-- [blocks_char_to_float_0_1, '0', qtgui_time_sink_x_2_1, '0']
-- [blocks_char_to_float_0_1_0, '0', qtgui_time_sink_x_2_1_0, '0']
-- [blocks_multiply_const_vxx_0, '0', iio_pluto_sink_0_0, '0']
-- [blocks_multiply_const_vxx_0, '0', qtgui_freq_sink_x_1, '0']
-- [blocks_multiply_const_vxx_0, '0', qtgui_time_sink_x_0, '0']
-- [blocks_multiply_const_vxx_1, '0', digital_constellation_decoder_cb_0_0, '0']
-- [blocks_multiply_const_vxx_1_0, '0', digital_constellation_decoder_cb_0_0_0_0, '0']
-- [blocks_multiply_const_vxx_1_0_0, '0', digital_constellation_decoder_cb_0_0_0, '0']
-- [blocks_multiply_const_vxx_1_1, '0', digital_constellation_decoder_cb_0, '0']
-- [blocks_multiply_xx_0, '0', analog_agc_xx_1, '0']
-- [blocks_skiphead_0, '0', digital_symbol_sync_xx_0, '0']
-- [blocks_skiphead_0, '0', root_raised_cosine_filter_0_0, '0']
-- [blocks_unpack_k_bits_bb_0, '0', qtgui_time_raster_sink_x_1, '0']
-- [blocks_unpack_k_bits_bb_0_0, '0', qtgui_time_raster_sink_x_1_0, '0']
-- [blocks_unpacked_to_packed_xx_0_0, '0', digital_constellation_modulator_0, '0']
-- [blocks_vector_source_x_0, '0', blocks_char_to_float_0_1_0, '0']
-- [blocks_vector_source_x_0, '0', digital_diff_encoder_bb_0_0_0_0_0, '0']
-- [blocks_vector_source_x_0_0, '0', blocks_unpacked_to_packed_xx_0_0, '0']
-- [digital_constellation_decoder_cb_0, '0', blocks_char_to_float_0, '0']
-- [digital_constellation_decoder_cb_0, '0', digital_diff_decoder_bb_0, '0']
-- [digital_constellation_decoder_cb_0_0, '0', blocks_char_to_float_0_0, '0']
-- [digital_constellation_decoder_cb_0_0, '0', digital_diff_decoder_bb_0_0, '0']
-- [digital_constellation_decoder_cb_0_0_0, '0', blocks_char_to_float_0_0_0, '0']
-- [digital_constellation_decoder_cb_0_0_0, '0', digital_diff_decoder_bb_0_0_0, '0']
-- [digital_constellation_decoder_cb_0_0_0_0, '0', blocks_char_to_float_0_0_0_0, '0']
-- [digital_constellation_decoder_cb_0_0_0_0, '0', digital_diff_decoder_bb_0_0_0_0,
-  '0']
-- [digital_constellation_modulator_0, '0', blocks_multiply_const_vxx_0, '0']
-- [digital_costas_loop_cc_0, '0', blocks_multiply_const_vxx_1, '0']
-- [digital_costas_loop_cc_0, '0', blocks_multiply_const_vxx_1_0, '0']
-- [digital_costas_loop_cc_0, '0', blocks_multiply_const_vxx_1_0_0, '0']
-- [digital_costas_loop_cc_0, '0', blocks_multiply_const_vxx_1_1, '0']
-- [digital_costas_loop_cc_0, '0', qtgui_const_sink_x_0_0, '1']
-- [digital_costas_loop_cc_0, '0', qtgui_eye_sink_x_0_0_0, '0']
-- [digital_costas_loop_cc_0, '0', qtgui_time_sink_x_0_0_0_0_0_0, '0']
-- [digital_costas_loop_cc_0, '1', qtgui_time_sink_x_1_1, '1']
-- [digital_costas_loop_cc_0, '2', qtgui_time_sink_x_1_1_0, '0']
-- [digital_costas_loop_cc_0, '3', qtgui_time_sink_x_1_1, '0']
-- [digital_diff_decoder_bb_0, '0', blocks_char_to_float_0_1, '0']
-- [digital_diff_decoder_bb_0, '0', blocks_unpack_k_bits_bb_0_0, '0']
-- [digital_diff_decoder_bb_0_0, '0', blocks_char_to_float_0_0_1, '0']
-- [digital_diff_decoder_bb_0_0_0, '0', blocks_char_to_float_0_0_0_1, '0']
-- [digital_diff_decoder_bb_0_0_0_0, '0', blocks_char_to_float_0_0_0_0_0, '0']
-- [digital_diff_decoder_bb_1, '0', blocks_char_to_float_0_0_1_0_0, '0']
-- [digital_diff_encoder_bb_0_0_0_0_0, '0', blocks_char_to_float_0_0_1_0, '0']
-- [digital_diff_encoder_bb_0_0_0_0_0, '0', digital_diff_decoder_bb_1, '0']
-- [digital_fll_band_edge_cc_0, '0', blocks_skiphead_0, '0']
-- [digital_fll_band_edge_cc_0, '0', qtgui_freq_sink_x_0, '2']
-- [digital_fll_band_edge_cc_0, '0', root_raised_cosine_filter_0, '0']
-- [digital_symbol_sync_xx_0, '0', digital_costas_loop_cc_0, '0']
-- [digital_symbol_sync_xx_0, '0', qtgui_const_sink_x_0, '0']
-- [digital_symbol_sync_xx_0, '0', qtgui_const_sink_x_0_0, '0']
-- [digital_symbol_sync_xx_0, '0', qtgui_eye_sink_x_0_0, '0']
-- [digital_symbol_sync_xx_0, '0', qtgui_time_sink_x_0_0_0_0_0, '0']
-- [digital_symbol_sync_xx_0, '1', qtgui_time_sink_x_1, '0']
-- [digital_symbol_sync_xx_0, '2', qtgui_time_sink_x_1_0, '0']
-- [digital_symbol_sync_xx_0, '3', qtgui_time_sink_x_1_0, '1']
-- [root_raised_cosine_filter_0, '0', qtgui_eye_sink_x_0, '0']
-- [root_raised_cosine_filter_0, '0', qtgui_time_sink_x_0_0_0_0, '0']
-- [root_raised_cosine_filter_0_0, '0', digital_symbol_sync_xx_0, '0']
-- [rtlsdr_source_0, '0', blocks_multiply_xx_0, '0']
-- [rtlsdr_source_0, '0', qtgui_freq_sink_x_0, '0']
-- [rtlsdr_source_0, '0', qtgui_time_sink_x_0_0, '0']
-
+- - analog_agc_xx_1
+  - '0'
+  - digital_fll_band_edge_cc_0
+  - '0'
+- - analog_agc_xx_1
+  - '0'
+  - qtgui_freq_sink_x_0
+  - '1'
+- - analog_agc_xx_1
+  - '0'
+  - qtgui_time_sink_x_0_0_0
+  - '0'
+- - analog_random_source_x_0
+  - '0'
+  - blocks_unpack_k_bits_bb_0
+  - '0'
+- - analog_random_source_x_0
+  - '0'
+  - blocks_unpacked_to_packed_xx_0_0
+  - '0'
+- - analog_random_uniform_source_x_0_0
+  - '0'
+  - blocks_unpacked_to_packed_xx_0_0
+  - '0'
+- - analog_random_uniform_source_x_0_0_0
+  - '0'
+  - digital_constellation_modulator_0
+  - '0'
+- - analog_sig_source_x_0
+  - '0'
+  - blocks_multiply_xx_0
+  - '1'
+- - blocks_char_to_float_0
+  - '0'
+  - qtgui_time_sink_x_2
+  - '0'
+- - blocks_char_to_float_0_0
+  - '0'
+  - qtgui_time_sink_x_2_0
+  - '0'
+- - blocks_char_to_float_0_0_0
+  - '0'
+  - qtgui_time_sink_x_2_0_0
+  - '0'
+- - blocks_char_to_float_0_0_0_0
+  - '0'
+  - qtgui_time_sink_x_2_0_0_0
+  - '0'
+- - blocks_char_to_float_0_0_0_0_0
+  - '0'
+  - qtgui_time_sink_x_2_1
+  - '3'
+- - blocks_char_to_float_0_0_0_1
+  - '0'
+  - qtgui_time_sink_x_2_1
+  - '2'
+- - blocks_char_to_float_0_0_1
+  - '0'
+  - qtgui_time_sink_x_2_1
+  - '1'
+- - blocks_char_to_float_0_0_1_0
+  - '0'
+  - qtgui_time_sink_x_2_1_0
+  - '1'
+- - blocks_char_to_float_0_0_1_0_0
+  - '0'
+  - qtgui_time_sink_x_2_1_0
+  - '2'
+- - blocks_char_to_float_0_1
+  - '0'
+  - qtgui_time_sink_x_2_1
+  - '0'
+- - blocks_char_to_float_0_1_0
+  - '0'
+  - qtgui_time_sink_x_2_1_0
+  - '0'
+- - blocks_multiply_const_vxx_0
+  - '0'
+  - iio_pluto_sink_0_0
+  - '0'
+- - blocks_multiply_const_vxx_0
+  - '0'
+  - qtgui_freq_sink_x_1
+  - '0'
+- - blocks_multiply_const_vxx_0
+  - '0'
+  - qtgui_time_sink_x_0
+  - '0'
+- - blocks_multiply_const_vxx_1
+  - '0'
+  - digital_constellation_decoder_cb_0_0
+  - '0'
+- - blocks_multiply_const_vxx_1_0
+  - '0'
+  - digital_constellation_decoder_cb_0_0_0_0
+  - '0'
+- - blocks_multiply_const_vxx_1_0_0
+  - '0'
+  - digital_constellation_decoder_cb_0_0_0
+  - '0'
+- - blocks_multiply_const_vxx_1_1
+  - '0'
+  - digital_constellation_decoder_cb_0
+  - '0'
+- - blocks_multiply_xx_0
+  - '0'
+  - analog_agc_xx_1
+  - '0'
+- - blocks_skiphead_0
+  - '0'
+  - digital_symbol_sync_xx_0
+  - '0'
+- - blocks_skiphead_0
+  - '0'
+  - root_raised_cosine_filter_0_0
+  - '0'
+- - blocks_unpack_k_bits_bb_0
+  - '0'
+  - qtgui_time_raster_sink_x_1
+  - '0'
+- - blocks_unpack_k_bits_bb_0_0
+  - '0'
+  - qtgui_time_raster_sink_x_1_0
+  - '0'
+- - blocks_unpacked_to_packed_xx_0_0
+  - '0'
+  - digital_constellation_modulator_0
+  - '0'
+- - blocks_vector_source_x_0
+  - '0'
+  - blocks_char_to_float_0_1_0
+  - '0'
+- - blocks_vector_source_x_0
+  - '0'
+  - digital_diff_encoder_bb_0_0_0_0_0
+  - '0'
+- - blocks_vector_source_x_0_0
+  - '0'
+  - blocks_unpacked_to_packed_xx_0_0
+  - '0'
+- - digital_constellation_decoder_cb_0
+  - '0'
+  - blocks_char_to_float_0
+  - '0'
+- - digital_constellation_decoder_cb_0
+  - '0'
+  - digital_diff_decoder_bb_0
+  - '0'
+- - digital_constellation_decoder_cb_0_0
+  - '0'
+  - blocks_char_to_float_0_0
+  - '0'
+- - digital_constellation_decoder_cb_0_0
+  - '0'
+  - digital_diff_decoder_bb_0_0
+  - '0'
+- - digital_constellation_decoder_cb_0_0_0
+  - '0'
+  - blocks_char_to_float_0_0_0
+  - '0'
+- - digital_constellation_decoder_cb_0_0_0
+  - '0'
+  - digital_diff_decoder_bb_0_0_0
+  - '0'
+- - digital_constellation_decoder_cb_0_0_0_0
+  - '0'
+  - blocks_char_to_float_0_0_0_0
+  - '0'
+- - digital_constellation_decoder_cb_0_0_0_0
+  - '0'
+  - digital_diff_decoder_bb_0_0_0_0
+  - '0'
+- - digital_constellation_modulator_0
+  - '0'
+  - blocks_multiply_const_vxx_0
+  - '0'
+- - digital_costas_loop_cc_0
+  - '0'
+  - blocks_multiply_const_vxx_1
+  - '0'
+- - digital_costas_loop_cc_0
+  - '0'
+  - blocks_multiply_const_vxx_1_0
+  - '0'
+- - digital_costas_loop_cc_0
+  - '0'
+  - blocks_multiply_const_vxx_1_0_0
+  - '0'
+- - digital_costas_loop_cc_0
+  - '0'
+  - blocks_multiply_const_vxx_1_1
+  - '0'
+- - digital_costas_loop_cc_0
+  - '0'
+  - qtgui_const_sink_x_0_0
+  - '1'
+- - digital_costas_loop_cc_0
+  - '0'
+  - qtgui_eye_sink_x_0_0_0
+  - '0'
+- - digital_costas_loop_cc_0
+  - '0'
+  - qtgui_time_sink_x_0_0_0_0_0_0
+  - '0'
+- - digital_costas_loop_cc_0
+  - '1'
+  - qtgui_time_sink_x_1_1
+  - '1'
+- - digital_costas_loop_cc_0
+  - '2'
+  - qtgui_time_sink_x_1_1_0
+  - '0'
+- - digital_costas_loop_cc_0
+  - '3'
+  - qtgui_time_sink_x_1_1
+  - '0'
+- - digital_diff_decoder_bb_0
+  - '0'
+  - blocks_char_to_float_0_1
+  - '0'
+- - digital_diff_decoder_bb_0
+  - '0'
+  - blocks_unpack_k_bits_bb_0_0
+  - '0'
+- - digital_diff_decoder_bb_0_0
+  - '0'
+  - blocks_char_to_float_0_0_1
+  - '0'
+- - digital_diff_decoder_bb_0_0_0
+  - '0'
+  - blocks_char_to_float_0_0_0_1
+  - '0'
+- - digital_diff_decoder_bb_0_0_0_0
+  - '0'
+  - blocks_char_to_float_0_0_0_0_0
+  - '0'
+- - digital_diff_decoder_bb_1
+  - '0'
+  - blocks_char_to_float_0_0_1_0_0
+  - '0'
+- - digital_diff_encoder_bb_0_0_0_0_0
+  - '0'
+  - blocks_char_to_float_0_0_1_0
+  - '0'
+- - digital_diff_encoder_bb_0_0_0_0_0
+  - '0'
+  - digital_diff_decoder_bb_1
+  - '0'
+- - digital_fll_band_edge_cc_0
+  - '0'
+  - blocks_skiphead_0
+  - '0'
+- - digital_fll_band_edge_cc_0
+  - '0'
+  - qtgui_freq_sink_x_0
+  - '2'
+- - digital_fll_band_edge_cc_0
+  - '0'
+  - root_raised_cosine_filter_0
+  - '0'
+- - digital_symbol_sync_xx_0
+  - '0'
+  - digital_costas_loop_cc_0
+  - '0'
+- - digital_symbol_sync_xx_0
+  - '0'
+  - qtgui_const_sink_x_0
+  - '0'
+- - digital_symbol_sync_xx_0
+  - '0'
+  - qtgui_const_sink_x_0_0
+  - '0'
+- - digital_symbol_sync_xx_0
+  - '0'
+  - qtgui_eye_sink_x_0_0
+  - '0'
+- - digital_symbol_sync_xx_0
+  - '0'
+  - qtgui_time_sink_x_0_0_0_0_0
+  - '0'
+- - digital_symbol_sync_xx_0
+  - '1'
+  - qtgui_time_sink_x_1
+  - '0'
+- - digital_symbol_sync_xx_0
+  - '2'
+  - qtgui_time_sink_x_1_0
+  - '0'
+- - digital_symbol_sync_xx_0
+  - '3'
+  - qtgui_time_sink_x_1_0
+  - '1'
+- - root_raised_cosine_filter_0
+  - '0'
+  - qtgui_eye_sink_x_0
+  - '0'
+- - root_raised_cosine_filter_0
+  - '0'
+  - qtgui_time_sink_x_0_0_0_0
+  - '0'
+- - root_raised_cosine_filter_0_0
+  - '0'
+  - digital_symbol_sync_xx_0
+  - '0'
+- - rtlsdr_source_0
+  - '0'
+  - blocks_multiply_xx_0
+  - '0'
+- - rtlsdr_source_0
+  - '0'
+  - qtgui_freq_sink_x_0
+  - '0'
+- - rtlsdr_source_0
+  - '0'
+  - qtgui_time_sink_x_0_0
+  - '0'
 metadata:
   file_format: 1
   grc_version: 3.10.12.0

@@ -24,32 +24,12 @@ options:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [8, 8]
+    coordinate:
+    - 8
+    - 8
     rotation: 0
     state: enabled
-
 blocks:
-- name: freqMHz
-  id: variable_qtgui_range
-  parameters:
-    comment: ''
-    gui_hint: ''
-    label: ''
-    min_len: '200'
-    orient: QtCore.Qt.Horizontal
-    rangeType: float
-    start: '420'
-    step: '0.001'
-    stop: '450'
-    value: '433'
-    widget: counter_slider
-  states:
-    bus_sink: false
-    bus_source: false
-    bus_structure: null
-    coordinate: [329, 18]
-    rotation: 0
-    state: disabled
 - name: freqMHz
   id: variable_qtgui_range
   parameters:
@@ -68,7 +48,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [461, 21]
+    coordinate:
+    - 461
+    - 21
     rotation: 0
     state: true
 - name: samp_rate
@@ -80,7 +62,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [184, 12]
+    coordinate:
+    - 184
+    - 12
     rotation: 0
     state: enabled
 - name: iio_pluto_source_0
@@ -111,7 +95,9 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [357, 261]
+    coordinate:
+    - 357
+    - 261
     rotation: 0
     state: true
 - name: qtgui_waterfall_sink_x_0
@@ -172,13 +158,16 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [700, 350]
+    coordinate:
+    - 700
+    - 350
     rotation: 0
     state: true
-
 connections:
-- [iio_pluto_source_0, '0', qtgui_waterfall_sink_x_0, '0']
-
+- - iio_pluto_source_0
+  - '0'
+  - qtgui_waterfall_sink_x_0
+  - '0'
 metadata:
   file_format: 1
   grc_version: 3.10.12.0

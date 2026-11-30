@@ -6,11 +6,12 @@
   <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-draft">draft</span></span></div>
   <div class="meta-item"><span class="meta-label">Difficulty</span><span class="meta-value"><span class="badge badge-difficulty-advanced">advanced</span></span></div>
   <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="badge badge-hw">rtl-sdr</span> <span class="badge badge-hw">pluto</span></span></div>
-  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson29.md">lesson29</a></span></div>
+  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson07.md">lesson07</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">90 min</span></div>
   <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><span class="meta-muted">No video</span></span></div>
 </div>
-<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">ofdm</span> <span class="badge badge-topic">fft</span> <span class="badge badge-topic">simulation</span> <span class="badge badge-topic">pluto</span> <span class="badge badge-topic">rtl-sdr</span></div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">ofdm</span> <span class="badge badge-topic">fft</span> <span class="badge badge-topic">cyclic-prefix</span> <span class="badge badge-topic">multicarrier</span> <span class="badge badge-topic">pluto</span> <span class="badge badge-topic">rtl-sdr</span></div>
 <!-- lesson-meta:end -->
 
 > **No video for this lesson.** Lessons 24--38 were drafted in October 2026 with the help of an AI assistant (Claude) in the spirit of the lessons above, and tested on the same RTL-SDR / PlutoSDR / B210 setup. They are less polished than the video lessons; corrections and pull requests are welcome.
@@ -32,7 +33,7 @@ GNU Radio's **OFDM Transmitter** and **OFDM Receiver** hier blocks do the heavy 
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson30_OFDM.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson30_OFDM.grc)
+[`lesson30_OFDM.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson30_OFDM.grc)
 
 [![lesson30_OFDM flowgraph](figs/flow/lesson30_OFDM.png)](figs/flow/lesson30_OFDM.png)
 
@@ -42,11 +43,11 @@ Running: flat-topped OFDM spectrum, bursty time signal, and the decoded payload 
 
 Other flowgraphs for this lesson:
 
-- [`lesson30b_OFDM_Pluto_to_RTL.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson30b_OFDM_Pluto_to_RTL.grc) --- over the air, Pluto to RTL-SDR at 915 MHz: packets decode (packet_num tags on the byte plot) *(pluto-to-rtl, pluto, rtl-sdr)*
+- [`lesson30b_OFDM_Pluto_to_RTL.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson30b_OFDM_Pluto_to_RTL.grc) --- over the air, Pluto to RTL-SDR at 915 MHz: packets decode (packet_num tags on the byte plot) *(pluto-to-rtl, pluto, rtl-sdr)*
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
+All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

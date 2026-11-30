@@ -11,9 +11,10 @@
   <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="badge badge-hw">rtl-sdr</span> <span class="badge badge-hw">pluto</span></span></div>
   <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson18.md">lesson18</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">75 min</span></div>
   <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=iUA4dRZww90">YouTube</a></span></div>
 </div>
-<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">am</span> <span class="badge badge-topic">bpsk</span> <span class="badge badge-topic">qpsk</span> <span class="badge badge-topic">psk</span> <span class="badge badge-topic">filters</span> <span class="badge badge-topic">costas-loop</span></div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">costas-loop</span> <span class="badge badge-topic">carrier-recovery</span> <span class="badge badge-topic">qpsk</span> <span class="badge badge-topic">synchronization</span></div>
 <!-- lesson-meta:end -->
 
 Let's remind ourselves what a software-defined radio does to a real sinusoidal signal $$r(t)$$ at frequency $$f$$, with some arbitrary phase $$\phi$$,
@@ -51,7 +52,7 @@ To manage this correction, the Costas loop needs to know the constellation of va
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson19b_CostasLoop.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson19b_CostasLoop.grc)
+[`lesson19b_CostasLoop.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson19b_CostasLoop.grc)
 
 [![lesson19b_CostasLoop flowgraph](figs/flow/lesson19b_CostasLoop.png)](figs/flow/lesson19b_CostasLoop.png)
 
@@ -59,11 +60,11 @@ To manage this correction, the Costas loop needs to know the constellation of va
 
 Other flowgraphs for this lesson:
 
-- [`lesson19a_SymbolSync_hand_tune.grc`](https://github.com/gallicchio/learnSDR/blob/main/flowgraphs/lesson19a_SymbolSync_hand_tune.grc)
+- [`lesson19a_SymbolSync_hand_tune.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson19a_SymbolSync_hand_tune.grc)
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
+All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

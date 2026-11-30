@@ -248,3 +248,178 @@ pre code { padding: 0; }
 .navy .lesson-table tbody tr:hover, .ayu .lesson-table tbody tr:hover, .coal .lesson-table tbody tr:hover {
   background: rgba(255,255,255,0.04);
 }
+
+/* Stats */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.75rem;
+  margin: 1rem 0 1.25rem;
+}
+.stat-card {
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--table-border-color);
+  border-radius: 10px;
+  background: var(--bg);
+  text-align: center;
+}
+.stat-value { display: block; font-size: 1.5rem; font-weight: 700; color: var(--links); line-height: 1.2; }
+.stat-label { font-size: 0.82rem; opacity: 0.8; }
+
+/* Motion & polish */
+.quick-card, .stat-card, .lesson-nav a, .hero-actions a {
+  transition: border-color .15s ease, transform .15s ease, box-shadow .15s ease;
+}
+.quick-card:hover, .stat-card:hover, .lesson-nav a:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+@media (prefers-reduced-motion: reduce) {
+  .quick-card, .stat-card, .lesson-nav a, .hero-actions a { transition: none; }
+}
+
+/* Content polish */
+.content main img { border: 1px solid var(--table-border-color); }
+.content main h2 { border-bottom: 1px solid var(--table-border-color); padding-bottom: 0.3rem; }
+.lesson-meta .meta-item { background: linear-gradient(180deg, var(--quote-bg), transparent); }
+.quick-card { border-left: 4px solid var(--links); }
+.stat-card { background: linear-gradient(180deg, var(--quote-bg), transparent); }
+
+/* === UI Beautify pass === */
+:root {
+  --lsdr-radius: 10px;
+  --lsdr-shadow: 0 2px 10px rgba(0,0,0,0.04);
+  --lsdr-shadow-hover: 0 6px 18px rgba(0,0,0,0.08);
+}
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+::selection { background: rgba(66, 133, 244, 0.22); }
+.content main { line-height: 1.7; }
+.content main h1 { font-size: 2.1rem; letter-spacing: -0.01em; margin-bottom: 0.75rem; }
+.content main h2 { margin-top: 2.2rem; font-size: 1.45rem; }
+.content main h3 { margin-top: 1.6rem; font-size: 1.15rem; }
+.content main p, .content main li { color: var(--fg); }
+.content main ul, .content main ol { padding-left: 1.4rem; }
+.content main li + li { margin-top: 0.2rem; }
+
+blockquote {
+  border-left: 4px solid var(--links);
+  border-radius: 0 var(--lsdr-radius) var(--lsdr-radius) 0;
+  background: var(--quote-bg);
+  padding: 0.8rem 1rem;
+  margin: 1rem 0;
+}
+blockquote > p:last-child { margin-bottom: 0; }
+
+hr { border: 0; border-top: 1px solid var(--table-border-color); margin: 2rem 0; }
+
+table { border-collapse: separate; border-spacing: 0; width: 100%; margin: 1rem 0 1.4rem; font-size: 0.95rem; }
+table th, table td { padding: 0.6rem 0.75rem; border-bottom: 1px solid var(--table-border-color); text-align: left; vertical-align: top; }
+table th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.85; background: var(--table-header-bg, transparent); }
+table tbody tr:hover { background: var(--quote-bg); }
+table tbody tr:last-child td { border-bottom: 0; }
+.table-wrapper { border: 1px solid var(--table-border-color); border-radius: var(--lsdr-radius); overflow-x: auto; margin: 1rem 0 1.4rem; }
+.table-wrapper > table { margin: 0; border: 0; border-radius: 0; box-shadow: none; }
+
+pre {
+  border: 1px solid var(--table-border-color);
+  border-radius: var(--lsdr-radius);
+  box-shadow: var(--lsdr-shadow);
+}
+:not(pre) > code {
+  border: 1px solid var(--table-border-color);
+  background: var(--quote-bg);
+  padding: 0.12em 0.38em;
+  font-size: 0.9em;
+}
+
+img { border-radius: 8px; box-shadow: var(--lsdr-shadow); }
+a { text-decoration-thickness: 1.5px; text-underline-offset: 0.15em; }
+a:hover { text-decoration-thickness: 2px; }
+
+.chapter li.chapter-item a:hover { background: var(--quote-bg); border-radius: 6px; }
+.chapter li.chapter-item a { padding: 2px 6px; margin-left: -6px; }
+
+/* Lesson meta/nav refinements */
+.lesson-meta { gap: 0.6rem; }
+.lesson-meta .meta-item {
+  border-radius: 10px;
+  box-shadow: var(--lsdr-shadow);
+  min-width: 130px;
+}
+.lesson-nav a { box-shadow: var(--lsdr-shadow); background: var(--bg); }
+.lesson-nav a:hover { box-shadow: var(--lsdr-shadow-hover); }
+
+/* Hero/stats/cards refinement */
+.hero { box-shadow: var(--lsdr-shadow); }
+.hero p { font-size: 1.02rem; opacity: 0.92; max-width: 60ch; }
+.stat-card, .quick-card { box-shadow: var(--lsdr-shadow); }
+.quick-card:hover, .stat-card:hover { box-shadow: var(--lsdr-shadow-hover); }
+.quick-card h3 { font-size: 1.02rem; }
+.quick-card p { line-height: 1.55; }
+
+/* Dashboard/generated tables */
+.content main h3 { border-bottom: none; }
+.lesson-table-wrap { border: 1px solid var(--table-border-color); border-radius: var(--lsdr-radius); overflow-x: auto; }
+.lesson-table { margin: 0; }
+.lesson-table th, .lesson-table td { padding: 0.65rem 0.75rem; }
+.lesson-table tbody tr:last-child td { border-bottom: 0; }
+
+/* Make markdown tables in dashboard look card-like */
+.content main table:not(.lesson-table) {
+  display: table;
+  border: 1px solid var(--table-border-color);
+  border-radius: var(--lsdr-radius);
+  overflow: hidden;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .content main h1 { font-size: 1.75rem; }
+  .content main h2 { font-size: 1.3rem; }
+  .lesson-meta .meta-item { min-width: calc(50% - 0.5rem); }
+  .lesson-nav { grid-template-columns: 1fr; }
+  .lesson-nav-next { margin-left: 0; text-align: left; }
+}
+
+/* Dark mode tweaks */
+.navy blockquote, .ayu blockquote, .coal blockquote { background: rgba(255,255,255,0.03); }
+.navy pre, .ayu pre, .coal pre { box-shadow: none; }
+.navy .stat-card, .navy .quick-card, .navy .lesson-meta .meta-item, .navy .lesson-nav a,
+.ayu .stat-card, .ayu .quick-card, .ayu .lesson-meta .meta-item, .ayu .lesson-nav a,
+.coal .stat-card, .coal .quick-card, .coal .lesson-meta .meta-item, .coal .lesson-nav a { box-shadow: none; }
+
+/* Hero title */
+.hero strong { display: block; font-size: 1.7rem; line-height: 1.25; letter-spacing: -0.01em; }
+@media (max-width: 700px) { .hero strong { font-size: 1.4rem; } }
+
+/* Nav chapter active */
+.chapter li.chapter-item a.active { font-weight: 600; }
+
+/* === Beautify pass 2 === */
+.hero-actions a.primary:hover { filter: brightness(1.05); transform: translateY(-1px); }
+.hero-actions a:not(.primary):hover { border-color: var(--links); background: var(--quote-bg); }
+
+.badge { transition: transform .12s ease, filter .12s ease; }
+.badge:hover { filter: brightness(0.98); }
+
+.lesson-table td:first-child a { font-weight: 600; text-decoration: none; }
+.lesson-table td:first-child a:hover { text-decoration: underline; }
+.lesson-table td { white-space: nowrap; }
+.lesson-table td:first-child { white-space: normal; min-width: 16rem; }
+
+.stat-card .stat-value { font-variant-numeric: tabular-nums; }
+.stat-card:hover .stat-value { transform: scale(1.03); }
+.stat-card .stat-value { transition: transform .15s ease; }
+
+.content main :target { scroll-margin-top: 1rem; }
+.content main h2, .content main h3 { scroll-margin-top: 1rem; }
+
+/* Nice details/summary */
+details { border: 1px solid var(--table-border-color); border-radius: var(--lsdr-radius); padding: 0.5rem 0.8rem; margin: 1rem 0; background: var(--bg); }
+details summary { cursor: pointer; font-weight: 600; }
+details[open] summary { margin-bottom: 0.5rem; }
+
+/* Dashboard readability */
+.content main table code { font-size: 0.85em; }
