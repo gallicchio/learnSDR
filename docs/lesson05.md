@@ -37,14 +37,14 @@ Perform the following experiments with the keyfob:
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson05b_RTL_SDR_315MHz_Remote_1M.grc`](../flowgraphs/lesson05b_RTL_SDR_315MHz_Remote_1M.grc)
+[`lesson05b_RTL_SDR_315MHz_Remote_1M.grc`](flowgraphs/lesson05b_RTL_SDR_315MHz_Remote_1M.grc)
 
 [![lesson05b_RTL_SDR_315MHz_Remote_1M flowgraph](figs/flow/lesson05b_RTL_SDR_315MHz_Remote_1M.png)](figs/flow/lesson05b_RTL_SDR_315MHz_Remote_1M.png)
 
 Other flowgraphs for this lesson:
 
-- [`lesson05b_RTL_SDR_315MHz_Remote_1M_4plots_end_of_video.grc`](../flowgraphs/lesson05b_RTL_SDR_315MHz_Remote_1M_4plots_end_of_video.grc) *(rtl-sdr)*
-- [`lesson05b_RTL_SDR_315MHz_Remote_Audio.grc`](../flowgraphs/lesson05b_RTL_SDR_315MHz_Remote_Audio.grc) *(rtl-sdr)*
+- [`lesson05b_RTL_SDR_315MHz_Remote_1M_4plots_end_of_video.grc`](flowgraphs/lesson05b_RTL_SDR_315MHz_Remote_1M_4plots_end_of_video.grc) *(rtl-sdr)*
+- [`lesson05b_RTL_SDR_315MHz_Remote_Audio.grc`](flowgraphs/lesson05b_RTL_SDR_315MHz_Remote_Audio.grc) *(rtl-sdr)*
 
 <!-- flowgraphs:end -->
 

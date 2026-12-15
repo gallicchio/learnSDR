@@ -37,7 +37,7 @@ The price is bandwidth: two tones 20 kHz apart switching every 100 µs use far m
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson24_FSKhardware.grc`](../flowgraphs/lesson24_FSKhardware.grc)
+[`lesson24_FSKhardware.grc`](flowgraphs/lesson24_FSKhardware.grc)
 
 [![lesson24_FSKhardware flowgraph](figs/flow/lesson24_FSKhardware.png)](figs/flow/lesson24_FSKhardware.png)
 
@@ -47,7 +47,7 @@ Running: 2-FSK from the Pluto, demodulated by the RTL-SDR; the top trace is the 
 
 Other flowgraphs for this lesson:
 
-- [`lesson24b_4FSK_Pluto_to_RTL.grc`](../flowgraphs/lesson24b_4FSK_Pluto_to_RTL.grc) --- 4-FSK over the air: four demodulated levels, four histogram peaks, stacked eyes *(pluto-to-rtl, pluto, rtl-sdr)*
+- [`lesson24b_4FSK_Pluto_to_RTL.grc`](flowgraphs/lesson24b_4FSK_Pluto_to_RTL.grc) --- 4-FSK over the air: four demodulated levels, four histogram peaks, stacked eyes *(pluto-to-rtl, pluto, rtl-sdr)*
 
 <!-- flowgraphs:end -->
 

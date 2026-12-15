@@ -33,7 +33,7 @@ So: a line in x² but not in |x|² means a carrier, a line in x⁴ only means QP
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson37_Signal_Identification.grc`](../flowgraphs/lesson37_Signal_Identification.grc)
+[`lesson37_Signal_Identification.grc`](flowgraphs/lesson37_Signal_Identification.grc)
 
 [![lesson37_Signal_Identification flowgraph](figs/flow/lesson37_Signal_Identification.png)](figs/flow/lesson37_Signal_Identification.png)
 

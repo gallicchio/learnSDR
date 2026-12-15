@@ -30,7 +30,7 @@ ordering is Gray coding
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson13_QPSK_square_pulse.grc`](../flowgraphs/lesson13_QPSK_square_pulse.grc)
+[`lesson13_QPSK_square_pulse.grc`](flowgraphs/lesson13_QPSK_square_pulse.grc)
 
 [![lesson13_QPSK_square_pulse flowgraph](figs/flow/lesson13_QPSK_square_pulse.png)](figs/flow/lesson13_QPSK_square_pulse.png)
 
@@ -38,7 +38,7 @@ ordering is Gray coding
 
 Other flowgraphs for this lesson:
 
-- [`lesson13_old_modulation_sim.grc`](../flowgraphs/lesson13_old_modulation_sim.grc) *(simulation-legacy)*
+- [`lesson13_old_modulation_sim.grc`](flowgraphs/lesson13_old_modulation_sim.grc) *(simulation-legacy)*
 
 <!-- flowgraphs:end -->
 

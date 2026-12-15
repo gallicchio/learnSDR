@@ -17,7 +17,7 @@
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson10_OOK_Pluto_to_RTL_SDR.grc`](../flowgraphs/lesson10_OOK_Pluto_to_RTL_SDR.grc)
+[`lesson10_OOK_Pluto_to_RTL_SDR.grc`](flowgraphs/lesson10_OOK_Pluto_to_RTL_SDR.grc)
 
 [![lesson10_OOK_Pluto_to_RTL_SDR flowgraph](figs/flow/lesson10_OOK_Pluto_to_RTL_SDR.png)](figs/flow/lesson10_OOK_Pluto_to_RTL_SDR.png)
 

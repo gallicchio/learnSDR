@@ -69,7 +69,7 @@ We will address these issues in the next few lessons.
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson16_Constellation_Modulator_Pluto_to_RTL.grc`](../flowgraphs/lesson16_Constellation_Modulator_Pluto_to_RTL.grc)
+[`lesson16_Constellation_Modulator_Pluto_to_RTL.grc`](flowgraphs/lesson16_Constellation_Modulator_Pluto_to_RTL.grc)
 
 [![lesson16_Constellation_Modulator_Pluto_to_RTL flowgraph](figs/flow/lesson16_Constellation_Modulator_Pluto_to_RTL.png)](figs/flow/lesson16_Constellation_Modulator_Pluto_to_RTL.png)
 
@@ -77,8 +77,8 @@ We will address these issues in the next few lessons.
 
 Other flowgraphs for this lesson:
 
-- [`lesson16_Constellation_Plot.grc`](../flowgraphs/lesson16_Constellation_Plot.grc)
-- [`lesson16hw_Constellation_Modulator_Pluto_to_RTL.grc`](../flowgraphs/lesson16hw_Constellation_Modulator_Pluto_to_RTL.grc) *(hardware-pluto-to-rtl, pluto, rtl-sdr)*
+- [`lesson16_Constellation_Plot.grc`](flowgraphs/lesson16_Constellation_Plot.grc)
+- [`lesson16hw_Constellation_Modulator_Pluto_to_RTL.grc`](flowgraphs/lesson16hw_Constellation_Modulator_Pluto_to_RTL.grc) *(hardware-pluto-to-rtl, pluto, rtl-sdr)*
 
 <!-- flowgraphs:end -->
 

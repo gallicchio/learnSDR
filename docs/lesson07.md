@@ -147,7 +147,7 @@ A common problem with discrete transforms is handling sinusoidal signals that "d
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson07a_FrequencySpectrum.grc`](../flowgraphs/lesson07a_FrequencySpectrum.grc)
+[`lesson07a_FrequencySpectrum.grc`](flowgraphs/lesson07a_FrequencySpectrum.grc)
 
 [![lesson07a_FrequencySpectrum flowgraph](figs/flow/lesson07a_FrequencySpectrum.png)](figs/flow/lesson07a_FrequencySpectrum.png)
 
@@ -155,7 +155,7 @@ A common problem with discrete transforms is handling sinusoidal signals that "d
 
 Other flowgraphs for this lesson:
 
-- [`lesson07a_FrequencySpectrum_FFT_Window.grc`](../flowgraphs/lesson07a_FrequencySpectrum_FFT_Window.grc)
+- [`lesson07a_FrequencySpectrum_FFT_Window.grc`](flowgraphs/lesson07a_FrequencySpectrum_FFT_Window.grc)
 
 <!-- flowgraphs:end -->
 

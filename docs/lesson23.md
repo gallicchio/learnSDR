@@ -41,15 +41,15 @@ A more sophisticated result with better fine-tuning of the carrier offset:
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson23_GPS_RTL_SDR_calculateCA_simplified.grc`](../flowgraphs/lesson23_GPS_RTL_SDR_calculateCA_simplified.grc)
+[`lesson23_GPS_RTL_SDR_calculateCA_simplified.grc`](flowgraphs/lesson23_GPS_RTL_SDR_calculateCA_simplified.grc)
 
 [![lesson23_GPS_RTL_SDR_calculateCA_simplified flowgraph](figs/flow/lesson23_GPS_RTL_SDR_calculateCA_simplified.png)](figs/flow/lesson23_GPS_RTL_SDR_calculateCA_simplified.png)
 
 Other flowgraphs for this lesson:
 
-- [`lesson23_GPS_RTL_SDR_calculateCA_shift.grc`](../flowgraphs/lesson23_GPS_RTL_SDR_calculateCA_shift.grc) *(rtl-sdr)*
-- [`lesson23_GPS_RTL_SDR_from_known_cacodes.grc`](../flowgraphs/lesson23_GPS_RTL_SDR_from_known_cacodes.grc) *(rtl-sdr)*
-- [`lesson23_GPS_RTL_SDR_calculateCA_old_resampled.grc`](../flowgraphs/lesson23_GPS_RTL_SDR_calculateCA_old_resampled.grc) *(rtl-sdr-legacy, rtl-sdr)*
+- [`lesson23_GPS_RTL_SDR_calculateCA_shift.grc`](flowgraphs/lesson23_GPS_RTL_SDR_calculateCA_shift.grc) *(rtl-sdr)*
+- [`lesson23_GPS_RTL_SDR_from_known_cacodes.grc`](flowgraphs/lesson23_GPS_RTL_SDR_from_known_cacodes.grc) *(rtl-sdr)*
+- [`lesson23_GPS_RTL_SDR_calculateCA_old_resampled.grc`](flowgraphs/lesson23_GPS_RTL_SDR_calculateCA_old_resampled.grc) *(rtl-sdr-legacy, rtl-sdr)*
 
 <!-- flowgraphs:end -->
 

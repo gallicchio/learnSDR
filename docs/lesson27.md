@@ -37,7 +37,7 @@ The receiver is the usual AGC → Symbol Sync → Costas loop. The bottom chain 
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson27_Noise_SNR_Constellation.grc`](../flowgraphs/lesson27_Noise_SNR_Constellation.grc)
+[`lesson27_Noise_SNR_Constellation.grc`](flowgraphs/lesson27_Noise_SNR_Constellation.grc)
 
 [![lesson27_Noise_SNR_Constellation flowgraph](figs/flow/lesson27_Noise_SNR_Constellation.png)](figs/flow/lesson27_Noise_SNR_Constellation.png)
 

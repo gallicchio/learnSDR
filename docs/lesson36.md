@@ -34,7 +34,7 @@ The **BER** blocks compare each branch with the original bits and show $$\log_{1
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson36_Error_Correction.grc`](../flowgraphs/lesson36_Error_Correction.grc)
+[`lesson36_Error_Correction.grc`](flowgraphs/lesson36_Error_Correction.grc)
 
 [![lesson36_Error_Correction flowgraph](figs/flow/lesson36_Error_Correction.png)](figs/flow/lesson36_Error_Correction.png)
 

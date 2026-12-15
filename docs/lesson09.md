@@ -96,7 +96,7 @@ Note: *Depending on your hardware, you may find that displaying all the plots ca
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson09a_CW_tone_Pluto_to_RTL_SDR.grc`](../flowgraphs/lesson09a_CW_tone_Pluto_to_RTL_SDR.grc)
+[`lesson09a_CW_tone_Pluto_to_RTL_SDR.grc`](flowgraphs/lesson09a_CW_tone_Pluto_to_RTL_SDR.grc)
 
 [![lesson09a_CW_tone_Pluto_to_RTL_SDR flowgraph](figs/flow/lesson09a_CW_tone_Pluto_to_RTL_SDR.png)](figs/flow/lesson09a_CW_tone_Pluto_to_RTL_SDR.png)
 

@@ -60,7 +60,7 @@ The [flow diagram](figs/flow/lesson15_pulse_shaping.png) Prof. Jason describes i
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson15_pulse_shaping.grc`](../flowgraphs/lesson15_pulse_shaping.grc)
+[`lesson15_pulse_shaping.grc`](flowgraphs/lesson15_pulse_shaping.grc)
 
 [![lesson15_pulse_shaping flowgraph](figs/flow/lesson15_pulse_shaping.png)](figs/flow/lesson15_pulse_shaping.png)
 
@@ -70,7 +70,7 @@ Running, alpha = 0.5:
 
 Other flowgraphs for this lesson:
 
-- [`lesson15hw_pulse_shaping.grc`](../flowgraphs/lesson15hw_pulse_shaping.grc) *(hardware)*
+- [`lesson15hw_pulse_shaping.grc`](flowgraphs/lesson15hw_pulse_shaping.grc) *(hardware)*
 
 <!-- flowgraphs:end -->
 

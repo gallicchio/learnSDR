@@ -29,7 +29,7 @@ See also:
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson21_GPS_LFSR.grc`](../flowgraphs/lesson21_GPS_LFSR.grc)
+[`lesson21_GPS_LFSR.grc`](flowgraphs/lesson21_GPS_LFSR.grc)
 
 [![lesson21_GPS_LFSR flowgraph](figs/flow/lesson21_GPS_LFSR.png)](figs/flow/lesson21_GPS_LFSR.png)
 
@@ -37,7 +37,7 @@ See also:
 
 Other flowgraphs for this lesson:
 
-- [`lesson21_LFSR_investigation.grc`](../flowgraphs/lesson21_LFSR_investigation.grc)
+- [`lesson21_LFSR_investigation.grc`](flowgraphs/lesson21_LFSR_investigation.grc)
 
 <!-- flowgraphs:end -->
 

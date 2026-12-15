@@ -27,7 +27,7 @@
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson01b_RTL_SDR_FM.grc`](../flowgraphs/lesson01b_RTL_SDR_FM.grc)
+[`lesson01b_RTL_SDR_FM.grc`](flowgraphs/lesson01b_RTL_SDR_FM.grc)
 
 [![lesson01b_RTL_SDR_FM flowgraph](figs/flow/lesson01b_RTL_SDR_FM.png)](figs/flow/lesson01b_RTL_SDR_FM.png)
 
@@ -37,11 +37,11 @@ Running: 88.7 MHz, no antenna connected, so you see mostly noise:
 
 Other flowgraphs for this lesson:
 
-- [`lesson01a_RTL_SDR_Test.grc`](../flowgraphs/lesson01a_RTL_SDR_Test.grc) *(rtl-sdr)*
-- [`lesson01c_airplane_comms.grc`](../flowgraphs/lesson01c_airplane_comms.grc)
-- [`lesson01d_RTL_SDR_HAM_NBFM.grc`](../flowgraphs/lesson01d_RTL_SDR_HAM_NBFM.grc) *(rtl-sdr)*
-- [`lesson01e_RTL_SDR_ExploreBand.grc`](../flowgraphs/lesson01e_RTL_SDR_ExploreBand.grc) *(rtl-sdr)*
-- [`lesson01d_pluto433HAM.grc`](../flowgraphs/lesson01d_pluto433HAM.grc) --- Pluto 433 MHz HAM variant *(pluto)*
+- [`lesson01a_RTL_SDR_Test.grc`](flowgraphs/lesson01a_RTL_SDR_Test.grc) *(rtl-sdr)*
+- [`lesson01c_airplane_comms.grc`](flowgraphs/lesson01c_airplane_comms.grc)
+- [`lesson01d_RTL_SDR_HAM_NBFM.grc`](flowgraphs/lesson01d_RTL_SDR_HAM_NBFM.grc) *(rtl-sdr)*
+- [`lesson01e_RTL_SDR_ExploreBand.grc`](flowgraphs/lesson01e_RTL_SDR_ExploreBand.grc) *(rtl-sdr)*
+- [`lesson01d_pluto433HAM.grc`](flowgraphs/lesson01d_pluto433HAM.grc) --- Pluto 433 MHz HAM variant *(pluto)*
 
 <!-- flowgraphs:end -->
 

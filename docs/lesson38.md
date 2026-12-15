@@ -37,7 +37,7 @@ The receiver side is our own chain from Lessons 17--19 (AGC, FLL, Symbol Sync, C
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson38_DVBS2_Pluto_to_RTL.grc`](../flowgraphs/lesson38_DVBS2_Pluto_to_RTL.grc)
+[`lesson38_DVBS2_Pluto_to_RTL.grc`](flowgraphs/lesson38_DVBS2_Pluto_to_RTL.grc)
 
 [![lesson38_DVBS2_Pluto_to_RTL flowgraph](figs/flow/lesson38_DVBS2_Pluto_to_RTL.png)](figs/flow/lesson38_DVBS2_Pluto_to_RTL.png)
 

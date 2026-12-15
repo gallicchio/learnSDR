@@ -81,7 +81,7 @@ where $$3! = 3\times 2\times 1 = 6$$ and $$n! = n (n-1) (n-2) \cdots (2) (1)$$ i
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson03hw1_complexPlot_Plus_Complex_Conjugate.grc`](../flowgraphs/lesson03hw1_complexPlot_Plus_Complex_Conjugate.grc)
+[`lesson03hw1_complexPlot_Plus_Complex_Conjugate.grc`](flowgraphs/lesson03hw1_complexPlot_Plus_Complex_Conjugate.grc)
 
 [![lesson03hw1_complexPlot_Plus_Complex_Conjugate flowgraph](figs/flow/lesson03hw1_complexPlot_Plus_Complex_Conjugate.png)](figs/flow/lesson03hw1_complexPlot_Plus_Complex_Conjugate.png)
 
@@ -91,10 +91,10 @@ Running: a cosine plus its complex conjugate is real:
 
 Other flowgraphs for this lesson:
 
-- [`lesson03hw2_plots_square_triangle.grc`](../flowgraphs/lesson03hw2_plots_square_triangle.grc) *(hardware)*
-- [`lesson03hw3_complexPlotsMultiplyComplexExponentials.grc`](../flowgraphs/lesson03hw3_complexPlotsMultiplyComplexExponentials.grc) *(hardware)*
-- [`lesson03hw4_complexPlotsMultiplyCosines.grc`](../flowgraphs/lesson03hw4_complexPlotsMultiplyCosines.grc) *(hardware)*
-- [`lesson03hw5_complexPlotsHarmonics.grc`](../flowgraphs/lesson03hw5_complexPlotsHarmonics.grc) *(hardware)*
+- [`lesson03hw2_plots_square_triangle.grc`](flowgraphs/lesson03hw2_plots_square_triangle.grc) *(hardware)*
+- [`lesson03hw3_complexPlotsMultiplyComplexExponentials.grc`](flowgraphs/lesson03hw3_complexPlotsMultiplyComplexExponentials.grc) *(hardware)*
+- [`lesson03hw4_complexPlotsMultiplyCosines.grc`](flowgraphs/lesson03hw4_complexPlotsMultiplyCosines.grc) *(hardware)*
+- [`lesson03hw5_complexPlotsHarmonics.grc`](flowgraphs/lesson03hw5_complexPlotsHarmonics.grc) *(hardware)*
 
 <!-- flowgraphs:end -->
 

@@ -30,7 +30,7 @@ The Costas loop can lock with the constellation rotated by any multiple of 90° 
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson20_PhaseAmbiguity_and_DifferentialEncoding.grc`](../flowgraphs/lesson20_PhaseAmbiguity_and_DifferentialEncoding.grc)
+[`lesson20_PhaseAmbiguity_and_DifferentialEncoding.grc`](flowgraphs/lesson20_PhaseAmbiguity_and_DifferentialEncoding.grc)
 
 [![lesson20_PhaseAmbiguity_and_DifferentialEncoding flowgraph](figs/flow/lesson20_PhaseAmbiguity_and_DifferentialEncoding.png)](figs/flow/lesson20_PhaseAmbiguity_and_DifferentialEncoding.png)
 
@@ -38,8 +38,8 @@ The Costas loop can lock with the constellation rotated by any multiple of 90° 
 
 Other flowgraphs for this lesson:
 
-- [`lesson20_QPSK_modem.grc`](../flowgraphs/lesson20_QPSK_modem.grc) --- Running
-- [`lesson20_Inmarsat_RTL_SDR.grc`](../flowgraphs/lesson20_Inmarsat_RTL_SDR.grc) --- Inmarsat receive example *(rtl-sdr)*
+- [`lesson20_QPSK_modem.grc`](flowgraphs/lesson20_QPSK_modem.grc) --- Running
+- [`lesson20_Inmarsat_RTL_SDR.grc`](flowgraphs/lesson20_Inmarsat_RTL_SDR.grc) --- Inmarsat receive example *(rtl-sdr)*
 
 <!-- flowgraphs:end -->
 

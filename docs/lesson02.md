@@ -93,14 +93,14 @@ The real signal reaches its maximum before the imaginary signal in the Time Sink
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson02b_RTL_SDR_signal_generator.grc`](../flowgraphs/lesson02b_RTL_SDR_signal_generator.grc)
+[`lesson02b_RTL_SDR_signal_generator.grc`](flowgraphs/lesson02b_RTL_SDR_signal_generator.grc)
 
 [![lesson02b_RTL_SDR_signal_generator flowgraph](figs/flow/lesson02b_RTL_SDR_signal_generator.png)](figs/flow/lesson02b_RTL_SDR_signal_generator.png)
 
 Other flowgraphs for this lesson:
 
-- [`lesson02a_signal_generator.grc`](../flowgraphs/lesson02a_signal_generator.grc)
-- [`lesson02b_RTL_SDR_25MHz.grc`](../flowgraphs/lesson02b_RTL_SDR_25MHz.grc) *(rtl-sdr)*
+- [`lesson02a_signal_generator.grc`](flowgraphs/lesson02a_signal_generator.grc)
+- [`lesson02b_RTL_SDR_25MHz.grc`](flowgraphs/lesson02b_RTL_SDR_25MHz.grc) *(rtl-sdr)*
 
 <!-- flowgraphs:end -->
 

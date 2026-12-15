@@ -100,7 +100,7 @@ Note: *Depending on your hardware, you may find that displaying all the plots ca
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson08b_Pluto_Doppler_RADAR.grc`](../flowgraphs/lesson08b_Pluto_Doppler_RADAR.grc)
+[`lesson08b_Pluto_Doppler_RADAR.grc`](flowgraphs/lesson08b_Pluto_Doppler_RADAR.grc)
 
 [![lesson08b_Pluto_Doppler_RADAR flowgraph](figs/flow/lesson08b_Pluto_Doppler_RADAR.png)](figs/flow/lesson08b_Pluto_Doppler_RADAR.png)
 
@@ -110,7 +110,7 @@ Running (nothing moving in front of the antennas):
 
 Other flowgraphs for this lesson:
 
-- [`lesson08alt_hackRFtransmit.grc`](../flowgraphs/lesson08alt_hackRFtransmit.grc) --- HackRF transmit alternative *(hackrf)*
+- [`lesson08alt_hackRFtransmit.grc`](flowgraphs/lesson08alt_hackRFtransmit.grc) --- HackRF transmit alternative *(hackrf)*
 
 <!-- flowgraphs:end -->
 

@@ -98,7 +98,7 @@ About 17 ft/s.
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson06a_RealSampling.grc`](../flowgraphs/lesson06a_RealSampling.grc)
+[`lesson06a_RealSampling.grc`](flowgraphs/lesson06a_RealSampling.grc)
 
 [![lesson06a_RealSampling flowgraph](figs/flow/lesson06a_RealSampling.png)](figs/flow/lesson06a_RealSampling.png)
 
@@ -106,9 +106,9 @@ About 17 ft/s.
 
 Other flowgraphs for this lesson:
 
-- [`lesson06b_ComplexSampling.grc`](../flowgraphs/lesson06b_ComplexSampling.grc) --- Running
-- [`lesson06hw1_ComplexSampling.grc`](../flowgraphs/lesson06hw1_ComplexSampling.grc) *(hardware)*
-- [`lesson06hw2_ComplexReSampling.grc`](../flowgraphs/lesson06hw2_ComplexReSampling.grc) *(hardware)*
+- [`lesson06b_ComplexSampling.grc`](flowgraphs/lesson06b_ComplexSampling.grc) --- Running
+- [`lesson06hw1_ComplexSampling.grc`](flowgraphs/lesson06hw1_ComplexSampling.grc) *(hardware)*
+- [`lesson06hw2_ComplexReSampling.grc`](flowgraphs/lesson06hw2_ComplexReSampling.grc) *(hardware)*
 
 <!-- flowgraphs:end -->
 

@@ -33,7 +33,7 @@ The phase difference also contains a fixed offset from cable lengths and the B21
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson33_B210_Two_Antenna_Phase.grc`](../flowgraphs/lesson33_B210_Two_Antenna_Phase.grc)
+[`lesson33_B210_Two_Antenna_Phase.grc`](flowgraphs/lesson33_B210_Two_Antenna_Phase.grc)
 
 [![lesson33_B210_Two_Antenna_Phase flowgraph](figs/flow/lesson33_B210_Two_Antenna_Phase.png)](figs/flow/lesson33_B210_Two_Antenna_Phase.png)
 

@@ -165,7 +165,7 @@ The period of the wave is 1 ms, so the frequency is 1 kHz.
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson03a_complexPlots.grc`](../flowgraphs/lesson03a_complexPlots.grc)
+[`lesson03a_complexPlots.grc`](flowgraphs/lesson03a_complexPlots.grc)
 
 [![lesson03a_complexPlots flowgraph](figs/flow/lesson03a_complexPlots.png)](figs/flow/lesson03a_complexPlots.png)
 

@@ -60,7 +60,7 @@ Besides **QT GUI Range sliders**, **QT GUI Time Sinks**, and **QT GUI Frequency 
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson08a_plutoTXRX.grc`](../flowgraphs/lesson08a_plutoTXRX.grc)
+[`lesson08a_plutoTXRX.grc`](flowgraphs/lesson08a_plutoTXRX.grc)
 
 [![lesson08a_plutoTXRX flowgraph](figs/flow/lesson08a_plutoTXRX.png)](figs/flow/lesson08a_plutoTXRX.png)
 
@@ -70,9 +70,9 @@ Running: the Pluto receiving its own 50 kHz tone at 2.4 GHz; the RX gain of 64 d
 
 Other flowgraphs for this lesson:
 
-- [`lesson08_pluto915visualize.grc`](../flowgraphs/lesson08_pluto915visualize.grc) *(pluto)*
-- [`lesson08_Pluto_BandExplore.grc`](../flowgraphs/lesson08_Pluto_BandExplore.grc) *(pluto)*
-- [`lesson08_plutoTXRX.grc`](../flowgraphs/lesson08_plutoTXRX.grc) --- Earlier Pluto TX/RX variant *(pluto)*
+- [`lesson08_pluto915visualize.grc`](flowgraphs/lesson08_pluto915visualize.grc) *(pluto)*
+- [`lesson08_Pluto_BandExplore.grc`](flowgraphs/lesson08_Pluto_BandExplore.grc) *(pluto)*
+- [`lesson08_plutoTXRX.grc`](flowgraphs/lesson08_plutoTXRX.grc) --- Earlier Pluto TX/RX variant *(pluto)*
 
 <!-- flowgraphs:end -->
 

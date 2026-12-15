@@ -32,7 +32,7 @@ The fix is an **equalizer**: an FIR filter that approximately undoes the channel
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson28_Multipath_Equalizer.grc`](../flowgraphs/lesson28_Multipath_Equalizer.grc)
+[`lesson28_Multipath_Equalizer.grc`](flowgraphs/lesson28_Multipath_Equalizer.grc)
 
 [![lesson28_Multipath_Equalizer flowgraph](figs/flow/lesson28_Multipath_Equalizer.png)](figs/flow/lesson28_Multipath_Equalizer.png)
 

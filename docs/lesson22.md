@@ -31,7 +31,7 @@ See also:
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson22_GPS_cacode_Gold_Code_LFSR.grc`](../flowgraphs/lesson22_GPS_cacode_Gold_Code_LFSR.grc)
+[`lesson22_GPS_cacode_Gold_Code_LFSR.grc`](flowgraphs/lesson22_GPS_cacode_Gold_Code_LFSR.grc)
 
 [![lesson22_GPS_cacode_Gold_Code_LFSR flowgraph](figs/flow/lesson22_GPS_cacode_Gold_Code_LFSR.png)](figs/flow/lesson22_GPS_cacode_Gold_Code_LFSR.png)
 
@@ -39,8 +39,8 @@ See also:
 
 Other flowgraphs for this lesson:
 
-- [`lesson22_GPS_cacode_Gold_Code_LFSR_check_known_cacodes.grc`](../flowgraphs/lesson22_GPS_cacode_Gold_Code_LFSR_check_known_cacodes.grc) *(legacy)*
-- [`lesson22_GPS_correlation_investigation_old.grc`](../flowgraphs/lesson22_GPS_correlation_investigation_old.grc) --- Older GPS correlation investigation *(legacy)*
+- [`lesson22_GPS_cacode_Gold_Code_LFSR_check_known_cacodes.grc`](flowgraphs/lesson22_GPS_cacode_Gold_Code_LFSR_check_known_cacodes.grc) *(legacy)*
+- [`lesson22_GPS_correlation_investigation_old.grc`](flowgraphs/lesson22_GPS_correlation_investigation_old.grc) --- Older GPS correlation investigation *(legacy)*
 
 <!-- flowgraphs:end -->
 

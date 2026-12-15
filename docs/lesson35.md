@@ -34,7 +34,7 @@ The second plot sends pure noise through the correlator: no peaks, just noise wi
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson35_Correlation.grc`](../flowgraphs/lesson35_Correlation.grc)
+[`lesson35_Correlation.grc`](flowgraphs/lesson35_Correlation.grc)
 
 [![lesson35_Correlation flowgraph](figs/flow/lesson35_Correlation.png)](figs/flow/lesson35_Correlation.png)
 

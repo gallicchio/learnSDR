@@ -74,7 +74,7 @@ Finally, since we only care about the magnitude of the values we receive, you ca
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson11_ASK_Pluto_to_RTL_SDR.grc`](../flowgraphs/lesson11_ASK_Pluto_to_RTL_SDR.grc)
+[`lesson11_ASK_Pluto_to_RTL_SDR.grc`](flowgraphs/lesson11_ASK_Pluto_to_RTL_SDR.grc)
 
 [![lesson11_ASK_Pluto_to_RTL_SDR flowgraph](figs/flow/lesson11_ASK_Pluto_to_RTL_SDR.png)](figs/flow/lesson11_ASK_Pluto_to_RTL_SDR.png)
 
@@ -82,7 +82,7 @@ Finally, since we only care about the magnitude of the values we receive, you ca
 
 Other flowgraphs for this lesson:
 
-- [`lesson11_ASK_Pluto_to_RTL_SDR_decode_attempt.grc`](../flowgraphs/lesson11_ASK_Pluto_to_RTL_SDR_decode_attempt.grc) *(pluto-to-rtl, pluto, rtl-sdr)*
+- [`lesson11_ASK_Pluto_to_RTL_SDR_decode_attempt.grc`](flowgraphs/lesson11_ASK_Pluto_to_RTL_SDR_decode_attempt.grc) *(pluto-to-rtl, pluto, rtl-sdr)*
 
 <!-- flowgraphs:end -->
 

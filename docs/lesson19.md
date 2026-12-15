@@ -49,7 +49,7 @@ To manage this correction, the Costas loop needs to know the constellation of va
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson19b_CostasLoop.grc`](../flowgraphs/lesson19b_CostasLoop.grc)
+[`lesson19b_CostasLoop.grc`](flowgraphs/lesson19b_CostasLoop.grc)
 
 [![lesson19b_CostasLoop flowgraph](figs/flow/lesson19b_CostasLoop.png)](figs/flow/lesson19b_CostasLoop.png)
 
@@ -57,7 +57,7 @@ To manage this correction, the Costas loop needs to know the constellation of va
 
 Other flowgraphs for this lesson:
 
-- [`lesson19a_SymbolSync_hand_tune.grc`](../flowgraphs/lesson19a_SymbolSync_hand_tune.grc)
+- [`lesson19a_SymbolSync_hand_tune.grc`](flowgraphs/lesson19a_SymbolSync_hand_tune.grc)
 
 <!-- flowgraphs:end -->
 

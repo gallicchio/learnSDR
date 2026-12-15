@@ -35,7 +35,7 @@ Lesson 24's FSK switches between two tones $$\pm h/(2T_b)$$ away from the carrie
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson25a_FSK_MSK_GMSK_spectra.grc`](../flowgraphs/lesson25a_FSK_MSK_GMSK_spectra.grc)
+[`lesson25a_FSK_MSK_GMSK_spectra.grc`](flowgraphs/lesson25a_FSK_MSK_GMSK_spectra.grc)
 
 [![lesson25a_FSK_MSK_GMSK_spectra flowgraph](figs/flow/lesson25a_FSK_MSK_GMSK_spectra.png)](figs/flow/lesson25a_FSK_MSK_GMSK_spectra.png)
 
@@ -45,7 +45,7 @@ Running: spectra of 2-FSK, MSK, GMSK and QPSK at the same bit rate, and the rect
 
 Other flowgraphs for this lesson:
 
-- [`lesson25b_GMSK_Pluto_to_RTL.grc`](../flowgraphs/lesson25b_GMSK_Pluto_to_RTL.grc) --- Running over the air: demodulated bits, FM-demodulator output before/after the DC blocker, spectra, eye diagram *(pluto-to-rtl, pluto, rtl-sdr)*
+- [`lesson25b_GMSK_Pluto_to_RTL.grc`](flowgraphs/lesson25b_GMSK_Pluto_to_RTL.grc) --- Running over the air: demodulated bits, FM-demodulator output before/after the DC blocker, spectra, eye diagram *(pluto-to-rtl, pluto, rtl-sdr)*
 
 <!-- flowgraphs:end -->
 

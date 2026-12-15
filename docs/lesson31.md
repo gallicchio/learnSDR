@@ -37,7 +37,7 @@ The second, weaker peak in the spectrum comes from the part of each period where
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson31_Chirp_FMCW_Radar.grc`](../flowgraphs/lesson31_Chirp_FMCW_Radar.grc)
+[`lesson31_Chirp_FMCW_Radar.grc`](flowgraphs/lesson31_Chirp_FMCW_Radar.grc)
 
 [![lesson31_Chirp_FMCW_Radar flowgraph](figs/flow/lesson31_Chirp_FMCW_Radar.png)](figs/flow/lesson31_Chirp_FMCW_Radar.png)
 

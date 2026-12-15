@@ -42,7 +42,7 @@ Because the Pluto and RTL-SDR clocks differ, the received constellation spins. I
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson12_PSK_Pluto_to_RTL_SDR.grc`](../flowgraphs/lesson12_PSK_Pluto_to_RTL_SDR.grc)
+[`lesson12_PSK_Pluto_to_RTL_SDR.grc`](flowgraphs/lesson12_PSK_Pluto_to_RTL_SDR.grc)
 
 [![lesson12_PSK_Pluto_to_RTL_SDR flowgraph](figs/flow/lesson12_PSK_Pluto_to_RTL_SDR.png)](figs/flow/lesson12_PSK_Pluto_to_RTL_SDR.png)
 

@@ -151,7 +151,7 @@ h1, h2, h3 {
 .lesson-table-wrap { overflow-x: auto; margin: 1rem 0 1.5rem; }
 .lesson-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
 .lesson-table th, .lesson-table td { padding: 0.55rem 0.6rem; text-align: left; vertical-align: middle; }
-.lesson-table th { font-size: 0.78rem; opacity: 0.8; }
+.lesson-table th { font-size: 0.78rem; font-weight: 700; color: var(--links); opacity: 0.95; }
 .lesson-table tbody tr:hover { background: var(--quote-bg); }
 .lesson-table td:first-child { font-weight: 500; }
 
@@ -185,7 +185,7 @@ html { scroll-behavior: smooth; }
 }
 
 /* Final polish */
-.chapter li.chapter-item a.active, .chapter li.chapter-item a:hover { font-weight: 600; }
+.chapter li.chapter-item a.active, .chapter li.chapter-item a:hover { font-weight: 700; color: var(--links); }
 .content main p { margin: 0.8rem 0; }
 table thead { background: var(--quote-bg); }
 
@@ -293,9 +293,18 @@ html { scroll-behavior: smooth; }
 
 ::selection { background: rgba(128, 128, 128, 0.25); }
 .content main { line-height: 1.7; }
-.content main h1 { font-size: 2.1rem; letter-spacing: -0.01em; margin-bottom: 0.75rem; }
-.content main h2 { margin-top: 2.2rem; font-size: 1.45rem; }
-.content main h3 { margin-top: 1.6rem; font-size: 1.15rem; }
+.content main h1 { font-size: 2.4rem; letter-spacing: -0.01em; margin-bottom: 0.75rem; color: var(--links); }
+.content main h2 { margin-top: 2.2rem; font-size: 1.8rem; color: var(--links); }
+.content main h3 { margin-top: 1.6rem; font-size: 1.25rem; color: var(--links); }
+.content main h4 { margin-top: 1.4rem; font-size: 1.1rem; color: var(--links); }
+.content main h5, .content main h6 { margin-top: 1.2rem; font-size: 1.05rem; color: var(--links); }
+.content main h1 .header:link, .content main h1 .header:visited,
+.content main h2 .header:link, .content main h2 .header:visited,
+.content main h3 .header:link, .content main h3 .header:visited,
+.content main h4 .header:link, .content main h4 .header:visited,
+.content main h5 .header:link, .content main h5 .header:visited,
+.content main h6 .header:link, .content main h6 .header:visited { color: var(--links); }
+.content main strong, .content main b { color: var(--links); font-size: 1.03em; }
 .content main p, .content main li { color: var(--fg); }
 .content main ul, .content main ol { padding-left: 1.4rem; }
 .content main li + li { margin-top: 0.2rem; }
@@ -304,8 +313,9 @@ blockquote {
   border-left: 4px solid var(--links);
   border-radius: 0 var(--lsdr-radius) var(--lsdr-radius) 0;
   background: var(--quote-bg);
-  padding: 0.8rem 1rem;
+  padding: 0.9rem 1rem;
   margin: 1rem 0;
+  color: var(--fg);
 }
 blockquote > p:last-child { margin-bottom: 0; }
 
@@ -313,7 +323,7 @@ hr { border: 0; border-top: 1px solid var(--table-border-color); margin: 2rem 0;
 
 table { border-collapse: separate; border-spacing: 0; width: 100%; margin: 1rem 0 1.4rem; font-size: 0.95rem; }
 table th, table td { padding: 0.6rem 0.75rem; border-bottom: 1px solid var(--table-border-color); text-align: left; vertical-align: top; }
-table th { font-size: 0.78rem; opacity: 0.85; background: var(--table-header-bg, transparent); }
+table th { font-size: 0.78rem; font-weight: 700; color: var(--links); opacity: 0.95; background: var(--table-header-bg, transparent); }
 table tbody tr:hover { background: var(--quote-bg); }
 table tbody tr:last-child td { border-bottom: 0; }
 .table-wrapper { border: 1px solid var(--table-border-color); border-radius: var(--lsdr-radius); overflow-x: auto; margin: 1rem 0 1.4rem; }
@@ -321,7 +331,9 @@ table tbody tr:last-child td { border-bottom: 0; }
 
 pre {
   border: 1px solid var(--table-border-color);
+  border-top: 3px solid var(--links);
   border-radius: var(--lsdr-radius);
+  padding: 1rem;
 }
 :not(pre) > code {
   border: 1px solid var(--table-border-color);
@@ -333,6 +345,7 @@ pre {
 img { border-radius: 8px; }
 a { text-decoration-thickness: 1.5px; text-underline-offset: 0.15em; }
 a:hover { text-decoration-thickness: 2px; }
+.content main a:hover { color: var(--links); }
 
 .chapter li.chapter-item a:hover { background: var(--quote-bg); border-radius: 6px; }
 .chapter li.chapter-item a { padding: 2px 6px; margin-left: -6px; }
@@ -367,15 +380,15 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* Mobile */
 @media (max-width: 700px) {
-  .content main h1 { font-size: 1.75rem; }
-  .content main h2 { font-size: 1.3rem; }
+  .content main h1 { font-size: 2rem; }
+  .content main h2 { font-size: 1.6rem; }
   .lesson-meta .meta-item { min-width: calc(50% - 0.5rem); }
   .lesson-nav { grid-template-columns: 1fr; }
   .lesson-nav-next { margin-left: 0; text-align: left; }
 }
 
 /* Dark mode tweaks */
-.navy blockquote, .ayu blockquote, .coal blockquote { background: rgba(255,255,255,0.03); }
+.navy blockquote, .ayu blockquote, .coal blockquote { background: rgba(255,255,255,0.05); }
 .navy pre, .ayu pre, .coal pre { box-shadow: none; }
 .navy .stat-card, .navy .quick-card, .navy .lesson-meta .meta-item, .navy .lesson-nav a,
 .ayu .stat-card, .ayu .quick-card, .ayu .lesson-meta .meta-item, .ayu .lesson-nav a,
@@ -385,8 +398,6 @@ a:hover { text-decoration-thickness: 2px; }
 .hero strong { display: block; font-size: 1.7rem; line-height: 1.25; letter-spacing: -0.01em; }
 @media (max-width: 700px) { .hero strong { font-size: 1.4rem; } }
 
-/* Nav chapter active */
-.chapter li.chapter-item a.active { font-weight: 600; }
 
 /* === Beautify pass 2 === */
 .hero-actions a.primary:hover { filter: brightness(1.05); }

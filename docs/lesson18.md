@@ -115,7 +115,7 @@ The **Skip Head** block before the Symbol Sync throws away the first second of s
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson18_SymbolSync.grc`](../flowgraphs/lesson18_SymbolSync.grc)
+[`lesson18_SymbolSync.grc`](flowgraphs/lesson18_SymbolSync.grc)
 
 [![lesson18_SymbolSync flowgraph](figs/flow/lesson18_SymbolSync.png)](figs/flow/lesson18_SymbolSync.png)
 

@@ -48,7 +48,7 @@ The loop bandwidth is in radians per *sample*. The FLL runs at the full sample r
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson17_FLL.grc`](../flowgraphs/lesson17_FLL.grc)
+[`lesson17_FLL.grc`](flowgraphs/lesson17_FLL.grc)
 
 [![lesson17_FLL flowgraph](figs/flow/lesson17_FLL.png)](figs/flow/lesson17_FLL.png)
 

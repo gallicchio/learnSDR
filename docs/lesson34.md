@@ -32,7 +32,7 @@ Every lesson has used a **Low Pass Filter** block; this one looks at what the fi
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson34_Filters.grc`](../flowgraphs/lesson34_Filters.grc)
+[`lesson34_Filters.grc`](flowgraphs/lesson34_Filters.grc)
 
 [![lesson34_Filters flowgraph](figs/flow/lesson34_Filters.png)](figs/flow/lesson34_Filters.png)
 

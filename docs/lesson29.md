@@ -32,7 +32,7 @@ Barker codes are used because their correlation sidelobes are as small as possib
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson29_Preamble_Correlation.grc`](../flowgraphs/lesson29_Preamble_Correlation.grc)
+[`lesson29_Preamble_Correlation.grc`](flowgraphs/lesson29_Preamble_Correlation.grc)
 
 [![lesson29_Preamble_Correlation flowgraph](figs/flow/lesson29_Preamble_Correlation.png)](figs/flow/lesson29_Preamble_Correlation.png)
 
