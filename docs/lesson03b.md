@@ -1,9 +1,21 @@
 # Lesson 3b --- Negative Frequencies
 
-<!-- [ ![video](figs/video/03-negative-frequencies.jpg)](https://youtu.be/DDsteHP7sFg){:target="_blank"} -->
 
+<!-- lesson-meta:begin -->
+<div class="lesson-meta">
+  <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-stable">stable</span></span></div>
+  <div class="meta-item"><span class="meta-label">Difficulty</span><span class="meta-value"><span class="badge badge-difficulty-beginner">beginner</span></span></div>
+  <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="meta-muted">none / simulation</span></span></div>
+  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson03a.md">lesson03a</a></span></div>
+  <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">30 min</span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="videos.md">Videos page</a></span></div>
+</div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">negative-frequencies</span> <span class="badge badge-topic">complex-signals</span> <span class="badge badge-topic">fft</span> <span class="badge badge-topic">simulation</span></div>
+<!-- lesson-meta:end -->
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/DDsteHP7sFg " title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<!-- [ ![video](figs/video/03-negative-frequencies.jpg)](https://youtu.be/DDsteHP7sFg) -->
+
 
 <br>
 
@@ -69,23 +81,27 @@ where $$3! = 3\times 2\times 1 = 6$$ and $$n! = n (n-1) (n-2) \cdots (2) (1)$$ i
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson03hw1_complexPlot_Plus_Complex_Conjugate.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson03hw1_complexPlot_Plus_Complex_Conjugate.grc)
+[`lesson03hw1_complexPlot_Plus_Complex_Conjugate.grc`](flowgraphs/lesson03hw1_complexPlot_Plus_Complex_Conjugate.grc)
 
-[![lesson03hw1_complexPlot_Plus_Complex_Conjugate flowgraph](figs/flow/lesson03hw1_complexPlot_Plus_Complex_Conjugate.png)](figs/flow/lesson03hw1_complexPlot_Plus_Complex_Conjugate.png){:target="_blank"}
+[![lesson03hw1_complexPlot_Plus_Complex_Conjugate flowgraph](figs/flow/lesson03hw1_complexPlot_Plus_Complex_Conjugate.png)](figs/flow/lesson03hw1_complexPlot_Plus_Complex_Conjugate.png)
 
 Running: a cosine plus its complex conjugate is real:
 
-[![lesson03hw1_complexPlot_Plus_Complex_Conjugate running](figs/run/lesson03hw1_complexPlot_Plus_Complex_Conjugate.png)](figs/run/lesson03hw1_complexPlot_Plus_Complex_Conjugate.png){:target="_blank"}
+[![lesson03hw1_complexPlot_Plus_Complex_Conjugate running](figs/run/lesson03hw1_complexPlot_Plus_Complex_Conjugate.png)](figs/run/lesson03hw1_complexPlot_Plus_Complex_Conjugate.png)
 
 Other flowgraphs for this lesson:
 
-- [`lesson03hw2_plots_square_triangle.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson03hw2_plots_square_triangle.grc)
-- [`lesson03hw3_complexPlotsMultiplyComplexExponentials.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson03hw3_complexPlotsMultiplyComplexExponentials.grc)
-- [`lesson03hw4_complexPlotsMultiplyCosines.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson03hw4_complexPlotsMultiplyCosines.grc)
-- [`lesson03hw5_complexPlotsHarmonics.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson03hw5_complexPlotsHarmonics.grc)
+- [`lesson03hw2_plots_square_triangle.grc`](flowgraphs/lesson03hw2_plots_square_triangle.grc) *(hardware)*
+- [`lesson03hw3_complexPlotsMultiplyComplexExponentials.grc`](flowgraphs/lesson03hw3_complexPlotsMultiplyComplexExponentials.grc) *(hardware)*
+- [`lesson03hw4_complexPlotsMultiplyCosines.grc`](flowgraphs/lesson03hw4_complexPlotsMultiplyCosines.grc) *(hardware)*
+- [`lesson03hw5_complexPlotsHarmonics.grc`](flowgraphs/lesson03hw5_complexPlotsHarmonics.grc) *(hardware)*
+
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
 
-
-
+<!-- lesson-nav:begin -->
+<nav class="lesson-nav" aria-label="Lesson navigation">
+  <a class="lesson-nav-prev" href="lesson03a.md">← Lesson 3a --- Complex Numbers in Software-Defined Radio</a>
+  <a class="lesson-nav-next" href="lesson04.md">Lesson 4 --- What's Inside the Software-Defined Radio? →</a>
+</nav>
+<!-- lesson-nav:end -->

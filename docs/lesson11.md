@@ -1,14 +1,25 @@
 # Lesson 11 --- Amplitude-Shift Keying (ASK) from Pluto to SDR
 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/PJnSFtk_pl4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<!-- lesson-meta:begin -->
+<div class="lesson-meta">
+  <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-stable">stable</span></span></div>
+  <div class="meta-item"><span class="meta-label">Difficulty</span><span class="meta-value"><span class="badge badge-difficulty-intermediate">intermediate</span></span></div>
+  <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="badge badge-hw">rtl-sdr</span> <span class="badge badge-hw">pluto</span></span></div>
+  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson10.md">lesson10</a></span></div>
+  <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">60 min</span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="videos.md">Videos page</a></span></div>
+</div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">ask</span> <span class="badge badge-topic">pluto</span> <span class="badge badge-topic">rtl-sdr</span> <span class="badge badge-topic">digital-modulation</span> <span class="badge badge-topic">envelope</span></div>
+<!-- lesson-meta:end -->
 
-<!-- [ ![video](figs/video/ASK-video.jpg)](https://youtu.be/PJnSFtk_pl4){:target="_blank"} -->
+<!-- [ ![video](figs/video/ASK-video.jpg)](https://youtu.be/PJnSFtk_pl4) -->
 
 Last time we used on-off keying as a way of modulating a carrier sinusoidal wave to transmit information. In essence, we used two different levels of signal: 0 and 1. In this lesson, we will use more than two levels to allow a single "pulse" to represent more than a single binary digit.
 
-<details markdown='block'>
-<summary markdown='span'> Click to expand </summary>
+<details>
+<summary> Click to expand </summary>
 
 - modulate the amplitude of the complex wave
 - Transmit [0.0, 0.25, 0.50, 0.75, 1.0] over and over
@@ -63,19 +74,22 @@ Finally, since we only care about the magnitude of the values we receive, you ca
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson11_ASK_Pluto_to_RTL_SDR.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson11_ASK_Pluto_to_RTL_SDR.grc)
+[`lesson11_ASK_Pluto_to_RTL_SDR.grc`](flowgraphs/lesson11_ASK_Pluto_to_RTL_SDR.grc)
 
-[![lesson11_ASK_Pluto_to_RTL_SDR flowgraph](figs/flow/lesson11_ASK_Pluto_to_RTL_SDR.png)](figs/flow/lesson11_ASK_Pluto_to_RTL_SDR.png){:target="_blank"}
+[![lesson11_ASK_Pluto_to_RTL_SDR flowgraph](figs/flow/lesson11_ASK_Pluto_to_RTL_SDR.png)](figs/flow/lesson11_ASK_Pluto_to_RTL_SDR.png)
 
-Running:
-
-[![lesson11_ASK_Pluto_to_RTL_SDR running](figs/run/lesson11_ASK_Pluto_to_RTL_SDR.png)](figs/run/lesson11_ASK_Pluto_to_RTL_SDR.png){:target="_blank"}
+[![lesson11_ASK_Pluto_to_RTL_SDR running](figs/run/lesson11_ASK_Pluto_to_RTL_SDR.png)](figs/run/lesson11_ASK_Pluto_to_RTL_SDR.png)
 
 Other flowgraphs for this lesson:
 
-- [`lesson11_ASK_Pluto_to_RTL_SDR_decode_attempt.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson11_ASK_Pluto_to_RTL_SDR_decode_attempt.grc)
+- [`lesson11_ASK_Pluto_to_RTL_SDR_decode_attempt.grc`](flowgraphs/lesson11_ASK_Pluto_to_RTL_SDR_decode_attempt.grc) *(pluto-to-rtl, pluto, rtl-sdr)*
+
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
 
-
+<!-- lesson-nav:begin -->
+<nav class="lesson-nav" aria-label="Lesson navigation">
+  <a class="lesson-nav-prev" href="lesson10.md">← Lesson 10 --- On-Off Keying (OOK) from Pluto to RTL SDR</a>
+  <a class="lesson-nav-next" href="lesson12.md">Lesson 12 --- Phase-Shift Keying (PSK) →</a>
+</nav>
+<!-- lesson-nav:end -->

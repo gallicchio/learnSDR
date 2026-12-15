@@ -1,0 +1,21 @@
+# Optional external link checker configuration.
+# Local/repo checks are handled by tools/lesson_metadata.py.
+
+exclude = [
+  '^mailto:',
+  '^file:',
+  '^https://www\.youtube\.com/watch\?v=', # often rate-limited/blocked in CI
+  '^https://youtu\.be/',
+  '^https://www\.gnu\.org/',
+]
+
+# Accept common transient statuses.
+accept = [200, 204, 206, 429]
+
+timeout = 20
+retries = 2
+max_retries = 2
+user_agent = "Mozilla/5.0 (compatible; learnSDR-link-checker)"
+
+# Only check external links in this workflow; local files are checked separately.
+exclude_path = ["book", ".git"]

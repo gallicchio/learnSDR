@@ -1,17 +1,27 @@
 # Lesson 9 --- TX from PlutoSDR, RX on RTL-SDR
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/eyZUqw49Plw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
+<!-- lesson-meta:begin -->
+<div class="lesson-meta">
+  <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-stable">stable</span></span></div>
+  <div class="meta-item"><span class="meta-label">Difficulty</span><span class="meta-value"><span class="badge badge-difficulty-intermediate">intermediate</span></span></div>
+  <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="badge badge-hw">rtl-sdr</span> <span class="badge badge-hw">pluto</span></span></div>
+  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson08a.md">lesson08a</a></span></div>
+  <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">60 min</span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="videos.md">Videos page</a></span></div>
+</div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">pluto</span> <span class="badge badge-topic">rtl-sdr</span> <span class="badge badge-topic">tone</span> <span class="badge badge-topic">transmit-receive</span> <span class="badge badge-topic">frequency-offset</span></div>
+<!-- lesson-meta:end -->
 
 In the previous lessons, we used the PlutoSDR as both a transmitter and a receiver. Now we will use the PlutoSDR to transmit signals and the RTL-SDR to receive them. Each of these devices has an internal clock, but the clocks are not perfect and they will not be synchronized between the two devices. This means that when one "thinks" it is outputting a pure sine wave at 915 MHz, it may actually produce a wave at 915.001 MHz or 914.9994 MHz or some other slightly shifted frequency. The same goes for the receiver clock which is used to generate the local oscillator that beats with the incoming signal to generate the difference-frequency signal that actually carries the modulation sent by the PlutoSDR. Furthermore, each clock may drift over time, as the device's temperature changes. As we develop this lesson, we should bear in mind that differences between the clocks may introduce unanticipated effects.
 
-The PlutoSDR can transmit at higher frequencies than the RTL-SDR can receive. We have already operated the PlutoSDR at 2.4 GHz and 3.5 GHz. These frequencies are above the [500 kHz -- 1.75 GHz than the RTL-SDR can handle](https://www.rtl-sdr.com/about-rtl-sdr/). A frequency in the industrial, scientific, and medical (ISM) band from 902 to 928 MHz will work with both devices, so that is what we will use. See [allocations of the ultrahigh frequency band](https://en.wikipedia.org/wiki/Ultra_high_frequency){:target="_blank"} for more information on different bands within the UHF range (300 MHz to 3 GHz).
+The PlutoSDR can transmit at higher frequencies than the RTL-SDR can receive. We have already operated the PlutoSDR at 2.4 GHz and 3.5 GHz. These frequencies are above the [500 kHz -- 1.75 GHz than the RTL-SDR can handle](https://www.rtl-sdr.com/about-rtl-sdr/). A frequency in the industrial, scientific, and medical (ISM) band from 902 to 928 MHz will work with both devices, so that is what we will use. See [allocations of the ultrahigh frequency band](https://en.wikipedia.org/wiki/Ultra_high_frequency) for more information on different bands within the UHF range (300 MHz to 3 GHz).
 
 
 ## Equipment
 
 <details>
-<summary markdown='span'> Click to show the equipment list </summary>
+<summary> Click to show the equipment list </summary>
 
 - Analog devices ADALM-PLUTO software-defined radio 
 <p class='center' markdown='0'>
@@ -86,14 +96,20 @@ Note: *Depending on your hardware, you may find that displaying all the plots ca
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson09a_CW_tone_Pluto_to_RTL_SDR.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson09a_CW_tone_Pluto_to_RTL_SDR.grc)
+[`lesson09a_CW_tone_Pluto_to_RTL_SDR.grc`](flowgraphs/lesson09a_CW_tone_Pluto_to_RTL_SDR.grc)
 
-[![lesson09a_CW_tone_Pluto_to_RTL_SDR flowgraph](figs/flow/lesson09a_CW_tone_Pluto_to_RTL_SDR.png)](figs/flow/lesson09a_CW_tone_Pluto_to_RTL_SDR.png){:target="_blank"}
+[![lesson09a_CW_tone_Pluto_to_RTL_SDR flowgraph](figs/flow/lesson09a_CW_tone_Pluto_to_RTL_SDR.png)](figs/flow/lesson09a_CW_tone_Pluto_to_RTL_SDR.png)
 
 Running: 20 kHz tone from the Pluto as seen by the RTL-SDR; the received peak is not at 20 kHz because the two clocks differ:
 
-[![lesson09a_CW_tone_Pluto_to_RTL_SDR running](figs/run/lesson09a_CW_tone_Pluto_to_RTL_SDR.png)](figs/run/lesson09a_CW_tone_Pluto_to_RTL_SDR.png){:target="_blank"}
+[![lesson09a_CW_tone_Pluto_to_RTL_SDR running](figs/run/lesson09a_CW_tone_Pluto_to_RTL_SDR.png)](figs/run/lesson09a_CW_tone_Pluto_to_RTL_SDR.png)
+
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
 
+<!-- lesson-nav:begin -->
+<nav class="lesson-nav" aria-label="Lesson navigation">
+  <a class="lesson-nav-prev" href="lesson08b.md">← Lesson 8b --- Pluto Doppler RADAR</a>
+  <a class="lesson-nav-next" href="lesson10.md">Lesson 10 --- On-Off Keying (OOK) from Pluto to RTL SDR →</a>
+</nav>
+<!-- lesson-nav:end -->

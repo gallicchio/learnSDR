@@ -1,5 +1,19 @@
 # Lesson 29 --- Finding packets and the phase ambiguity with a known preamble (simulation)
 
+
+<!-- lesson-meta:begin -->
+<div class="lesson-meta">
+  <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-draft">draft</span></span></div>
+  <div class="meta-item"><span class="meta-label">Difficulty</span><span class="meta-value"><span class="badge badge-difficulty-intermediate">intermediate</span></span></div>
+  <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="meta-muted">none / simulation</span></span></div>
+  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson20.md">lesson20</a></span></div>
+  <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">60 min</span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><span class="meta-muted">No video</span></span></div>
+</div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">preamble</span> <span class="badge badge-topic">correlation</span> <span class="badge badge-topic">frame-sync</span> <span class="badge badge-topic">phase-ambiguity</span> <span class="badge badge-topic">simulation</span></div>
+<!-- lesson-meta:end -->
+
 > **No video for this lesson.** Lessons 24--38 were drafted in October 2026 with the help of an AI assistant (Claude) in the spirit of the lessons above, and tested on the same RTL-SDR / PlutoSDR / B210 setup. They are less polished than the video lessons; corrections and pull requests are welcome.
 
 Lesson 20 removed the Costas loop's 90° ambiguity with differential encoding. Real packet radios do it differently: every packet starts with a **preamble** the receiver knows. Correlating the received symbols with the preamble gives a sharp peak at the start of every packet, and the *phase* of that peak is exactly the rotation the Costas loop has settled on.
@@ -18,13 +32,20 @@ Barker codes are used because their correlation sidelobes are as small as possib
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson29_Preamble_Correlation.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson29_Preamble_Correlation.grc)
+[`lesson29_Preamble_Correlation.grc`](flowgraphs/lesson29_Preamble_Correlation.grc)
 
-[![lesson29_Preamble_Correlation flowgraph](figs/flow/lesson29_Preamble_Correlation.png)](figs/flow/lesson29_Preamble_Correlation.png){:target="_blank"}
+[![lesson29_Preamble_Correlation flowgraph](figs/flow/lesson29_Preamble_Correlation.png)](figs/flow/lesson29_Preamble_Correlation.png)
 
 Running: the correlation magnitude is 1 at every packet start (every 126 symbols), noise-like elsewhere:
 
-[![lesson29_Preamble_Correlation running](figs/run/lesson29_Preamble_Correlation.png)](figs/run/lesson29_Preamble_Correlation.png){:target="_blank"}
+[![lesson29_Preamble_Correlation running](figs/run/lesson29_Preamble_Correlation.png)](figs/run/lesson29_Preamble_Correlation.png)
+
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
+
+<!-- lesson-nav:begin -->
+<nav class="lesson-nav" aria-label="Lesson navigation">
+  <a class="lesson-nav-prev" href="lesson28.md">← Lesson 28 --- Multipath and a simple adaptive equalizer (simulation)</a>
+  <a class="lesson-nav-next" href="lesson30.md">Lesson 30 --- OFDM: many slow carriers instead of one fast one (simulation) →</a>
+</nav>
+<!-- lesson-nav:end -->

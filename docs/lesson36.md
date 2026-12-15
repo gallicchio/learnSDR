@@ -1,5 +1,19 @@
 # Lesson 36 --- Error-correcting codes: a convolutional code and the Viterbi decoder (simulation)
 
+
+<!-- lesson-meta:begin -->
+<div class="lesson-meta">
+  <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-draft">draft</span></span></div>
+  <div class="meta-item"><span class="meta-label">Difficulty</span><span class="meta-value"><span class="badge badge-difficulty-advanced">advanced</span></span></div>
+  <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="meta-muted">none / simulation</span></span></div>
+  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson13.md">lesson13</a></span></div>
+  <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">75 min</span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><span class="meta-muted">No video</span></span></div>
+</div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">fec</span> <span class="badge badge-topic">convolutional-code</span> <span class="badge badge-topic">viterbi</span> <span class="badge badge-topic">ber</span> <span class="badge badge-topic">simulation</span></div>
+<!-- lesson-meta:end -->
+
 > **No video for this lesson.** Lessons 24--38 were drafted in October 2026 with the help of an AI assistant (Claude) in the spirit of the lessons above, and tested on the same RTL-SDR / PlutoSDR / B210 setup. They are less polished than the video lessons; corrections and pull requests are welcome.
 
 Every link in these lessons sent raw bits. Real links add **redundancy** so the receiver can correct errors: the sender transmits more bits than the data contains, chosen so that only certain patterns are valid, and the receiver picks the valid pattern nearest to what it received.
@@ -20,13 +34,20 @@ The **BER** blocks compare each branch with the original bits and show $$\log_{1
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson36_Error_Correction.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson36_Error_Correction.grc)
+[`lesson36_Error_Correction.grc`](flowgraphs/lesson36_Error_Correction.grc)
 
-[![lesson36_Error_Correction flowgraph](figs/flow/lesson36_Error_Correction.png)](figs/flow/lesson36_Error_Correction.png){:target="_blank"}
+[![lesson36_Error_Correction flowgraph](figs/flow/lesson36_Error_Correction.png)](figs/flow/lesson36_Error_Correction.png)
 
 Running at Eb/N0 = 3 dB: uncoded BPSK 2.3 % bit errors, the rate-1/2 code with Viterbi decoding 0.04 %:
 
-[![lesson36_Error_Correction running](figs/run/lesson36_Error_Correction.png)](figs/run/lesson36_Error_Correction.png){:target="_blank"}
+[![lesson36_Error_Correction running](figs/run/lesson36_Error_Correction.png)](figs/run/lesson36_Error_Correction.png)
+
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
+
+<!-- lesson-nav:begin -->
+<nav class="lesson-nav" aria-label="Lesson navigation">
+  <a class="lesson-nav-prev" href="lesson35.md">← Lesson 35 --- Correlation: slide, multiply, sum (simulation)</a>
+  <a class="lesson-nav-next" href="lesson37.md">Lesson 37 --- What is that signal? Symbol rate and carrier from nonlinearities (simulation) →</a>
+</nav>
+<!-- lesson-nav:end -->

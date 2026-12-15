@@ -1,8 +1,12 @@
 *.py
-!GPScacodes.py
+!flowgraphs/GPScacodes.py
+!tools/*.py
 *.pdf
 *~
 __pycache__/
 .ipynb_checkpoints/
 old_figures/
 old_possibly_duplicates/
+
+# mdBook build output
+/book/

@@ -1,5 +1,19 @@
 # Lesson 31 --- Chirps and FMCW radar (simulation)
 
+
+<!-- lesson-meta:begin -->
+<div class="lesson-meta">
+  <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-draft">draft</span></span></div>
+  <div class="meta-item"><span class="meta-label">Difficulty</span><span class="meta-value"><span class="badge badge-difficulty-advanced">advanced</span></span></div>
+  <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="meta-muted">none / simulation</span></span></div>
+  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson08b.md">lesson08b</a></span></div>
+  <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">75 min</span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><span class="meta-muted">No video</span></span></div>
+</div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">chirp</span> <span class="badge badge-topic">fmcw</span> <span class="badge badge-topic">radar</span> <span class="badge badge-topic">range-doppler</span> <span class="badge badge-topic">simulation</span></div>
+<!-- lesson-meta:end -->
+
 > **No video for this lesson.** Lessons 24--38 were drafted in October 2026 with the help of an AI assistant (Claude) in the spirit of the lessons above, and tested on the same RTL-SDR / PlutoSDR / B210 setup. They are less polished than the video lessons; corrections and pull requests are welcome.
 
 Lesson 8b measured *speed* from the Doppler shift of a tone. To measure *distance* you need to know *when* the echo arrived, and a tone has no "when". A **chirp** --- a tone whose frequency sweeps linearly, here from $$-B/2$$ to $$+B/2$$ every `chirp_period` --- does. The transmitter is Lesson 24's **VCO** driven by a sawtooth.
@@ -23,13 +37,20 @@ The second, weaker peak in the spectrum comes from the part of each period where
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson31_Chirp_FMCW_Radar.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson31_Chirp_FMCW_Radar.grc)
+[`lesson31_Chirp_FMCW_Radar.grc`](flowgraphs/lesson31_Chirp_FMCW_Radar.grc)
 
-[![lesson31_Chirp_FMCW_Radar flowgraph](figs/flow/lesson31_Chirp_FMCW_Radar.png)](figs/flow/lesson31_Chirp_FMCW_Radar.png){:target="_blank"}
+[![lesson31_Chirp_FMCW_Radar flowgraph](figs/flow/lesson31_Chirp_FMCW_Radar.png)](figs/flow/lesson31_Chirp_FMCW_Radar.png)
 
 Running: a target at 30 km gives a 160 kHz beat tone; the sawtooth sweep is visible in the waterfall:
 
-[![lesson31_Chirp_FMCW_Radar running](figs/run/lesson31_Chirp_FMCW_Radar.png)](figs/run/lesson31_Chirp_FMCW_Radar.png){:target="_blank"}
+[![lesson31_Chirp_FMCW_Radar running](figs/run/lesson31_Chirp_FMCW_Radar.png)](figs/run/lesson31_Chirp_FMCW_Radar.png)
+
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
+
+<!-- lesson-nav:begin -->
+<nav class="lesson-nav" aria-label="Lesson navigation">
+  <a class="lesson-nav-prev" href="lesson30.md">← Lesson 30 --- OFDM: many slow carriers instead of one fast one (simulation)</a>
+  <a class="lesson-nav-next" href="lesson32.md">Lesson 32 --- What a receiver sees when nothing is there: noise →</a>
+</nav>
+<!-- lesson-nav:end -->

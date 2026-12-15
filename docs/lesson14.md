@@ -1,8 +1,18 @@
 # Lesson 14 --- Pulse Shaping and Nyquist Criteria
 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/JpDVCwJWnHs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
+<!-- lesson-meta:begin -->
+<div class="lesson-meta">
+  <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-stable">stable</span></span></div>
+  <div class="meta-item"><span class="meta-label">Difficulty</span><span class="meta-value"><span class="badge badge-difficulty-intermediate">intermediate</span></span></div>
+  <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="meta-muted">none / simulation</span></span></div>
+  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson13.md">lesson13</a></span></div>
+  <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">60 min</span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="videos.md">Videos page</a></span></div>
+</div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">pulse-shaping</span> <span class="badge badge-topic">nyquist</span> <span class="badge badge-topic">isi</span> <span class="badge badge-topic">rrc</span> <span class="badge badge-topic">simulation</span></div>
+<!-- lesson-meta:end -->
 
 So far, we have thought of discrete bits of information as square pulses: 0 or 1, which we can map into a phase of 1 or -1 in **binary phase-shift keying**.
 
@@ -10,7 +20,7 @@ So far, we have thought of discrete bits of information as square pulses: 0 or 1
   <img src='figs/BPSK.png' alt='Binary phase-shift keying' style='width: 600px;'>
 </p>
 
-<p class="mycap" markdown="1">
+<p class="mycap">
   **Figure 1** --- In binary phase-shift keying, a string of bits (zeros and ones) is mapped into the values +1 and --1.
 </p>
 
@@ -23,7 +33,7 @@ So far, we have thought of discrete bits of information as square pulses: 0 or 1
   <img src='figs/clean-sinc.png' alt='clean sinc' style='width: 600px;'>
 </p>
 
-<p class="mycap" markdown="1">
+<p class="mycap">
 **Figure 2** --- On the left is a **sinc** function, which is the Fourier transform of a rectangular pulse. On the right is the same **sinc** function, but this time represented on the logarithmic (decibel) scale. Notice that the frequency spectrum of the pulse has a great many side lobes which die off very slowly. 
 </p>
 
@@ -31,8 +41,8 @@ So far, we have thought of discrete bits of information as square pulses: 0 or 1
  The left figure shows the amplitude as a function of frequency $$f$$ shift with respect to the carrier frequency. The amplitude is a **sinc** function ($$\mathrm{sinc} \,\theta = \frac{\sin\theta}{\theta}$$). The right figure shows the power in decibels, illustrating the very large bandwidth associated with the sudden transitions in binary phase-shift keying.
  
 
-<details markdown="block">
-<summary markdown="span"> Details for computing the bandwidth (click to expand) </summary>
+<details>
+<summary> Details for computing the bandwidth (click to expand) </summary>
 
 When we make an abrupt transition from one phase to another, the carrier wave varies **discontinuously**. While this is simple in the time domain---pulses are square and clean---it comes at a great price in frequency bandwidth. Recall the Fourier relation between a pulse in time and its representation in frequency:
 
@@ -59,7 +69,7 @@ The function $$\frac{\sin \theta}{\theta}$$ is called $$\mathrm{sinc}(\theta)$$.
   <img src='figs/sinc.png' alt='sinc function' style='width: 600px;'>
 </p>
 
-<p class="mycap" markdown="1">
+<p class="mycap">
 **Figure 3a** --- The sinc function.
 </p>
 
@@ -77,7 +87,7 @@ The solution is to make the edges not so sharp, which we can do using a _raised 
   <img src='figs/rc_of_f.png' alt='raised cosine' style='width: 100%;'>
 </p>
 
-<p class="mycap" markdown="1">
+<p class="mycap">
 **Figure 3**  --- The parameter $$\alpha$$ determines how rapidly the frequency profile transitions from 0 to 1.
 </p>
 
@@ -90,7 +100,7 @@ If we use the raised cosine spectra illustrated in the figure, what do the signa
   <img src='figs/raised-cosine.png' alt='Raised cosine pulse shapes' >
 </p>
 
-<p class="mycap" markdown="1">
+<p class="mycap">
 **Figure 4** --- Raised cosine pulse shapes for several different values of $$\alpha$$.
 </p>
 
@@ -116,9 +126,14 @@ The **sinc** function,
    <img src='figs/raised-cosine-alpha-10.png' alt='raised cosine pulses with alpha = 0.1' style='width: 400px;'>
  </p>
  
-<p class="mycap" markdown="1">
+<p class="mycap">
  **Figure 5** ---  Raised cosine pulses satisfy the Nyquist ISI criterion. Notice that the only nonzero contribution at $$t = 0$$ comes from the green pulse, whose amplitude there is 1.
 </p>
 
-All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
 
+<!-- lesson-nav:begin -->
+<nav class="lesson-nav" aria-label="Lesson navigation">
+  <a class="lesson-nav-prev" href="lesson13.md">← Lesson 13 --- Quadrature Phase Shift Keying (QPSK)</a>
+  <a class="lesson-nav-next" href="lesson15.md">Lesson 15 --- Pulse Shaping Matched Filter →</a>
+</nav>
+<!-- lesson-nav:end -->

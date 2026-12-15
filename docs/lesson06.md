@@ -1,7 +1,18 @@
 # Lesson 6 --- Sampling
 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/gVd9JG8JaCQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<!-- lesson-meta:begin -->
+<div class="lesson-meta">
+  <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-stable">stable</span></span></div>
+  <div class="meta-item"><span class="meta-label">Difficulty</span><span class="meta-value"><span class="badge badge-difficulty-beginner">beginner</span></span></div>
+  <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="meta-muted">none / simulation</span></span></div>
+  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson03b.md">lesson03b</a></span></div>
+  <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">45 min</span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="videos.md">Videos page</a></span></div>
+</div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">sampling</span> <span class="badge badge-topic">aliasing</span> <span class="badge badge-topic">nyquist</span> <span class="badge badge-topic">complex-sampling</span> <span class="badge badge-topic">simulation</span></div>
+<!-- lesson-meta:end -->
 
 <br>
 
@@ -11,7 +22,7 @@ A software-defined radio uses **analog-to-digital converters (ADCs)** to sample 
   <img src='figs/samp1.png' alt='sampling fast' style='width: 400px;'>
 </p>
 
-<p class='mycap' markdown='1'>
+<p class='mycap'>
 **Figure 1** --- A continuous signal sampled many times per cycle.
 </p>
 
@@ -25,7 +36,7 @@ Clearly, there must be a minimum sampling rate if we are to have any hope of rep
   <img src='figs/samp2.png' alt='sampling fast' style='width: 400px;'>
 </p>
 
-<p class='mycap' markdown='1'>
+<p class='mycap'>
 **Figure 2** --- A continuous signal sampled only twice per cycle.
 </p>
 
@@ -33,7 +44,7 @@ Clearly, there must be a minimum sampling rate if we are to have any hope of rep
   <img src='figs/samp3.png' alt='sampling fast' style='width: 400px;'>
 </p>
 
-<p class='mycap' markdown='1'>
+<p class='mycap'>
 **Figure 3** --- A continuous signal sampled only twice per cycle, demonstrating "unlucky" sample timing.
 </p>
 
@@ -50,7 +61,7 @@ we can achieve a perfect reproduction of the original continuous signal from the
   <img src='figs/samp4.png' alt='aliasing from undersamplming' style='width: 400px;'>
 </p>
 
-<p class='mycap' markdown='1'>
+<p class='mycap'>
 **Figure 4** --- If we sample more slowly than the Nyquist rate, the true signal (shown in red) will appear to have a much lower frequency, as shown in the dashed green curve. This is called **aliasing**.
 </p>
 
@@ -58,8 +69,8 @@ If you have seen the spokes of a wagon wheel appear to move backward in a movie,
 
 **Question** --- A wagon wheel with 12 spokes and a diameter of 3 feet is filmed at 24 frames per second. How fast does the wagon need to be moving (and the wheel rolling) for the spokes to appear to rotate backward at one-tenth the rate that they are actually rotating forward?
 
-<details markdown='block'>
-<summary markdown='span'> Click to show answer </summary>
+<details>
+<summary> Click to show answer </summary>
 
 About 17 ft/s.
 
@@ -70,7 +81,7 @@ About 17 ft/s.
 
 1. Start a new flow graph and use a complex signal source. (In the flowgraphs, the factor by which the samples are interpolated to draw the "continuous" curve is the variable `upsample`.) Show that when you go too fast for the Nyquist-Shannon theorem to hold, the resulting frequency wraps around from positive to negative, as illustrated below.
 
-[Open in a new window <img src="figs/sampling.png">](figs/sampling.png){:target="new_"}
+[Open in a new window <img src="figs/sampling.png">](figs/sampling.png)
 
 2. Investigate the role of the transition width of the **low-pass filter**. Does your computer support lowering it to 1 kHz? What happens if you raise it to 100 kHz?
 
@@ -87,20 +98,24 @@ About 17 ft/s.
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson06a_RealSampling.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson06a_RealSampling.grc)
+[`lesson06a_RealSampling.grc`](flowgraphs/lesson06a_RealSampling.grc)
 
-[![lesson06a_RealSampling flowgraph](figs/flow/lesson06a_RealSampling.png)](figs/flow/lesson06a_RealSampling.png){:target="_blank"}
+[![lesson06a_RealSampling flowgraph](figs/flow/lesson06a_RealSampling.png)](figs/flow/lesson06a_RealSampling.png)
 
-Running:
-
-[![lesson06a_RealSampling running](figs/run/lesson06a_RealSampling.png)](figs/run/lesson06a_RealSampling.png){:target="_blank"}
+[![lesson06a_RealSampling running](figs/run/lesson06a_RealSampling.png)](figs/run/lesson06a_RealSampling.png)
 
 Other flowgraphs for this lesson:
 
-- [`lesson06b_ComplexSampling.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson06b_ComplexSampling.grc) --- Running
-- [`lesson06hw1_ComplexSampling.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson06hw1_ComplexSampling.grc)
-- [`lesson06hw2_ComplexReSampling.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson06hw2_ComplexReSampling.grc)
+- [`lesson06b_ComplexSampling.grc`](flowgraphs/lesson06b_ComplexSampling.grc) --- Running
+- [`lesson06hw1_ComplexSampling.grc`](flowgraphs/lesson06hw1_ComplexSampling.grc) *(hardware)*
+- [`lesson06hw2_ComplexReSampling.grc`](flowgraphs/lesson06hw2_ComplexReSampling.grc) *(hardware)*
+
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
 
+<!-- lesson-nav:begin -->
+<nav class="lesson-nav" aria-label="Lesson navigation">
+  <a class="lesson-nav-prev" href="lesson05.md">← Lesson 5 --- On-Off Keying with Adafruit Keyfob 4-Button RF Remote Control</a>
+  <a class="lesson-nav-next" href="lesson07.md">Lesson 7 --- Frequency Spectra, Fourier Transforms, and the Fast Fourier Transform (FFT) →</a>
+</nav>
+<!-- lesson-nav:end -->

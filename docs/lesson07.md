@@ -1,7 +1,18 @@
 # Lesson 7 --- Frequency Spectra, Fourier Transforms, and the Fast Fourier Transform (FFT)
 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/lHkcjLzc208" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<!-- lesson-meta:begin -->
+<div class="lesson-meta">
+  <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-stable">stable</span></span></div>
+  <div class="meta-item"><span class="meta-label">Difficulty</span><span class="meta-value"><span class="badge badge-difficulty-beginner">beginner</span></span></div>
+  <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="meta-muted">none / simulation</span></span></div>
+  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson06.md">lesson06</a></span></div>
+  <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">45 min</span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="videos.md">Videos page</a></span></div>
+</div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">fft</span> <span class="badge badge-topic">spectrum</span> <span class="badge badge-topic">windowing</span> <span class="badge badge-topic">frequency-resolution</span> <span class="badge badge-topic">simulation</span></div>
+<!-- lesson-meta:end -->
 
 <br />
 
@@ -11,7 +22,7 @@ Our method of analyzing signals rests on an insight developed by Joseph Fourier 
   <img src='figs/trig-basis.png' alt='frequency components' style='width: 500px;'>
 </p>
 
-<p class='mycap' markdown='1'>
+<p class='mycap'>
 **Figure 1** --- A signal may be decomposed into a sum of sines and cosines with frequencies that are integer multiples of a chosen time interval $$T$$. A Fourier decomposition of the signal determines the amplitude of each of the sines and cosines.
 </p>
 
@@ -33,7 +44,7 @@ is the fastest frequency that we can represent. If the continuous signal has fre
   <img src='figs/samp4.png' alt='aliasing from undersamplming' style='width: 400px;'>
 </p>
 
-<p class='mycap' markdown='1'>
+<p class='mycap'>
 **Figure 2** --- If we sample more slowly than the Nyquist rate, the true signal (shown in red) will appear to have a much lower frequency, as shown in the dashed green curve. This is called **aliasing**.
 </p>
 
@@ -59,7 +70,7 @@ Clearly, $$k=0$$ works and generates a constant function. Next we have $$k=\pm1,
   <img src='figs/top-mode.png' alt='top mode' style='width: 500px;'>
 </p>
 
-<p class='mycap' markdown='1'>
+<p class='mycap'>
 **Figure 3** --- The mode with $$k = -4$$. Notice that the samples of the imaginary part of the signal, shown in the red circles, is always zero. A plot of the mode with $$k = 4$$ would have the blue and red dots in exactly the same spots; these are really the same mode when we sample discretely.
 </p>
 
@@ -136,18 +147,22 @@ A common problem with discrete transforms is handling sinusoidal signals that "d
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson07a_FrequencySpectrum.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson07a_FrequencySpectrum.grc)
+[`lesson07a_FrequencySpectrum.grc`](flowgraphs/lesson07a_FrequencySpectrum.grc)
 
-[![lesson07a_FrequencySpectrum flowgraph](figs/flow/lesson07a_FrequencySpectrum.png)](figs/flow/lesson07a_FrequencySpectrum.png){:target="_blank"}
+[![lesson07a_FrequencySpectrum flowgraph](figs/flow/lesson07a_FrequencySpectrum.png)](figs/flow/lesson07a_FrequencySpectrum.png)
 
-Running:
-
-[![lesson07a_FrequencySpectrum running](figs/run/lesson07a_FrequencySpectrum.png)](figs/run/lesson07a_FrequencySpectrum.png){:target="_blank"}
+[![lesson07a_FrequencySpectrum running](figs/run/lesson07a_FrequencySpectrum.png)](figs/run/lesson07a_FrequencySpectrum.png)
 
 Other flowgraphs for this lesson:
 
-- [`lesson07a_FrequencySpectrum_FFT_Window.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson07a_FrequencySpectrum_FFT_Window.grc)
+- [`lesson07a_FrequencySpectrum_FFT_Window.grc`](flowgraphs/lesson07a_FrequencySpectrum_FFT_Window.grc)
+
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
 
+<!-- lesson-nav:begin -->
+<nav class="lesson-nav" aria-label="Lesson navigation">
+  <a class="lesson-nav-prev" href="lesson06.md">← Lesson 6 --- Sampling</a>
+  <a class="lesson-nav-next" href="lesson08a.md">Lesson 8a --- Transmit and Receive from a PlutoSDR →</a>
+</nav>
+<!-- lesson-nav:end -->

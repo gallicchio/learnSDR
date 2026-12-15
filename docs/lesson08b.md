@@ -1,7 +1,18 @@
 # Lesson 8b --- Pluto Doppler RADAR
 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ODU-PvH1_Hg " title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<!-- lesson-meta:begin -->
+<div class="lesson-meta">
+  <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-stable">stable</span></span></div>
+  <div class="meta-item"><span class="meta-label">Difficulty</span><span class="meta-value"><span class="badge badge-difficulty-intermediate">intermediate</span></span></div>
+  <div class="meta-item"><span class="meta-label">Hardware</span><span class="meta-value"><span class="badge badge-hw">pluto</span></span></div>
+  <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson08a.md">lesson08a</a></span></div>
+  <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
+  <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">60 min</span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="videos.md">Videos page</a></span></div>
+</div>
+<div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">pluto</span> <span class="badge badge-topic">doppler</span> <span class="badge badge-topic">radar</span> <span class="badge badge-topic">cw</span> <span class="badge badge-topic">simulation</span></div>
+<!-- lesson-meta:end -->
 
 When a radio wave bounces off a moving target, its frequency shifts. This shift is called the *Doppler effect*. The faster the target moves, the greater the frequency shift. Our goal in this project is to build a flow diagram in GNU Radio that will transmit a pure tone in the audible range, and then receive the shifted waves that have bounced from a hand or other object that is moved towards or away from the antenna.
 
@@ -89,14 +100,24 @@ Note: *Depending on your hardware, you may find that displaying all the plots ca
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson08b_Pluto_Doppler_RADAR.grc`](https://github.com/gallicchio/learnSDR/blob/main/lesson08b_Pluto_Doppler_RADAR.grc)
+[`lesson08b_Pluto_Doppler_RADAR.grc`](flowgraphs/lesson08b_Pluto_Doppler_RADAR.grc)
 
-[![lesson08b_Pluto_Doppler_RADAR flowgraph](figs/flow/lesson08b_Pluto_Doppler_RADAR.png)](figs/flow/lesson08b_Pluto_Doppler_RADAR.png){:target="_blank"}
+[![lesson08b_Pluto_Doppler_RADAR flowgraph](figs/flow/lesson08b_Pluto_Doppler_RADAR.png)](figs/flow/lesson08b_Pluto_Doppler_RADAR.png)
 
 Running (nothing moving in front of the antennas):
 
-[![lesson08b_Pluto_Doppler_RADAR running](figs/run/lesson08b_Pluto_Doppler_RADAR.png)](figs/run/lesson08b_Pluto_Doppler_RADAR.png){:target="_blank"}
+[![lesson08b_Pluto_Doppler_RADAR running](figs/run/lesson08b_Pluto_Doppler_RADAR.png)](figs/run/lesson08b_Pluto_Doppler_RADAR.png)
+
+Other flowgraphs for this lesson:
+
+- [`lesson08alt_hackRFtransmit.grc`](flowgraphs/lesson08alt_hackRFtransmit.grc) --- HackRF transmit alternative *(hackrf)*
+
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/gallicchio/learnSDR](https://github.com/gallicchio/learnSDR)
 
+<!-- lesson-nav:begin -->
+<nav class="lesson-nav" aria-label="Lesson navigation">
+  <a class="lesson-nav-prev" href="lesson08a.md">← Lesson 8a --- Transmit and Receive from a PlutoSDR</a>
+  <a class="lesson-nav-next" href="lesson09.md">Lesson 9 --- TX from PlutoSDR, RX on RTL-SDR →</a>
+</nav>
+<!-- lesson-nav:end -->

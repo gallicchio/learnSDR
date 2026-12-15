@@ -1,0 +1,18 @@
+[book]
+authors = ["Jason Gallicchio", "Peter Saeta"]
+language = "en"
+src = "docs"
+title = "Learn SDR: Tutorials with GNU Radio"
+description = "Hands-on software-defined radio tutorials using GNU Radio, RTL-SDR, PlutoSDR, and USRP."
+
+[output.html]
+mathjax-support = true
+default-theme = "light"
+preferred-dark-theme = "navy"
+git-repository-icon = "fab-github"
+site-url = "/learnSDR/"
+additional-css = ["theme/custom.css"]
+
+[output.html.fold]
+enable = true
+level = 1
