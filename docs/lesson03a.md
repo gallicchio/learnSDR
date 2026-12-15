@@ -9,7 +9,7 @@
   <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson02.md">lesson02</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
   <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">45 min</span></div>
-  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=2BhuW1stMYo">YouTube</a></span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="videos.md">Videos page</a></span></div>
 </div>
 <div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">complex-numbers</span> <span class="badge badge-topic">iq</span> <span class="badge badge-topic">phasors</span> <span class="badge badge-topic">simulation</span></div>
 <!-- lesson-meta:end -->
@@ -23,9 +23,6 @@ where $$x$$ and $$y$$ are real numbers and $$i = \sqrt{-1}$$
 To add two complex numbers, just add the real parts and add the imaginary parts. For example, to add $$2+1i$$ and $$1 + 3i$$, add the real parts ($$2+1=3$$) and add the imaginary parts ($$1i + 3i = 4i$$). The result is $$3 + 4i$$.
 
 <!-- [ ![video](figs/lesson03video.jpg)](https://youtu.be/2BhuW1stMYo) -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/2BhuW1stMYo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
 
 ______________________________________________________________________________________________________________________________________________________________
 
@@ -168,7 +165,7 @@ The period of the wave is 1 ms, so the frequency is 1 kHz.
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson03a_complexPlots.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson03a_complexPlots.grc)
+[`lesson03a_complexPlots.grc`](../flowgraphs/lesson03a_complexPlots.grc)
 
 [![lesson03a_complexPlots flowgraph](figs/flow/lesson03a_complexPlots.png)](figs/flow/lesson03a_complexPlots.png)
 
@@ -176,7 +173,6 @@ The period of the wave is 1 ms, so the frequency is 1 kHz.
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 [Lesson 3b](lesson03b.md)
 

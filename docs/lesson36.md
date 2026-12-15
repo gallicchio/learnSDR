@@ -34,7 +34,7 @@ The **BER** blocks compare each branch with the original bits and show $$\log_{1
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson36_Error_Correction.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson36_Error_Correction.grc)
+[`lesson36_Error_Correction.grc`](../flowgraphs/lesson36_Error_Correction.grc)
 
 [![lesson36_Error_Correction flowgraph](figs/flow/lesson36_Error_Correction.png)](figs/flow/lesson36_Error_Correction.png)
 
@@ -44,7 +44,6 @@ Running at Eb/N0 = 3 dB: uncoded BPSK 2.3 % bit errors, the rate-1/2 code with V
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

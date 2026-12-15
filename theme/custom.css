@@ -12,7 +12,6 @@
   max-width: 100%;
   height: auto;
   border-radius: 8px;
-  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.08);
   margin: 0.5rem 0 1rem;
 }
 
@@ -74,8 +73,6 @@ details > summary {
 .lesson-meta .meta-label {
   display: block;
   font-size: 0.75rem;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
   opacity: 0.75;
   margin-bottom: 0.15rem;
 }
@@ -97,7 +94,7 @@ h1, h2, h3 {
 .badge {
   display: inline-block;
   padding: 0.12rem 0.5rem;
-  border-radius: 999px;
+  border-radius: 6px;
   font-size: 0.78rem;
   font-weight: 600;
   line-height: 1.4;
@@ -154,7 +151,7 @@ h1, h2, h3 {
 .lesson-table-wrap { overflow-x: auto; margin: 1rem 0 1.5rem; }
 .lesson-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
 .lesson-table th, .lesson-table td { padding: 0.55rem 0.6rem; text-align: left; vertical-align: middle; }
-.lesson-table th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.8; }
+.lesson-table th { font-size: 0.78rem; opacity: 0.8; }
 .lesson-table tbody tr:hover { background: var(--quote-bg); }
 .lesson-table td:first-child { font-weight: 500; }
 
@@ -215,7 +212,7 @@ a:focus-visible, summary:focus-visible, button:focus-visible {
   margin: 0 0 1.25rem;
   border: 1px solid var(--table-border-color);
   border-radius: 12px;
-  background: linear-gradient(135deg, var(--quote-bg), transparent);
+  background: var(--quote-bg);
 }
 .hero p { margin: 0.4rem 0 0; }
 .hero-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 0.9rem; }
@@ -268,11 +265,10 @@ pre code { padding: 0; }
 
 /* Motion & polish */
 .quick-card, .stat-card, .lesson-nav a, .hero-actions a {
-  transition: border-color .15s ease, transform .15s ease, box-shadow .15s ease;
+  transition: border-color .15s ease;
 }
 .quick-card:hover, .stat-card:hover, .lesson-nav a:hover {
-  transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  border-color: var(--links);
 }
 @media (prefers-reduced-motion: reduce) {
   .quick-card, .stat-card, .lesson-nav a, .hero-actions a { transition: none; }
@@ -281,20 +277,21 @@ pre code { padding: 0; }
 /* Content polish */
 .content main img { border: 1px solid var(--table-border-color); }
 .content main h2 { border-bottom: 1px solid var(--table-border-color); padding-bottom: 0.3rem; }
-.lesson-meta .meta-item { background: linear-gradient(180deg, var(--quote-bg), transparent); }
+.lesson-meta .meta-item { background: var(--quote-bg); }
 .quick-card { border-left: 4px solid var(--links); }
-.stat-card { background: linear-gradient(180deg, var(--quote-bg), transparent); }
+.stat-card { background: var(--quote-bg); }
 
 /* === UI Beautify pass === */
 :root {
   --lsdr-radius: 10px;
-  --lsdr-shadow: 0 2px 10px rgba(0,0,0,0.04);
-  --lsdr-shadow-hover: 0 6px 18px rgba(0,0,0,0.08);
 }
+
+body { font-size: 2.2rem; }
+.content main { font-size: 1.1em; line-height: 1.75; }
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
-::selection { background: rgba(66, 133, 244, 0.22); }
+::selection { background: rgba(128, 128, 128, 0.25); }
 .content main { line-height: 1.7; }
 .content main h1 { font-size: 2.1rem; letter-spacing: -0.01em; margin-bottom: 0.75rem; }
 .content main h2 { margin-top: 2.2rem; font-size: 1.45rem; }
@@ -316,7 +313,7 @@ hr { border: 0; border-top: 1px solid var(--table-border-color); margin: 2rem 0;
 
 table { border-collapse: separate; border-spacing: 0; width: 100%; margin: 1rem 0 1.4rem; font-size: 0.95rem; }
 table th, table td { padding: 0.6rem 0.75rem; border-bottom: 1px solid var(--table-border-color); text-align: left; vertical-align: top; }
-table th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.85; background: var(--table-header-bg, transparent); }
+table th { font-size: 0.78rem; opacity: 0.85; background: var(--table-header-bg, transparent); }
 table tbody tr:hover { background: var(--quote-bg); }
 table tbody tr:last-child td { border-bottom: 0; }
 .table-wrapper { border: 1px solid var(--table-border-color); border-radius: var(--lsdr-radius); overflow-x: auto; margin: 1rem 0 1.4rem; }
@@ -325,7 +322,6 @@ table tbody tr:last-child td { border-bottom: 0; }
 pre {
   border: 1px solid var(--table-border-color);
   border-radius: var(--lsdr-radius);
-  box-shadow: var(--lsdr-shadow);
 }
 :not(pre) > code {
   border: 1px solid var(--table-border-color);
@@ -334,7 +330,7 @@ pre {
   font-size: 0.9em;
 }
 
-img { border-radius: 8px; box-shadow: var(--lsdr-shadow); }
+img { border-radius: 8px; }
 a { text-decoration-thickness: 1.5px; text-underline-offset: 0.15em; }
 a:hover { text-decoration-thickness: 2px; }
 
@@ -345,17 +341,12 @@ a:hover { text-decoration-thickness: 2px; }
 .lesson-meta { gap: 0.6rem; }
 .lesson-meta .meta-item {
   border-radius: 10px;
-  box-shadow: var(--lsdr-shadow);
   min-width: 130px;
 }
-.lesson-nav a { box-shadow: var(--lsdr-shadow); background: var(--bg); }
-.lesson-nav a:hover { box-shadow: var(--lsdr-shadow-hover); }
+.lesson-nav a { background: var(--bg); }
 
 /* Hero/stats/cards refinement */
-.hero { box-shadow: var(--lsdr-shadow); }
 .hero p { font-size: 1.02rem; opacity: 0.92; max-width: 60ch; }
-.stat-card, .quick-card { box-shadow: var(--lsdr-shadow); }
-.quick-card:hover, .stat-card:hover { box-shadow: var(--lsdr-shadow-hover); }
 .quick-card h3 { font-size: 1.02rem; }
 .quick-card p { line-height: 1.55; }
 
@@ -398,7 +389,7 @@ a:hover { text-decoration-thickness: 2px; }
 .chapter li.chapter-item a.active { font-weight: 600; }
 
 /* === Beautify pass 2 === */
-.hero-actions a.primary:hover { filter: brightness(1.05); transform: translateY(-1px); }
+.hero-actions a.primary:hover { filter: brightness(1.05); }
 .hero-actions a:not(.primary):hover { border-color: var(--links); background: var(--quote-bg); }
 
 .badge { transition: transform .12s ease, filter .12s ease; }

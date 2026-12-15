@@ -35,8 +35,8 @@ BOOK_TOML = ROOT / "book.toml"
 
 
 def load_repo_config() -> dict[str, str]:
-    repo_url = "https://github.com/esmaeelE/learnSDR"
-    edit_url_template = "https://github.com/esmaeelE/learnSDR/edit/main/docs/{path}"
+    repo_url = ""
+    edit_url_template = "/edit/main/docs/{path}"
     if BOOK_TOML.exists() and tomllib:
         data = tomllib.loads(BOOK_TOML.read_text())
         html = data.get("output", {}).get("html", {})
@@ -848,53 +848,50 @@ def lesson_md_link(lesson: dict) -> str:
     return f"[{lesson_link_text(lesson)}]({doc})"
 
 
-def _lesson_table_rows(lessons: list[dict]) -> list[str]:
-    rows = [
-        '<div class="lesson-table-wrap">',
-        '<table class="lesson-table">',
-        '<thead><tr><th>Lesson</th><th>Status</th><th>Difficulty</th><th>Hardware</th><th>Video</th></tr></thead>',
-        '<tbody>',
-    ]
-    for l in lessons:
+def _lesson_list_lines(data: list[dict], *, include_status: bool = False) -> list[str]:
+    lines = []
+    for l in data:
         doc = Path(l["doc"]).name
-        title = l["title"]
+        title = l["title"].replace(" --- ", " — ", 1)
         status = l.get("status", "")
         diff = l.get("difficulty", "")
         hw_items = l.get("hardware") or []
-        hw = " ".join(f'<span class="badge badge-hw">{h}</span>' for h in hw_items) or '<span class="meta-muted">simulation/none</span>'
-        video = f'<a href="{l["video"]}">YouTube</a>' if l.get("video") else '<span class="meta-muted">—</span>'
-        status_html = f'<span class="badge badge-status-{status}">{status}</span>'
-        diff_html = f'<span class="badge badge-difficulty-{diff}">{diff}</span>'
-        rows.append(
-            f'<tr><td><a href="{doc}">{title}</a></td><td>{status_html}</td><td>{diff_html}</td><td>{hw}</td><td>{video}</td></tr>'
-        )
-    rows.append('</tbody></table></div>')
-    return rows
+        hw = ", ".join(hw_items) if hw_items else "simulation/none"
+        parts = []
+        if include_status and status:
+            parts.append(status)
+        if diff:
+            parts.append(diff)
+        if hw:
+            parts.append(hw)
+        meta = f" ({', '.join(parts)})" if parts else ""
+        lines.append(f"- [{title}]({doc}){meta}")
+    return lines
 
 
 def generate_index_block(data: list[dict]) -> str:
     lines = ["<!-- lessons:begin -->"]
-    lines.append("- [Installation --- Instructions for installing GNURadio](installation.md)")
+    lines.append("- [Installation — Install GNU Radio](installation.md)")
     lines.append("")
     lines.append("## Core lessons")
     lines.append("")
     core = [l for l in data if int(re.match(r"lesson(\d+)", l["id"]).group(1)) <= 23]
-    lines.extend(_lesson_table_rows(core))
+    lines.extend(_lesson_list_lines(core))
     lines.append("")
     lines.append("- [Extra: Spectrum Analyzer Demo with USRP B210 or X310](SpectrumDemo.md)")
     lines.append("")
     lines.append("## Extra lessons (no videos)")
     lines.append("")
-    lines.append("These were drafted in October 2026 with the help of an AI assistant, in the spirit of the lessons above, and tested on the same hardware. They are less polished than the video lessons; corrections are welcome.")
+    lines.append("Drafted in October 2026 (with AI assistance), in the same spirit as the lessons above and tested on the same hardware. They are less polished than the video lessons; corrections welcome.")
     lines.append("")
     extra = [l for l in data if int(re.match(r"lesson(\d+)", l["id"]).group(1)) >= 24]
-    lines.extend(_lesson_table_rows(extra))
+    lines.extend(_lesson_list_lines(extra, include_status=True))
     lines.append("<!-- lessons:end -->")
     return "\n".join(lines)
 
 
 def generate_summary_text(data: list[dict]) -> str:
-    lines = ["# Summary", "", "[Introduction](index.md)", "", "- [Installation](installation.md)", "- [Key Concepts](concepts.md)", "", "# Core Lessons", ""]
+    lines = ["# Summary", "", "[Introduction](index.md)", "", "- [Installation](installation.md)", "- [Key Concepts](concepts.md)", "- [Videos](videos.md)", "", "# Core Lessons", ""]
     for l in data:
         n = re.match(r"lesson(\d+)", l["id"])
         num = int(n.group(1)) if n else 999
@@ -913,10 +910,6 @@ def generate_summary_text(data: list[dict]) -> str:
         if num >= 24:
             title = l["title"].replace(" --- ", " — ", 1)
             lines.append(f"- [{title}]({Path(l['doc']).name})")
-    lines.append("")
-    lines.append("# Project")
-    lines.append("")
-    lines.append("- [Dashboard](dashboard.md)")
     lines.append("")
     return "\n".join(lines)
 

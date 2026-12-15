@@ -1,9 +1,6 @@
 # Lesson 8b --- Pluto Doppler RADAR
 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ODU-PvH1_Hg " title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
-
 <!-- lesson-meta:begin -->
 <div class="lesson-meta">
   <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-stable">stable</span></span></div>
@@ -12,7 +9,7 @@
   <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson08a.md">lesson08a</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
   <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">60 min</span></div>
-  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=ODU-PvH1_Hg">YouTube</a></span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="videos.md">Videos page</a></span></div>
 </div>
 <div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">pluto</span> <span class="badge badge-topic">doppler</span> <span class="badge badge-topic">radar</span> <span class="badge badge-topic">cw</span> <span class="badge badge-topic">simulation</span></div>
 <!-- lesson-meta:end -->
@@ -103,7 +100,7 @@ Note: *Depending on your hardware, you may find that displaying all the plots ca
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson08b_Pluto_Doppler_RADAR.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson08b_Pluto_Doppler_RADAR.grc)
+[`lesson08b_Pluto_Doppler_RADAR.grc`](../flowgraphs/lesson08b_Pluto_Doppler_RADAR.grc)
 
 [![lesson08b_Pluto_Doppler_RADAR flowgraph](figs/flow/lesson08b_Pluto_Doppler_RADAR.png)](figs/flow/lesson08b_Pluto_Doppler_RADAR.png)
 
@@ -113,11 +110,10 @@ Running (nothing moving in front of the antennas):
 
 Other flowgraphs for this lesson:
 
-- [`lesson08alt_hackRFtransmit.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson08alt_hackRFtransmit.grc) --- HackRF transmit alternative *(hackrf)*
+- [`lesson08alt_hackRFtransmit.grc`](../flowgraphs/lesson08alt_hackRFtransmit.grc) --- HackRF transmit alternative *(hackrf)*
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

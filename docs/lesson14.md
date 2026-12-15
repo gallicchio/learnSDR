@@ -1,10 +1,6 @@
 # Lesson 14 --- Pulse Shaping and Nyquist Criteria
 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/JpDVCwJWnHs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
-
-
 <!-- lesson-meta:begin -->
 <div class="lesson-meta">
   <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-stable">stable</span></span></div>
@@ -13,7 +9,7 @@
   <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson13.md">lesson13</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
   <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">60 min</span></div>
-  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=JpDVCwJWnHs">YouTube</a></span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="videos.md">Videos page</a></span></div>
 </div>
 <div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">pulse-shaping</span> <span class="badge badge-topic">nyquist</span> <span class="badge badge-topic">isi</span> <span class="badge badge-topic">rrc</span> <span class="badge badge-topic">simulation</span></div>
 <!-- lesson-meta:end -->
@@ -134,7 +130,6 @@ The **sinc** function,
  **Figure 5** ---  Raised cosine pulses satisfy the Nyquist ISI criterion. Notice that the only nonzero contribution at $$t = 0$$ comes from the green pulse, whose amplitude there is 1.
 </p>
 
-All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

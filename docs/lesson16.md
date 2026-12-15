@@ -1,9 +1,6 @@
 # Lesson 16 --- Constellation Modulator
 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/91veeuSU_IQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
-
 <!-- lesson-meta:begin -->
 <div class="lesson-meta">
   <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-stable">stable</span></span></div>
@@ -12,7 +9,7 @@
   <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson15.md">lesson15</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
   <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">75 min</span></div>
-  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=91veeuSU_IQ">YouTube</a></span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="videos.md">Videos page</a></span></div>
 </div>
 <div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">constellation-modulator</span> <span class="badge badge-topic">qpsk</span> <span class="badge badge-topic">pluto</span> <span class="badge badge-topic">rtl-sdr</span> <span class="badge badge-topic">digital-modulation</span></div>
 <!-- lesson-meta:end -->
@@ -72,7 +69,7 @@ We will address these issues in the next few lessons.
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson16_Constellation_Modulator_Pluto_to_RTL.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson16_Constellation_Modulator_Pluto_to_RTL.grc)
+[`lesson16_Constellation_Modulator_Pluto_to_RTL.grc`](../flowgraphs/lesson16_Constellation_Modulator_Pluto_to_RTL.grc)
 
 [![lesson16_Constellation_Modulator_Pluto_to_RTL flowgraph](figs/flow/lesson16_Constellation_Modulator_Pluto_to_RTL.png)](figs/flow/lesson16_Constellation_Modulator_Pluto_to_RTL.png)
 
@@ -80,12 +77,11 @@ We will address these issues in the next few lessons.
 
 Other flowgraphs for this lesson:
 
-- [`lesson16_Constellation_Plot.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson16_Constellation_Plot.grc)
-- [`lesson16hw_Constellation_Modulator_Pluto_to_RTL.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson16hw_Constellation_Modulator_Pluto_to_RTL.grc) *(hardware-pluto-to-rtl, pluto, rtl-sdr)*
+- [`lesson16_Constellation_Plot.grc`](../flowgraphs/lesson16_Constellation_Plot.grc)
+- [`lesson16hw_Constellation_Modulator_Pluto_to_RTL.grc`](../flowgraphs/lesson16hw_Constellation_Modulator_Pluto_to_RTL.grc) *(hardware-pluto-to-rtl, pluto, rtl-sdr)*
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

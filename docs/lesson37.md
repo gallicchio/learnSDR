@@ -33,7 +33,7 @@ So: a line in x² but not in |x|² means a carrier, a line in x⁴ only means QP
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson37_Signal_Identification.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson37_Signal_Identification.grc)
+[`lesson37_Signal_Identification.grc`](../flowgraphs/lesson37_Signal_Identification.grc)
 
 [![lesson37_Signal_Identification flowgraph](figs/flow/lesson37_Signal_Identification.png)](figs/flow/lesson37_Signal_Identification.png)
 
@@ -43,7 +43,6 @@ Running with QPSK, 100 kBd, 20 kHz carrier offset: the symbol-rate line in |x|^2
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

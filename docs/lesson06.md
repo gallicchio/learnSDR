@@ -1,9 +1,6 @@
 # Lesson 6 --- Sampling
 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/gVd9JG8JaCQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
-
 <!-- lesson-meta:begin -->
 <div class="lesson-meta">
   <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-stable">stable</span></span></div>
@@ -12,7 +9,7 @@
   <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson03b.md">lesson03b</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
   <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">45 min</span></div>
-  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=gVd9JG8JaCQ">YouTube</a></span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="videos.md">Videos page</a></span></div>
 </div>
 <div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">sampling</span> <span class="badge badge-topic">aliasing</span> <span class="badge badge-topic">nyquist</span> <span class="badge badge-topic">complex-sampling</span> <span class="badge badge-topic">simulation</span></div>
 <!-- lesson-meta:end -->
@@ -101,7 +98,7 @@ About 17 ft/s.
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson06a_RealSampling.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson06a_RealSampling.grc)
+[`lesson06a_RealSampling.grc`](../flowgraphs/lesson06a_RealSampling.grc)
 
 [![lesson06a_RealSampling flowgraph](figs/flow/lesson06a_RealSampling.png)](figs/flow/lesson06a_RealSampling.png)
 
@@ -109,13 +106,12 @@ About 17 ft/s.
 
 Other flowgraphs for this lesson:
 
-- [`lesson06b_ComplexSampling.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson06b_ComplexSampling.grc) --- Running
-- [`lesson06hw1_ComplexSampling.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson06hw1_ComplexSampling.grc) *(hardware)*
-- [`lesson06hw2_ComplexReSampling.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson06hw2_ComplexReSampling.grc) *(hardware)*
+- [`lesson06b_ComplexSampling.grc`](../flowgraphs/lesson06b_ComplexSampling.grc) --- Running
+- [`lesson06hw1_ComplexSampling.grc`](../flowgraphs/lesson06hw1_ComplexSampling.grc) *(hardware)*
+- [`lesson06hw2_ComplexReSampling.grc`](../flowgraphs/lesson06hw2_ComplexReSampling.grc) *(hardware)*
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

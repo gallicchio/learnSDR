@@ -4,6 +4,7 @@
 
 - [Installation](installation.md)
 - [Key Concepts](concepts.md)
+- [Videos](videos.md)
 
 # Core Lessons
 
@@ -52,6 +53,3 @@
 - [Lesson 37 — What is that signal? Symbol rate and carrier from nonlinearities (simulation)](lesson37.md)
 - [Lesson 38 — A real standard: DVB-S2, the satellite-TV waveform, from Pluto to RTL-SDR](lesson38.md)
 
-# Project
-
-- [Dashboard](dashboard.md)

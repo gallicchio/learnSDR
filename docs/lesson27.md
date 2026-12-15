@@ -37,7 +37,7 @@ The receiver is the usual AGC → Symbol Sync → Costas loop. The bottom chain 
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson27_Noise_SNR_Constellation.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson27_Noise_SNR_Constellation.grc)
+[`lesson27_Noise_SNR_Constellation.grc`](../flowgraphs/lesson27_Noise_SNR_Constellation.grc)
 
 [![lesson27_Noise_SNR_Constellation flowgraph](figs/flow/lesson27_Noise_SNR_Constellation.png)](figs/flow/lesson27_Noise_SNR_Constellation.png)
 
@@ -47,7 +47,6 @@ Running with noise_voltage = 0.3 (about 25 dB Es/N0): the clusters spread and th
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

@@ -33,7 +33,7 @@ GNU Radio's **OFDM Transmitter** and **OFDM Receiver** hier blocks do the heavy 
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson30_OFDM.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson30_OFDM.grc)
+[`lesson30_OFDM.grc`](../flowgraphs/lesson30_OFDM.grc)
 
 [![lesson30_OFDM flowgraph](figs/flow/lesson30_OFDM.png)](figs/flow/lesson30_OFDM.png)
 
@@ -43,11 +43,10 @@ Running: flat-topped OFDM spectrum, bursty time signal, and the decoded payload 
 
 Other flowgraphs for this lesson:
 
-- [`lesson30b_OFDM_Pluto_to_RTL.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson30b_OFDM_Pluto_to_RTL.grc) --- over the air, Pluto to RTL-SDR at 915 MHz: packets decode (packet_num tags on the byte plot) *(pluto-to-rtl, pluto, rtl-sdr)*
+- [`lesson30b_OFDM_Pluto_to_RTL.grc`](../flowgraphs/lesson30b_OFDM_Pluto_to_RTL.grc) --- over the air, Pluto to RTL-SDR at 915 MHz: packets decode (packet_num tags on the byte plot) *(pluto-to-rtl, pluto, rtl-sdr)*
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

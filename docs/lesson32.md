@@ -33,7 +33,7 @@ Disconnect the antenna and a receiver still produces samples: noise, from the th
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson32a_noiseRXpluto.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson32a_noiseRXpluto.grc)
+[`lesson32a_noiseRXpluto.grc`](../flowgraphs/lesson32a_noiseRXpluto.grc)
 
 [![lesson32a_noiseRXpluto flowgraph](figs/flow/lesson32a_noiseRXpluto.png)](figs/flow/lesson32a_noiseRXpluto.png)
 
@@ -43,12 +43,11 @@ Running: the Pluto with nothing connected:
 
 Other flowgraphs for this lesson:
 
-- [`lesson32b_noiseRXsim.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson32b_noiseRXsim.grc) *(simulation)*
-- [`lesson32a_pluto915visualize.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson32a_pluto915visualize.grc) --- Pluto 915 MHz visualization variant *(pluto)*
+- [`lesson32b_noiseRXsim.grc`](../flowgraphs/lesson32b_noiseRXsim.grc) *(simulation)*
+- [`lesson32a_pluto915visualize.grc`](../flowgraphs/lesson32a_pluto915visualize.grc) --- Pluto 915 MHz visualization variant *(pluto)*
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

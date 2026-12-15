@@ -37,7 +37,7 @@ The second, weaker peak in the spectrum comes from the part of each period where
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson31_Chirp_FMCW_Radar.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson31_Chirp_FMCW_Radar.grc)
+[`lesson31_Chirp_FMCW_Radar.grc`](../flowgraphs/lesson31_Chirp_FMCW_Radar.grc)
 
 [![lesson31_Chirp_FMCW_Radar flowgraph](figs/flow/lesson31_Chirp_FMCW_Radar.png)](figs/flow/lesson31_Chirp_FMCW_Radar.png)
 
@@ -47,7 +47,6 @@ Running: a target at 30 km gives a 160 kHz beat tone; the sawtooth sweep is visi
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

@@ -32,7 +32,7 @@ Barker codes are used because their correlation sidelobes are as small as possib
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson29_Preamble_Correlation.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson29_Preamble_Correlation.grc)
+[`lesson29_Preamble_Correlation.grc`](../flowgraphs/lesson29_Preamble_Correlation.grc)
 
 [![lesson29_Preamble_Correlation flowgraph](figs/flow/lesson29_Preamble_Correlation.png)](figs/flow/lesson29_Preamble_Correlation.png)
 
@@ -42,7 +42,6 @@ Running: the correlation magnitude is 1 at every packet start (every 126 symbols
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

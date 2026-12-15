@@ -32,7 +32,7 @@ The fix is an **equalizer**: an FIR filter that approximately undoes the channel
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson28_Multipath_Equalizer.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson28_Multipath_Equalizer.grc)
+[`lesson28_Multipath_Equalizer.grc`](../flowgraphs/lesson28_Multipath_Equalizer.grc)
 
 [![lesson28_Multipath_Equalizer flowgraph](figs/flow/lesson28_Multipath_Equalizer.png)](figs/flow/lesson28_Multipath_Equalizer.png)
 
@@ -42,7 +42,6 @@ Running with a 0.6-amplitude echo 6 samples late: without the equalizer the cons
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

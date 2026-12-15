@@ -37,7 +37,7 @@ An **error vector** chain at the bottom (received symbol minus ideal symbol, ave
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson26_QAM_Pluto_to_RTL.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson26_QAM_Pluto_to_RTL.grc)
+[`lesson26_QAM_Pluto_to_RTL.grc`](../flowgraphs/lesson26_QAM_Pluto_to_RTL.grc)
 
 [![lesson26_QAM_Pluto_to_RTL flowgraph](figs/flow/lesson26_QAM_Pluto_to_RTL.png)](figs/flow/lesson26_QAM_Pluto_to_RTL.png)
 
@@ -47,7 +47,6 @@ Running over the air with 16-QAM: the 4x4 grid after phase recovery, and the err
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

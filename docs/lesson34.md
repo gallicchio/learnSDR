@@ -32,7 +32,7 @@ Every lesson has used a **Low Pass Filter** block; this one looks at what the fi
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson34_Filters.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson34_Filters.grc)
+[`lesson34_Filters.grc`](../flowgraphs/lesson34_Filters.grc)
 
 [![lesson34_Filters flowgraph](figs/flow/lesson34_Filters.png)](figs/flow/lesson34_Filters.png)
 
@@ -42,7 +42,6 @@ Running: low-, high- and band-pass responses measured with white noise, the deci
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

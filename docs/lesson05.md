@@ -1,9 +1,6 @@
 # Lesson 5 --- On-Off Keying with Adafruit Keyfob 4-Button RF Remote Control
 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/b6tmHRZhBKQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
-
 <!-- lesson-meta:begin -->
 <div class="lesson-meta">
   <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="badge badge-status-stable">stable</span></span></div>
@@ -12,7 +9,7 @@
   <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson04.md">lesson04</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
   <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">45 min</span></div>
-  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=b6tmHRZhBKQ">YouTube</a></span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="videos.md">Videos page</a></span></div>
 </div>
 <div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">ook</span> <span class="badge badge-topic">am</span> <span class="badge badge-topic">envelope-detection</span> <span class="badge badge-topic">rtl-sdr</span> <span class="badge badge-topic">remote-control</span></div>
 <!-- lesson-meta:end -->
@@ -40,18 +37,17 @@ Perform the following experiments with the keyfob:
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson05b_RTL_SDR_315MHz_Remote_1M.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson05b_RTL_SDR_315MHz_Remote_1M.grc)
+[`lesson05b_RTL_SDR_315MHz_Remote_1M.grc`](../flowgraphs/lesson05b_RTL_SDR_315MHz_Remote_1M.grc)
 
 [![lesson05b_RTL_SDR_315MHz_Remote_1M flowgraph](figs/flow/lesson05b_RTL_SDR_315MHz_Remote_1M.png)](figs/flow/lesson05b_RTL_SDR_315MHz_Remote_1M.png)
 
 Other flowgraphs for this lesson:
 
-- [`lesson05b_RTL_SDR_315MHz_Remote_1M_4plots_end_of_video.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson05b_RTL_SDR_315MHz_Remote_1M_4plots_end_of_video.grc) *(rtl-sdr)*
-- [`lesson05b_RTL_SDR_315MHz_Remote_Audio.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson05b_RTL_SDR_315MHz_Remote_Audio.grc) *(rtl-sdr)*
+- [`lesson05b_RTL_SDR_315MHz_Remote_1M_4plots_end_of_video.grc`](../flowgraphs/lesson05b_RTL_SDR_315MHz_Remote_1M_4plots_end_of_video.grc) *(rtl-sdr)*
+- [`lesson05b_RTL_SDR_315MHz_Remote_Audio.grc`](../flowgraphs/lesson05b_RTL_SDR_315MHz_Remote_Audio.grc) *(rtl-sdr)*
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

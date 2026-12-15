@@ -34,7 +34,7 @@ The second plot sends pure noise through the correlator: no peaks, just noise wi
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson35_Correlation.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson35_Correlation.grc)
+[`lesson35_Correlation.grc`](../flowgraphs/lesson35_Correlation.grc)
 
 [![lesson35_Correlation flowgraph](figs/flow/lesson35_Correlation.png)](figs/flow/lesson35_Correlation.png)
 
@@ -44,7 +44,6 @@ Running with the Barker code: a peak of 13 at every code, +/-1 sidelobes; pure n
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

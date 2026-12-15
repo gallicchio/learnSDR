@@ -33,7 +33,7 @@ The phase difference also contains a fixed offset from cable lengths and the B21
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson33_B210_Two_Antenna_Phase.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson33_B210_Two_Antenna_Phase.grc)
+[`lesson33_B210_Two_Antenna_Phase.grc`](../flowgraphs/lesson33_B210_Two_Antenna_Phase.grc)
 
 [![lesson33_B210_Two_Antenna_Phase flowgraph](figs/flow/lesson33_B210_Two_Antenna_Phase.png)](figs/flow/lesson33_B210_Two_Antenna_Phase.png)
 
@@ -43,7 +43,6 @@ Running: both B210 channels see the Pluto tone; their phase difference is steady
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">

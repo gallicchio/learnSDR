@@ -37,7 +37,7 @@ The receiver side is our own chain from Lessons 17--19 (AGC, FLL, Symbol Sync, C
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson38_DVBS2_Pluto_to_RTL.grc`](https://github.com/esmaeelE/learnSDR/blob/main/flowgraphs/lesson38_DVBS2_Pluto_to_RTL.grc)
+[`lesson38_DVBS2_Pluto_to_RTL.grc`](../flowgraphs/lesson38_DVBS2_Pluto_to_RTL.grc)
 
 [![lesson38_DVBS2_Pluto_to_RTL flowgraph](figs/flow/lesson38_DVBS2_Pluto_to_RTL.png)](figs/flow/lesson38_DVBS2_Pluto_to_RTL.png)
 
@@ -47,7 +47,6 @@ Running over the air: the DVB-S2 spectrum at the RTL-SDR and the QPSK constellat
 
 <!-- flowgraphs:end -->
 
-All GNURadio flowgraphs are at [https://github.com/esmaeelE/learnSDR](https://github.com/esmaeelE/learnSDR)
 
 <!-- lesson-nav:begin -->
 <nav class="lesson-nav" aria-label="Lesson navigation">
